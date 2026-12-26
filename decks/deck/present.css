@@ -1,0 +1,38 @@
+/* Presenter tools: slide overview, blank screen, pen. Goes with present.js. */
+#bar { position: relative; z-index: 60; }
+#bar button.on { background: #cfc9c3; color: #1d1b1a; }
+#bar button:focus-visible, #pen button:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+/* In full screen the bar stays out of the way until the pointer comes near the bottom edge. */
+:fullscreen #bar { display: flex; position: fixed; left: 0; right: 0; bottom: 0; transform: translateY(100%); transition: transform 0.2s ease; }
+:fullscreen #bar.near, :fullscreen #bar:has(:focus-visible) { transform: none; }
+
+#blank { position: fixed; inset: 0; z-index: 100; background: #000; cursor: none; }
+#blank[hidden], #overview[hidden], #pen[hidden] { display: none; }
+
+#overview { position: fixed; inset: 0; z-index: 90; background: #1d1b1a; color: #f3eee9; overflow-y: auto; padding: 1.2rem 1.6rem 2rem; }
+#overview .ov-head { display: flex; align-items: baseline; gap: 1rem; margin-bottom: 0.9rem; font-size: 0.95rem; color: #cfc9c3; }
+#overview .ov-head b { font: 700 1.3rem Archivo, sans-serif; color: #fff; }
+#overview .ov-head button { margin-left: auto; font: inherit; color: inherit; background: none; border: 1px solid #55504c; border-radius: 4px; padding: 0.25rem 0.8rem; cursor: pointer; }
+#overview .ov-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 1.1rem 1rem; }
+#overview .ov { display: block; text-align: left; font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+#overview .ov-pic { display: block; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 3px; outline: 1px solid #55504c; }
+#overview .ov-pic .slide { width: 100%; height: 100%; pointer-events: none; }
+#overview .ov-pic [data-step] { opacity: 1; transform: none; }
+#overview .ov-name { display: grid; grid-template-columns: 1.9rem 1fr; margin-top: 0.4rem; font-size: 0.88rem; line-height: 1.25; }
+#overview .ov-name i { font-style: normal; color: #b3ada8; }
+#overview .ov:hover .ov-pic, #overview .ov:focus-visible .ov-pic { outline: 3px solid var(--gold); }
+#overview .ov:focus-visible { outline: none; }
+#overview .ov.here .ov-pic { outline: 3px solid #fff; }
+#overview .ov.here:focus-visible .ov-pic { outline-color: var(--gold); }
+
+.ink { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 30; pointer-events: none; }
+.penning .ink { pointer-events: auto; touch-action: none; cursor: crosshair; }
+.ink path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+#pen { position: fixed; left: 50%; bottom: 3.1rem; transform: translateX(-50%); z-index: 70; display: flex; gap: 0.4rem; background: #1d1b1a; color: #f3eee9; padding: 0.4rem; border-radius: 6px; box-shadow: 0 0.2rem 1rem rgba(0, 0, 0, 0.35); }
+#pen button { font: 600 0.88rem "IBM Plex Sans", sans-serif; color: inherit; background: none; border: 1px solid #55504c; border-radius: 4px; padding: 0.4rem 0.8rem; cursor: pointer; }
+#pen button.on { background: #f3eee9; color: #1d1b1a; }
+#pen button::before { content: ""; display: inline-block; width: 0.7em; height: 0.7em; border-radius: 50%; background: var(--dot, transparent); margin-right: 0.45em; vertical-align: -0.02em; }
+#pen button:not([style]) { padding-left: 0.6rem; }
+#pen button:not([style])::before { display: none; }
+@media (prefers-reduced-motion: reduce) { :fullscreen #bar { transition: none; } }

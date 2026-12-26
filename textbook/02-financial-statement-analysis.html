@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2. Financial Statement Analysis | Applied Corporate Finance</title>
+<link rel="stylesheet" href="../decks/deck/fonts.css">
+<link rel="stylesheet" href="book.css?v=6">
+<link rel="stylesheet" href="ch02.css?v=1">
+</head>
+<body>
+
+<header class="topbar">
+  <span class="mark"></span>
+  <a class="book" href="index.html" style="color:inherit;text-decoration:none">Applied Corporate Finance</a>
+  <span class="chap">Chapter 2 · Financial Statement Analysis</span>
+  <span class="where"></span>
+  <span class="progress"></span>
+</header>
+
+<nav class="rail" aria-label="Sections">
+  <a href="#top"><i></i><span>Chapter opening</span></a>
+  <a href="#s21"><i></i><span>2.1 What should a company maximize?</span></a>
+  <a href="#s22"><i></i><span>2.2 Three pieces of ROE</span></a>
+  <a href="#s23"><i></i><span>2.3 Leverage, and looking past it</span></a>
+  <a href="#s24"><i></i><span>2.4 Profitability</span></a>
+  <a href="#s25"><i></i><span>2.5 Efficiency</span></a>
+  <a href="#s26"><i></i><span>2.6 Liquidity, leverage and coverage</span></a>
+  <a href="#s27"><i></i><span>2.7 Valuation ratios</span></a>
+  <a href="#s28"><i></i><span>2.8 Reading ratios with care</span></a>
+</nav>
+
+<main>
+
+<!-- ============================ opening ============================ -->
+<section class="hero ch2" id="top" data-title="">
+  <div class="hero-in">
+    <p class="eyebrow">Applied Corporate Finance: An Interactive Approach for the Modern World · <b>Chapter 2</b></p>
+    <h1>Financial<br>Statement<br>Analysis</h1>
+    <p class="sub">Turning three statements into a judgment about a business: how well it earns, how hard it works its assets, and how much it leans on debt.</p>
+    <p class="cast-h">Three companies carry this chapter, and each earns its return a different way</p>
+    <div class="cast">
+      <article style="--c:var(--hd)">
+        <h3>Home Depot</h3><p class="kind">A high return built on leverage</p>
+        <p>Years of borrowing to buy back shares left little equity. Its return on equity is one of the two highest among the course companies.</p>
+        <dl><dt>Return on equity</dt><dd>{{HD.roe}}</dd><dt>Assets ÷ equity</dt><dd>{{HD.mult}}</dd></dl>
+      </article>
+      <article style="--c:var(--msft)">
+        <h3>Microsoft</h3><p class="kind">A high return built on margin</p>
+        <p>Software is costly to write and cheap to copy, so each extra sale is mostly profit. It borrows little.</p>
+        <dl><dt>Return on equity</dt><dd>{{MSFT.roe}}</dd><dt>Profit margin</dt><dd>{{MSFT.margin}}</dd></dl>
+      </article>
+      <article style="--c:var(--cost)">
+        <h3>Costco</h3><p class="kind">A good return built on turnover</p>
+        <p>Prices sit close to cost on purpose. It earns its return by selling an enormous volume from plain warehouses.</p>
+        <dl><dt>Return on equity</dt><dd>{{COST.roe}}</dd><dt>Asset turnover</dt><dd>{{COST.turnover}}</dd></dl>
+      </article>
+    </div>
+    <p class="scrollcue"><i></i>Scroll to begin</p>
+  </div>
+</section>
+
+<!-- ============================ 2.1 ============================ -->
+<section id="s21" data-title="2.1 What should a company maximize?">
+  <div class="sec-head reveal"><p class="sec-no">Section 2.1</p><h2>What should a company be trying to maximize?</h2></div>
+  <div class="prose">
+    <p class="lead reveal">Before we measure how well a company is doing, we have to say what "doing well" means. There are four reasonable answers.</p>
+  </div>
+  <div class="quad">
+    <article class="reveal" style="--c:var(--msft);--i:0"><h4>Profit</h4><p>This year's net income, from the income statement.</p></article>
+    <article class="reveal" style="--c:var(--t);--i:1"><h4>The stock price</h4><p>What one share trades for today.</p></article>
+    <article class="reveal" style="--c:var(--cost);--i:2"><h4>Shareholder value</h4><p>What the owners' claim is worth: every future payout to them, valued today.</p></article>
+    <article class="reveal" style="--c:var(--l);--i:3"><h4>Firm value</h4><p>What the whole business is worth to its lenders and owners together.</p></article>
+  </div>
+  <div class="prose">
+    <p class="reveal">In theory the four goals are fully aligned. A company that earns more profit year after year is worth more, to its shareholders and as a whole, and its stock price rises. A manager who pursues any one of them is pursuing all of them. There is one case where they come apart, and it is worth seeing before we start computing ratios from a single year of profit.</p>
+  </div>
+
+  <div class="band">
+    <div class="scrolly" id="sc-goal">
+      <div class="sticky">
+        <div class="fig-card" id="f-goal" style="--firm:var(--msft)">
+          <div class="fig-head"><span class="fig-q">A fictional company: profit each year</span></div>
+          <svg viewBox="0 0 720 340" role="img" aria-label="Profit of a fictional company over six years, under its plan and after a cut in research spending"></svg>
+          <p class="fig-note"></p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step" style="--c:var(--msft)"><div>
+          <p class="tag">The plan</p>
+          <p>This company spends on research every year. The spending lowers each year's profit a little, and the products it pays for make profit grow, from $100 this year to $122 in year six.</p>
+          <p>Under this plan all four goals agree. Profit rises, so the owners' claim is worth more, the whole firm is worth more, and the stock price follows.</p>
+        </div></div>
+        <div class="step" style="--c:var(--garnet)"><div>
+          <p class="tag">Short-termism</p>
+          <p>Now a manager cuts research spending by $10 this year. This year's profit rises to $110.</p>
+          <p>Without the research, profit stops growing. The company gives up $63 of profit over the next five years to gain $10 now. This manager has raised this year's profit and lowered every other measure, because the company is now worth less.</p>
+        </div></div>
+        <div class="step"><div>
+          <p class="tag">Why it matters here</p>
+          <p>Every ratio in this chapter is built from one year of statements. A single year can be made to look better at the expense of later years, so no ratio should be read as the final word on a business.</p>
+          <p>We start with profitability anyway, and with return on equity first, because it is the owners' measure of profit. It is also an imperfect one. Seeing where it misleads is most of this chapter.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prose">
+    <h3 class="reveal">Return on equity</h3>
+    <p class="reveal"><dfn tabindex="0" data-def="Net income divided by shareholders' equity. The profit earned in a year on each dollar the owners have in the business.">Return on equity</dfn>, or ROE, is the profit a company earned on each dollar its owners have in the business. The numerator is net income, the bottom line of the income statement. The denominator is shareholders' equity from the balance sheet. Equity here is the book value: what owners paid in plus the profits the company has kept. It is not what the shares trade for.</p>
+  </div>
+  <div class="trio">
+    <article class="reveal" style="--c:var(--hd);--i:0"><p class="when">Fiscal {{HD.fy}}, $ millions</p><p class="who">Home Depot</p><div class="calc"><span class="frac2"><span>{{HD.niM}}</span><span>{{HD.eqM}}</span></span>=<b>{{HD.roe}}</b></div><p>For each $1 the owners have in the business, Home Depot earned <b>{{HD.per}}</b>.</p></article>
+    <article class="reveal" style="--c:var(--msft);--i:1"><p class="when">Fiscal {{MSFT.fy}}, $ millions</p><p class="who">Microsoft</p><div class="calc"><span class="frac2"><span>{{MSFT.niM}}</span><span>{{MSFT.eqM}}</span></span>=<b>{{MSFT.roe}}</b></div><p>For each $1 the owners have in the business, Microsoft earned <b>{{MSFT.per}}</b>.</p></article>
+    <article class="reveal" style="--c:var(--cost);--i:2"><p class="when">Fiscal {{COST.fy}}, $ millions</p><p class="who">Costco</p><div class="calc"><span class="frac2"><span>{{COST.niM}}</span><span>{{COST.eqM}}</span></span>=<b>{{COST.roe}}</b></div><p>For each $1 the owners have in the business, Costco earned <b>{{COST.per}}</b>.</p></article>
+  </div>
+  <div class="prose">
+    <p class="reveal">Is {{COST.roe}} a good return? Is {{HD.roe}} a spectacular one? A ratio means little alone. It needs something to stand beside: the same company in earlier years, its competitors, or other companies an investor could own instead. Start with the last of these.</p>
+  </div>
+
+  <div class="band">
+    <div class="scrolly" id="sc-rank">
+      <div class="sticky">
+        <div class="fig-card" id="f-rank" style="--firm:var(--hd)">
+          <div class="fig-head"><span class="fig-q">Return on equity, latest fiscal year</span></div>
+          <svg role="img" aria-label="Return on equity for each course company, ranked"></svg>
+          <p class="fig-src"></p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step"><div>
+          <p class="tag">Fourteen companies</p>
+          <p>Here is ROE for every company in the course, from highest to lowest. The range is very wide. Viking Therapeutics, which has no sales, lost money, so its ROE is negative.</p>
+          <p>Apple and Home Depot both earn more than 100%. Before you scroll on, ask what you would want to know about each company before calling the ones at the top the best businesses.</p>
+        </div></div>
+        <div class="step" style="--c:var(--hd)"><div>
+          <p class="tag">The question</p>
+          <p><span class="co c-hd">Home Depot</span> earns {{HD.roe0}} on equity. <span class="co c-msft">Microsoft</span> earns {{MSFT.roe0}}.</p>
+          <p>Is Home Depot the better business? Its ROE is more than three times Microsoft's. If ROE measured the quality of a business, the answer would be obvious. Keep the question in mind. We answer it in Section 2.3.</p>
+        </div></div>
+        <div class="step" style="--c:var(--cost)"><div>
+          <p class="tag">A third company</p>
+          <p><span class="co c-cost">Costco</span> earns {{COST.roe0}}, close to Microsoft. Yet Costco keeps only {{COST.cents}} cents of each dollar of sales as profit, and Microsoft keeps {{MSFT.cents}} cents.</p>
+          <p>Two companies with nearly the same ROE can be completely different businesses. To see how, we have to take ROE apart.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="quiz"><div class="card">
+    <p class="k">Check yourself</p>
+    <p class="ask">A manager cancels a research program to raise this year's net income. Equity is unchanged. What happens to this year's ROE, and to the value of the company?</p>
+    <div class="opts">
+      <button data-fb="Not quite. ROE does rise this year, because net income is higher over the same equity. But the profit the research would have produced in later years is gone, so the company is worth less.">Both rise</button>
+      <button data-ok data-fb="Right. ROE is built from one year of profit, so it rises. Value depends on every future year, and those have been made worse. This is the one case where profit and value point in different directions.">ROE rises, and value falls</button>
+      <button data-fb="No. Net income is the numerator of ROE. If it rises and equity is unchanged, ROE rises this year.">Both fall</button>
+    </div>
+    <p class="fb"></p>
+  </div></div>
+</section>
+
+<!-- ============================ 2.2 ============================ -->
+<section id="s22" data-title="2.2 Three pieces of ROE">
+  <div class="sec-head reveal"><p class="sec-no">Section 2.2</p><h2>ROE is the product of margin, turnover and leverage</h2></div>
+  <div class="prose">
+    <p class="lead reveal">Return on equity is one number, but three separate things about a company go into it. Pulling them apart is the most useful single step in financial statement analysis.</p>
+    <p class="reveal">The method is often called the DuPont breakdown, after the company whose managers used it a century ago. Write ROE as net income over equity. Then multiply and divide by sales, and multiply and divide by assets. Nothing has changed, because each new term cancels. But the one fraction has become three, and each of the three answers a different question.</p>
+  </div>
+
+  <div class="band">
+    <div class="scrolly" id="sc-dup">
+      <div class="sticky">
+        <div class="fig-card" id="f-dup">
+          <div class="fig-head"><span class="fig-q"><b></b>: ROE in three pieces</span></div>
+          <div class="dup">
+            <div class="fac"><p class="fn">Profit margin</p><div class="frac2"></div><p class="fv"></p><div class="meter"><i></i></div><p class="fq">How much of each dollar of sales is left as profit?</p></div>
+            <span class="op">×</span>
+            <div class="fac"><p class="fn">Asset turnover</p><div class="frac2"></div><p class="fv"></p><div class="meter"><i></i></div><p class="fq">How many dollars of sales does each dollar of assets produce?</p></div>
+            <span class="op">×</span>
+            <div class="fac"><p class="fn">Financial leverage</p><div class="frac2"></div><p class="fv"></p><div class="meter"><i></i></div><p class="fq">How many dollars of assets does each dollar of owners' money support?</p></div>
+          </div>
+          <p class="dup-res"></p>
+          <p class="fig-note"></p>
+          <div class="switch"></div>
+          <p class="fig-src"></p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step"><div>
+          <p class="tag">The identity</p>
+          <p>Net income over sales is the <span class="n-m">profit margin</span>. Sales over assets is <span class="n-t">asset turnover</span>. Assets over equity is <span class="n-l">financial leverage</span>, also called the equity multiplier.</p>
+          <p>Multiply the three and the sales terms cancel, then the assets terms cancel. What remains is net income over equity. This is true for every company in every year. It is arithmetic, not a theory.</p>
+        </div></div>
+        <div class="step" style="--c:var(--hd)"><div>
+          <p class="tag">Home Depot</p>
+          <p><span class="co c-hd">Home Depot</span> keeps <span class="n-m">{{HD.margin}}</span> of sales as profit and sells <span class="n-t">{{HD.turnD}}</span> for each dollar of assets. Both are good for a retailer, and neither is unusual.</p>
+          <p>The third piece is the unusual one. Each dollar of owners' money supports <span class="n-l">{{HD.multD}}</span> of assets. Years of borrowing to buy back shares left little equity, so a normal profit is divided by a small number.</p>
+        </div></div>
+        <div class="step" style="--c:var(--msft)"><div>
+          <p class="tag">Microsoft</p>
+          <p><span class="co c-msft">Microsoft</span> is the reverse. It keeps <span class="n-m">{{MSFT.margin}}</span> of sales, the highest margin of the course companies, because software is costly to write and cheap to copy.</p>
+          <p>Its turnover is low, <span class="n-t">{{MSFT.turnover}}</span>, and falling as it builds data centers: property is now {{MSFT.ppe}} of its assets. Leverage is only <span class="n-l">{{MSFT.mult}}</span>. It borrows little and keeps most of its profit, so its ROE gets almost no help from debt.</p>
+        </div></div>
+        <div class="step" style="--c:var(--cost)"><div>
+          <p class="tag">Costco</p>
+          <p><span class="co c-cost">Costco</span> holds prices close to cost on purpose, so its margin is only <span class="n-m">{{COST.margin}}</span>. Membership fees supply much of that profit.</p>
+          <p>It makes up for the margin with turnover of <span class="n-t">{{COST.turnover}}</span>, the highest here: a warehouse sells through its goods in about {{COST.invDays}}. Leverage of <span class="n-l">{{COST.mult}}</span> is moderate. Suppliers wait to be paid, so little of it is borrowed money.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prose">
+    <h3 class="reveal">Companies reach their returns by different routes</h3>
+    <p class="reveal">Leave leverage aside for a moment and look at the first two pieces together. Margin times turnover is profit per dollar of assets. A company can earn it with a wide margin on slow-moving assets, or with a thin margin on assets that turn over many times a year. The figure below places each course company by its margin and its turnover. Along each dashed curve, margin times turnover is the same, so every company on a curve earns the same profit per dollar of assets.</p>
+  </div>
+  <figure class="figure">
+    <div class="card fig-card" id="f-routes" style="--firm:var(--cost)"><svg class="play" viewBox="0 0 720 470" role="img" aria-label="Profit margin against asset turnover for each course company"></svg><p class="fig-src"></p></div>
+    <figcaption>Each dot is one company's latest fiscal year. Viking Therapeutics has no sales, so it has no margin and no place on the graph.</figcaption>
+  </figure>
+  <div class="prose">
+    <p class="reveal">The pattern follows industries. Grocery and discount stores compete on price, so margins are thin, and they earn their return by selling a lot, fast. Costco and Walmart sit far to the right and close to the floor. Software and drug companies sit high and to the left: Microsoft and Eli Lilly keep a large part of every sales dollar and need many dollars of assets for each dollar of sales. A regulated utility such as Duke Energy has the lowest turnover of all, because power plants and lines cost far more than one year of electric bills. Home Depot sits between the grocers and the rest. Home improvement goods sell more slowly than groceries, at better margins.</p>
+    <p class="reveal">This is why ROE is best judged against competitors. A margin of {{COST.margin}} would be a disaster at a software company and is normal for a warehouse club. Comparing Costco with Microsoft tells you they are in different industries. Comparing Costco with Walmart or Kroger tells you something about Costco.</p>
+  </div>
+
+  <div class="quiz"><div class="card">
+    <p class="k">Check yourself</p>
+    <p class="ask">Two retailers have the same profit margin and the same asset turnover. One has an ROE twice as high as the other. What must be different?</p>
+    <div class="opts">
+      <button data-fb="No. With the same margin and turnover, they earn the same profit per dollar of sales and per dollar of assets.">One is more profitable on each sale</button>
+      <button data-ok data-fb="Right. ROE is margin times turnover times leverage. If the first two match, the whole difference is leverage: the one with the higher ROE has about half as much equity for each dollar of assets.">One has less equity for each dollar of assets</button>
+      <button data-fb="No. Faster-selling goods would show up as a higher asset turnover, and turnover is the same.">One sells its goods faster</button>
+    </div>
+    <p class="fb"></p>
+  </div></div>
+</section>
+
+<!-- ============================ 2.3 ============================ -->
+<section id="s23" data-title="2.3 Leverage, and looking past it">
+  <div class="sec-head reveal"><p class="sec-no">Section 2.3</p><h2>Leverage amplifies ROE, on the upside and the downside</h2></div>
+  <div class="prose">
+    <p class="lead reveal">The third piece of ROE is different from the other two. Margin and turnover describe the business. Leverage describes how the business was paid for.</p>
+    <p class="reveal">To see what leverage does, take a company with no real-world complications. It has $100 of assets. In a good year the assets earn 15% before interest, and in a bad year 2%. Lenders charge 5% interest. There are no taxes. The only thing we change is how much of the $100 the company borrowed.</p>
+  </div>
+
+  <div class="band">
+    <div class="scrolly" id="sc-lever">
+      <div class="sticky">
+        <div class="fig-card" id="f-lever" style="--firm:var(--l)">
+          <div class="fig-head"><span class="fig-q">One business, financed two ways</span></div>
+          <svg viewBox="0 0 640 400" role="img" aria-label="Return on equity of a fictional company in a good year and a bad year, with and without debt"></svg>
+          <div class="ctl"><label>Financed with debt <input type="range" min="0" max="90" step="5" value="0"><output>$0</output></label></div>
+          <table class="lev"></table>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step"><div>
+          <p class="tag">No debt</p>
+          <p>The owners put up the whole $100. In a good year the assets earn $15 and all of it belongs to the owners: ROE is 15%. In a bad year the assets earn $2 and ROE is 2%.</p>
+          <p>With no debt, the owners earn exactly what the assets earn.</p>
+        </div></div>
+        <div class="step" style="--c:var(--l)"><div>
+          <p class="tag">Half debt, good year</p>
+          <p>Now the company borrows $50 and the owners put up only $50. Interest is 5% of $50, or $2.50.</p>
+          <p>In a good year the assets still earn $15. After interest, $12.50 is left for the owners, on $50 of equity. ROE is 25%. The assets earned more than the 5% the debt costs, and the owners kept the difference.</p>
+        </div></div>
+        <div class="step" style="--c:var(--garnet)"><div>
+          <p class="tag">Half debt, bad year</p>
+          <p>In a bad year the assets earn $2 and the lenders are still owed $2.50. The owners make up the difference. They lose $0.50 on $50 of equity, an ROE of −1%.</p>
+          <p>Nothing about the business changed between the two columns. The same assets earned the same amounts. Debt widened the range of what the owners receive.</p>
+        </div></div>
+        <div class="step" style="--c:var(--hd)"><div>
+          <p class="tag">Mostly debt</p>
+          <p>At $80 of debt the good year gives the owners 55% and the bad year costs them 10%. Drag the slider to try other amounts.</p>
+          <p>This is the reason a very high ROE should make you look at leverage before you admire the business. Home Depot's leverage of {{HD.mult}} is what turns a good return into a very high one. In a bad year the same leverage would work in reverse.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prose">
+    <h3 class="reveal">ROA and ROIC look past how the business was financed</h3>
+    <p class="reveal">We can now return to the question from Section 2.1. Home Depot's ROE of {{HD.roe}} divides its profit by a small amount of equity, because years of buybacks paid most of the equity back out to shareholders. Microsoft's owners supply far more of its assets, so its ROE of {{MSFT.roe}} gets much less help from leverage. To compare the two businesses we need measures of return that debt does not inflate. There are two.</p>
+  </div>
+  <div class="formulas">
+    <div style="--c:var(--garnet)"><h5>Return on equity</h5><div class="f"><span class="frac2"><span>Net income</span><span>Shareholders' equity</span></span></div><p>The owners' profit over the owners' money.</p></div>
+    <div style="--c:var(--t)"><h5>Return on assets (ROA)</h5><div class="f"><span class="frac2"><span>Net income</span><span>Total assets</span></span></div><p>Counts everything the company uses, whoever paid for it. But net income is after interest, so more debt still lowers ROA.</p></div>
+    <div style="--c:var(--l)"><h5>Return on invested capital (ROIC)</h5><div class="f"><span class="frac2"><span>Operating income × (1 − tax rate)</span><span>Debt + shareholders' equity</span></span></div><p>Interest is not subtracted, because the lenders' money is in the denominator. The tax rate is income taxes divided by income before taxes.</p></div>
+  </div>
+  <figure class="figure">
+    <div class="card fig-card" id="f-returns" style="--firm:var(--hd)"><div class="fig-head"><span class="fig-q">Three measures of return, three companies</span></div><svg class="play" viewBox="0 0 720 410" role="img" aria-label="Return on equity, return on assets and return on invested capital for Home Depot, Microsoft and Costco"></svg><p class="fig-src"></p></div>
+  </figure>
+  <div class="prose">
+    <p class="reveal">On ROE, Home Depot is far ahead. On return on assets the order changes: Microsoft earns {{MSFT.roa}} on its assets, Home Depot {{HD.roa}} and Costco {{COST.roa}}. On return on invested capital, which sets operating profit after tax against all the money lenders and owners have put in, Microsoft earns {{MSFT.roic}}, Home Depot {{HD.roic}} and Costco {{COST.roic}}. Once debt is out of the way the three businesses are much closer together than their ROEs suggest. For all three companies ROA is the lowest of the three measures, because it has the largest denominator, total assets.</p>
+    <p class="reveal">So is Home Depot the better business? Its ROE says yes by a wide margin. Its ROA and ROIC say it is a good business that has chosen to finance itself with a great deal of debt. Both statements are true, and an analyst who reads only ROE sees only the first.</p>
+  </div>
+
+  <div class="quiz"><div class="card">
+    <p class="k">Check yourself</p>
+    <p class="ask">A company with steady profits borrows money and uses it to buy back its own shares. Its sales, costs and assets do not change. What happens to ROE?</p>
+    <div class="opts">
+      <button data-ok data-fb="Right. Equity shrinks, so the same assets are divided by less equity and leverage rises. Net income falls a little because of the new interest, but in a good year ROE goes up. The business itself is no better than before.">It rises, because equity is smaller</button>
+      <button data-fb="No. Net income does fall by the interest on the new debt, but equity falls by much more in proportion. When the assets earn more than the debt costs, ROE rises.">It falls, because interest lowers net income</button>
+      <button data-fb="No. Margin and turnover are nearly unchanged, but leverage is one of the three pieces of ROE, and it has gone up.">It stays the same, because the business has not changed</button>
+    </div>
+    <p class="fb"></p>
+  </div></div>
+</section>
+
+<!-- ============================ 2.4 ============================ -->
+<section id="s24" data-title="2.4 Profitability">
+  <div class="sec-head reveal"><p class="sec-no">Section 2.4</p><h2>Each piece of ROE has its own set of ratios behind it</h2></div>
+  <div class="prose">
+    <p class="lead reveal">The three pieces of ROE are a map of the rest of the chapter. Behind each piece is a family of ratios that asks the same question in more detail.</p>
+  </div>
+  <div class="trio">
+    <article class="reveal" style="--c:var(--m);--i:0"><p class="when">Profit margin · net income ÷ sales</p><h4>Profitability ratios</h4><p><b>How much of each dollar of sales does the company keep?</b> Gross margin, operating margin, net margin.</p></article>
+    <article class="reveal" style="--c:var(--t);--i:1"><p class="when">Asset turnover · sales ÷ assets</p><h4>Efficiency ratios</h4><p><b>How hard does the company work its assets?</b> Asset turnover, inventory turnover, receivables and payables, the cash conversion cycle.</p></article>
+    <article class="reveal" style="--c:var(--l);--i:2"><p class="when">Financial leverage · assets ÷ equity</p><h4>Liquidity, leverage and coverage</h4><p><b>How much does the company owe, and can it pay?</b> Current, quick and cash ratios, debt ratios, interest coverage.</p></article>
+  </div>
+  <div class="prose">
+    <p class="reveal">Valuation ratios come last. They compare all of this with the price investors pay for the shares. We start with the first piece, profit margin.</p>
+    <h3 class="reveal">Each margin is a different line of the income statement divided by sales</h3>
+    <p class="reveal">The income statement takes costs off sales in a fixed order: first the direct cost of the goods or services sold, then the costs of running the company, then interest, taxes and anything else. A margin is the profit left at one of those lines, divided by sales. <dfn tabindex="0" data-def="Sales minus cost of goods sold, divided by sales.">Gross margin</dfn> stops after cost of goods sold. <dfn tabindex="0" data-def="Operating income divided by sales. Operating income is what is left after cost of goods sold and operating costs, before interest and taxes.">Operating margin</dfn> stops after operating costs. <dfn tabindex="0" data-def="Net income divided by sales. The first piece of ROE.">Net margin</dfn> is the bottom line, and it is the profit margin in ROE.</p>
+  </div>
+
+  <div class="band">
+    <div class="scrolly" id="sc-margin">
+      <div class="sticky">
+        <div class="fig-card" id="f-margin">
+          <div class="fig-head"><span class="fig-q"><b></b>: what is left of $100 of sales</span></div>
+          <svg viewBox="0 0 720 340" role="img" aria-label="What is left of one hundred dollars of sales after each group of costs"></svg>
+          <p class="fig-note"></p>
+          <div class="switch"></div>
+          <p class="fig-src"></p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step" style="--c:var(--m)"><div>
+          <p class="tag">Gross margin</p>
+          <p>Start with $100 of sales at <span class="co c-cost">Costco</span>. The merchandise itself takes most of it. What is left is a gross margin of <span class="n-m">{{COST.gross}}</span>.</p>
+          <p>That is very low for a retailer, and it is deliberate. Costco holds its markups down, and counts on members to keep coming back for the prices.</p>
+        </div></div>
+        <div class="step" style="--c:var(--t)"><div>
+          <p class="tag">Operating margin</p>
+          <p>Next come operating costs. At Costco those are payroll and the other costs of running its warehouses. After them, the operating margin is <span class="n-t">{{COST.op}}</span>.</p>
+          <p>Operating margin is the best single measure of how profitable the business itself is, because it comes before interest. It does not depend on how much the company borrowed.</p>
+        </div></div>
+        <div class="step" style="--c:var(--cost)"><div>
+          <p class="tag">Net margin</p>
+          <p>Last come interest, taxes and other items. Costco borrows little, so nearly all of that is tax. The net margin is {{COST.margin}}: about {{COST.cents}} cents of profit on each dollar of sales.</p>
+        </div></div>
+        <div class="step" style="--c:var(--msft)"><div>
+          <p class="tag">The same $100 at Microsoft</p>
+          <p><span class="co c-msft">Microsoft</span> keeps {{MSFT.gross}} after the cost of running its data centers and making its devices. Another copy of software costs almost nothing.</p>
+          <p>Research, selling and administration take the next slice, and the operating margin is {{MSFT.op}}. After taxes, the net margin is {{MSFT.margin}}. Microsoft keeps more than ten times as much of each sales dollar as Costco does.</p>
+        </div></div>
+        <div class="step" style="--c:var(--hd)"><div>
+          <p class="tag">And at Home Depot</p>
+          <p><span class="co c-hd">Home Depot</span> keeps {{HD.gross}} after the merchandise and the cost of getting it to the stores, more than twice Costco's gross margin. Store payroll, rent and administration bring the operating margin to {{HD.op}}.</p>
+          <p>Here the last step matters. Home Depot paid {{HD.interest}} of interest, on money borrowed to buy back stock and to buy the distributor SRS. Its net margin is {{HD.margin}}. The leverage that raises its ROE also costs it part of its margin.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prose">
+    <h3 class="reveal">A margin is judged against the company's own past and its competitors</h3>
+    <p class="reveal">One year's margin is a fact. It becomes information when it is set against two benchmarks. The first is the same company in earlier years: a margin that is falling asks for an explanation, and the explanation is usually found by seeing which group of costs grew faster than sales. The second is the closest competitors, who buy from the same suppliers and sell to the same customers. Use the buttons to switch between the three margins and the three companies.</p>
+  </div>
+  <figure class="figure">
+    <div class="card fig-card" id="use-margin"><div class="fig-head"><span class="fig-q"><b></b>: margins over time and against competitors</span></div><div class="tabs"></div><svg viewBox="0 0 760 310"></svg><p class="fig-note"></p><div class="switch"></div><p class="fig-src"></p></div>
+  </figure>
+  <div class="prose">
+    <p class="reveal">Comparisons across companies need care, because companies do not all put the same costs on the same line. Kohl's counts buying and distribution in operating costs. TJ Maxx and Ross count them, and store rent, in cost of goods sold. So their gross margins are not comparable, although their net margins are. When a gross margin looks out of line with competitors, check what each company includes in cost of goods sold before drawing a conclusion.</p>
+  </div>
+
+  <div class="quiz"><div class="card">
+    <p class="k">Check yourself</p>
+    <p class="ask">Two companies in the same industry have the same operating margin. One has a much lower net margin. Which explanation fits best?</p>
+    <div class="opts">
+      <button data-fb="No. Cost of goods sold comes before operating income. If it were higher, the operating margin would be lower too, unless other costs made up for it.">It pays more for the goods it sells</button>
+      <button data-ok data-fb="Right. Interest and taxes come between operating income and net income. A company with more debt pays more interest, so it keeps less of the same operating profit. Home Depot is the example in this chapter.">It has more debt, so it pays more interest</button>
+      <button data-fb="No. Store payroll is an operating cost, which is already taken out before operating income.">It spends more on store payroll</button>
+    </div>
+    <p class="fb"></p>
+  </div></div>
+</section>
+
+<!-- ============================ 2.5 ============================ -->
+<section id="s25" data-title="2.5 Efficiency">
+  <div class="sec-head reveal"><p class="sec-no">Section 2.5</p><h2>Efficiency ratios ask how hard a company works its assets</h2></div>
+  <div class="prose">
+    <p class="lead reveal">The second piece of ROE is asset turnover: the sales produced by each dollar of assets.</p>
+  </div>
+  <div class="formulas">
+    <div style="--c:var(--t)"><h5>Asset turnover</h5><div class="f"><span class="frac2"><span>Sales</span><span>Total assets</span></span></div><p>Dollars of sales in a year for each dollar of assets.</p></div>
+    <div style="--c:var(--t)"><h5>Inventory turnover</h5><div class="f"><span class="frac2"><span>Cost of goods sold</span><span>Inventory</span></span></div><p>How many times a year the shelves empty. Days in inventory = 365 ÷ inventory turnover.</p></div>
+    <div style="--c:var(--msft)"><h5>Days to collect</h5><div class="f"><span class="frac2"><span>Receivables</span><span>Sales</span></span>× 365</div><p>How long customers take to pay the company.</p></div>
+    <div style="--c:var(--l)"><h5>Days to pay</h5><div class="f"><span class="frac2"><span>Accounts payable</span><span>Purchases</span></span>× 365</div><p>How long the company takes to pay its suppliers. Purchases are cost of goods sold plus the increase in inventory.</p></div>
+  </div>
+  <div class="prose">
+    <p class="reveal"><span class="co c-cost">Costco</span> sold {{COST.sales}} from {{COST.assets}} of assets, a turnover of {{COST.turnover}}. Each warehouse stocks fewer than 4,000 items and displays them on the pallets they arrive on, so a plain building sells an enormous volume. No other company in this course has a turnover this high. <span class="co c-hd">Home Depot</span> turns its assets over {{HD.turnover}} a year. Part of the reason it is lower is that a large part of Home Depot's assets is goodwill: what it paid for companies such as SRS beyond the value of their stores, goods and customer lists. Goodwill adds to assets but is not something a store can sell. <span class="co c-msft">Microsoft</span> is lowest of the three at {{MSFT.turnover}}. Much of what it owns is data centers, and Microsoft pays for those before most of the sales they will bring in.</p>
+    <p class="reveal">A low turnover is not a sign of poor management. Industries need different assets. Duke Energy sells less than 20 cents a year for each dollar of assets, and other large utilities are close to that, because that is what power plants cost. Turnover is compared within an industry.</p>
+    <h3 class="reveal">Inventory, receivables and payables</h3>
+    <p class="reveal">Asset turnover treats all assets alike. The more detailed efficiency ratios look at the assets and liabilities that move every day: goods waiting to be sold, bills customers have not yet paid, and bills the company has not yet paid its suppliers. Each is easiest to read in days. Costco turns its inventory over {{COST.invTurn}} times a year, so its goods wait {{COST.invDays}} on average. Home Depot's wait {{HD.invDays}}, because customers expect every size of screw and pipe to be on the shelf, so Home Depot has to stock many items that sell slowly. Put the three clocks on one timeline and you get the cash conversion cycle.</p>
+  </div>
+
+  <div class="band">
+    <div class="scrolly" id="sc-cycle">
+      <div class="sticky">
+        <div class="fig-card" id="f-cycle">
+          <div class="fig-head"><span class="fig-q"><b></b>: following one batch of goods</span></div>
+          <svg viewBox="0 0 720 330" role="img" aria-label="Timeline of days in inventory, days to collect and days to pay"></svg>
+          <p class="fig-note"></p>
+          <div class="switch"></div>
+          <p class="fig-src"></p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step" style="--c:var(--t)"><div>
+          <p class="tag">Days in inventory</p>
+          <p>On day 0 the goods arrive at <span class="co c-cost">Costco</span> from the supplier. Three clocks start. The first is how long the goods wait to be sold: {{COST.invDays}}.</p>
+          <p>Goods go from the supplier through a depot to the sales floor on the same pallet, and with so few items to a warehouse, each one sells fast.</p>
+        </div></div>
+        <div class="step" style="--c:var(--msft)"><div>
+          <p class="tag">Days to collect</p>
+          <p>The second clock is how long the customer takes to pay after the sale. Costco's members pay at the register. Its receivables are mostly amounts due from suppliers, pharmacies' insurers and card companies, and they come to only {{COST.recDays}} of sales.</p>
+          <p>A company that sells to other businesses on credit can wait a month or more at this stage.</p>
+        </div></div>
+        <div class="step" style="--c:var(--l)"><div>
+          <p class="tag">Days to pay</p>
+          <p>The third clock runs the other way. Costco does not pay its supplier on day 0. It pays after {{COST.payDays}}.</p>
+          <p>For those days the supplier, not Costco, is financing the goods. Costco could wait longer. It often pays early, because suppliers give a discount for it.</p>
+        </div></div>
+        <div class="step" style="--c:var(--garnet)"><div>
+          <p class="tag">The cash conversion cycle</p>
+          <p>The <dfn tabindex="0" data-def="Days in inventory plus days to collect, minus days to pay. The number of days between paying for goods and being paid for them.">cash conversion cycle</dfn> is days in inventory plus days to collect, minus days to pay. For Costco it is {{COST.cycle}}.</p>
+          <p>Costco is paid for its goods at almost the same moment it pays for them. Its day-to-day business needs almost none of its own cash. That is a large part of how a company with a {{COST.margin}} margin earns a good return.</p>
+        </div></div>
+        <div class="step" style="--c:var(--hd)"><div>
+          <p class="tag">Home Depot</p>
+          <p><span class="co c-hd">Home Depot's</span> cycle is {{HD.cycle}}. Its goods wait {{HD.invDays}}, its customers take {{HD.recDays}} to pay, and it pays suppliers after {{HD.payDays}}.</p>
+          <p>Stock that sells slowly is the main reason. SRS also sells to contractors on credit, so more customers now pay later. For about two months of every cycle, Home Depot has paid for goods it has not yet been paid for, and its own money or its lenders' fills the gap.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prose">
+    <p class="reveal">The cash cycle shows who is financing the day-to-day business. A short or negative cycle means suppliers and customers are doing it. A long one means the company must find the money itself. Growing days in inventory deserve attention, because they can mean that goods are not selling. At a clothing store, what does not sell in season has to be marked down. Is it always good to pay suppliers as late as possible? No. Suppliers who are paid late may raise prices, withhold discounts or ship to someone else first.</p>
+  </div>
+  <figure class="figure">
+    <div class="card fig-card" id="use-eff"><div class="fig-head"><span class="fig-q"><b></b>: efficiency over time and against competitors</span></div><div class="tabs"></div><svg viewBox="0 0 760 310"></svg><p class="fig-note"></p><div class="switch"></div><p class="fig-src"></p></div>
+  </figure>
+
+  <div class="quiz"><div class="card">
+    <p class="k">Check yourself</p>
+    <p class="ask">A retailer's days in inventory rise from 60 to 85 while its sales are flat. What is the most likely reading?</p>
+    <div class="opts">
+      <button data-fb="Unlikely. Faster-selling goods would make days in inventory fall.">Its goods are selling faster</button>
+      <button data-ok data-fb="Right. The same sales are being made from a larger stock, so goods are sitting longer. That ties up cash, and for goods that go out of season it often leads to markdowns, which lower the gross margin later.">Goods are sitting longer, and markdowns may follow</button>
+      <button data-fb="No. Days to pay measures how long the retailer takes to pay suppliers. It is a separate clock from days in inventory.">It is paying its suppliers more slowly</button>
+    </div>
+    <p class="fb"></p>
+  </div></div>
+</section>
+
+<!-- ============================ 2.6 ============================ -->
+<section id="s26" data-title="2.6 Liquidity, leverage and coverage">
+  <div class="sec-head reveal"><p class="sec-no">Section 2.6</p><h2>How much does the company owe, and can it pay?</h2></div>
+  <div class="prose">
+    <p class="lead reveal">The third piece of ROE, leverage, raises the owners' return in good years. The ratios behind it ask what that costs in safety.</p>
+    <p class="reveal">They come in three groups. <strong>Liquidity ratios</strong> ask whether the company can pay what comes due this year. <strong>Leverage ratios</strong> describe who financed the assets. <strong>Coverage ratios</strong> ask how far profit can fall before it no longer covers the interest. Start with liquidity. A current asset is cash or something expected to turn into cash within a year. A current liability is a bill due within a year. The three liquidity ratios compare them, each one stricter than the last about what counts.</p>
+  </div>
+
+  <div class="band">
+    <div class="scrolly" id="sc-liq">
+      <div class="sticky">
+        <div class="fig-card" id="f-liq">
+          <div class="fig-head"><span class="fig-q"><b></b>: can it pay what is due this year?</span></div>
+          <svg viewBox="0 0 720 396" role="img" aria-label="Current assets against current liabilities, with the current, quick and cash ratios"></svg>
+          <p class="fig-note"></p>
+          <div class="switch"></div>
+          <p class="fig-src"></p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step" style="--c:var(--garnet)"><div>
+          <p class="tag">Current ratio</p>
+          <p>The <dfn tabindex="0" data-def="Current assets divided by current liabilities.">current ratio</dfn> sets everything that turns into cash within a year against everything due within a year. <span class="co c-hd">Home Depot's</span> is {{HD.current}}.</p>
+          <p>It has slightly more than $1 of current assets for each $1 it owes this year.</p>
+        </div></div>
+        <div class="step" style="--c:var(--t)"><div>
+          <p class="tag">Quick ratio</p>
+          <p>The <dfn tabindex="0" data-def="Current assets other than inventory, divided by current liabilities.">quick ratio</dfn> leaves out inventory, which has to be sold before it can pay anyone.</p>
+          <p>Most of Home Depot's current assets are goods on the shelf. Take them out and the ratio falls to {{HD.quick}}.</p>
+        </div></div>
+        <div class="step" style="--c:var(--cost)"><div>
+          <p class="tag">Cash ratio</p>
+          <p>The <dfn tabindex="0" data-def="Cash divided by current liabilities.">cash ratio</dfn> counts only the cash already on hand. Home Depot's is {{HD.cashR}}.</p>
+          <p>That looks alarming and is not. Home Depot sells goods every day, and those sales pay the bills as they come due. The ratios describe one date. The business is a flow.</p>
+        </div></div>
+        <div class="step" style="--c:var(--cost)"><div>
+          <p class="tag">Costco</p>
+          <p><span class="co c-cost">Costco's</span> current ratio is {{COST.current}}, almost the same as Home Depot's. Its cash ratio is {{COST.cashR}}, far higher.</p>
+          <p>Costco sells most goods before it pays for them, and its members pay their fees in advance, so cash piles up. Two companies with the same current ratio can be in very different positions.</p>
+        </div></div>
+        <div class="step" style="--c:var(--msft)"><div>
+          <p class="tag">Microsoft</p>
+          <p><span class="co c-msft">Microsoft's</span> current ratio is {{MSFT.current}}. It holds almost no inventory, so its quick ratio is nearly the same.</p>
+          <p>Much of what it owes this year is software that customers paid for in advance. Microsoft owes them a service, not cash. What is in the current liabilities matters as much as the total.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prose">
+    <p class="reveal">A low current ratio is a reason to look closer, not proof of trouble. Walmart runs with a current ratio below 1, because it sells most of its goods before it has to pay for them and cash arrives every day. Delta and each of the four airlines it is compared with here are below 1 as well, because tickets customers have already paid for count as a liability until they fly, and the airline owes a flight, not cash. A small store with Walmart's ratio would worry its lenders. A very high ratio is not automatically good either. Viking Therapeutics has the highest in the course, because the cash it raised from shareholders is waiting to be spent on research.</p>
+    <h3 class="reveal">Leverage ratios describe who financed the assets</h3>
+    <p class="reveal">Three ratios measure the same thing from different angles. The <strong>leverage ratio</strong>, debt divided by assets, is the share of assets paid for with borrowed money. The <strong>debt-equity ratio</strong> is dollars borrowed for each dollar of owners' money. The <strong>equity multiplier</strong>, assets divided by equity, is the leverage factor in ROE. Debt here means borrowing that pays interest. Bills owed to suppliers, taxes and other amounts that carry no interest are liabilities but not debt.</p>
+    <h3 class="reveal">Coverage ratios ask whether the company can afford the debt it has</h3>
+    <p class="reveal">How much a company owes matters less than whether it earns enough to pay the interest. The <dfn tabindex="0" data-def="Operating income divided by interest expense.">interest coverage ratio</dfn> is operating income divided by interest expense. A coverage of 4 means operating income could fall by three quarters and still cover the interest. The <strong>cash coverage ratio</strong> adds depreciation back to operating income, because depreciation is a cost that takes no cash this year.</p>
+  </div>
+  <figure class="figure">
+    <div class="card fig-card" id="f-debt"><div class="fig-head"><span class="fig-q"><b></b>: how much it owes, and whether it can pay the interest</span></div><svg viewBox="0 0 720 392"></svg><p class="fig-note"></p><div class="switch"></div><p class="fig-src"></p></div>
+  </figure>
+  <div class="prose">
+    <p class="reveal">Debt pays for {{HD.debtA}} of <span class="co c-hd">Home Depot's</span> assets, and it owes {{HD.debtE}} as much as its owners have in the business. Yet its operating income of {{HD.opinc}} covers its {{HD.interest}} of interest {{HD.cov}}. Home Depot can afford its debt comfortably in a normal year. <span class="co c-cost">Costco</span> pays for new warehouses from its own cash, so debt is only {{COST.debtA}} of its assets and its coverage is {{COST.cov}}. <span class="co c-msft">Microsoft</span> has paid for its growth mostly from the cash it earns: debt is {{MSFT.debtA}} of assets and coverage is {{MSFT.cov}}.</p>
+    <p class="reveal">How much debt is normal depends on the industry. Large utilities borrow for 40% to 50% of their assets, and interest coverage between 2 and 3 is normal for them. Customers pay every month and regulators set prices to cover interest too, so lenders see little risk. The same coverage at a carmaker would alarm its lenders. Use the figure below to compare each company with its own past and with its competitors.</p>
+  </div>
+  <figure class="figure">
+    <div class="card fig-card" id="use-safe"><div class="fig-head"><span class="fig-q"><b></b>: safety over time and against competitors</span></div><div class="tabs"></div><svg viewBox="0 0 760 310"></svg><p class="fig-note"></p><div class="switch"></div><p class="fig-src"></p></div>
+  </figure>
+
+  <div class="prose">
+    <h3 class="reveal">These ratios matter most in bad years</h3>
+    <p class="reveal">Firms generally have adequate resources to meet their liabilities in good times. Liquidity and coverage ratios become very important in bad times, such as the 2008 financial crisis and the 2020 COVID-19 outbreak. <span class="co c-dal">Delta Air Lines</span> in 2020 shows what a bad year looks like in the ratios, and which ratio told the truth.</p>
+  </div>
+
+  <div class="band">
+    <div class="scrolly" id="sc-delta">
+      <div class="sticky">
+        <div class="fig-card" id="f-delta" style="--firm:#7a4cc2">
+          <div class="fig-head"><span class="fig-q">Delta Air Lines through 2020</span></div>
+          <svg viewBox="0 0 760 400" role="img" aria-label="Delta Air Lines sales, operating income, debt and ratios from 2018 to 2022"></svg>
+          <p class="fig-note"></p>
+          <p class="fig-src"></p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step" style="--c:#7a4cc2"><div>
+          <p class="tag">Before</p>
+          <p>In 2019 Delta had sales of {{DALH.sales19}} and its operating income covered its interest {{DALH.cov19}} times. Its current ratio was only {{DALH.cur19}}, which is normal for an airline, and it held {{DALH.cash19}} of cash and short-term investments.</p>
+        </div></div>
+        <div class="step" style="--c:var(--garnet)"><div>
+          <p class="tag">2020</p>
+          <p>Travel stopped. Sales fell to {{DALH.sales20}} and Delta had an operating loss of {{DALH.loss}}. There was no operating income to cover the interest at all.</p>
+          <p>To survive, Delta borrowed {{DALH.borrowed}} during the year and held the cash.</p>
+        </div></div>
+        <div class="step" style="--c:#7a4cc2"><div>
+          <p class="tag">After</p>
+          <p>Sales recovered in 2021 and 2022, and operating income turned positive again. The debt did not go away. Delta's interest bill stayed far above its 2019 level, so coverage in 2022 was a fraction of what it had been.</p>
+        </div></div>
+        <div class="step" style="--c:var(--t)"><div>
+          <p class="tag">Which ratio told the truth?</p>
+          <p>Look at the current ratio. It rose from {{DALH.cur19}} to {{DALH.cur20}} in 2020, Delta's worst year, because the borrowed cash was sitting in current assets. Cash on hand rose to {{DALH.cash20}}.</p>
+          <p>Read alone, the liquidity ratios said Delta was safer in 2020 than in 2019. The interest coverage ratio highlighted the problems. No single ratio is enough.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="quiz"><div class="card">
+    <p class="k">Check yourself</p>
+    <p class="ask">In a crisis a company borrows a large sum on long-term debt and keeps it all in cash. What happens to its current ratio and its interest coverage?</p>
+    <div class="opts">
+      <button data-fb="No. Cash is a current asset and the new debt is long-term, so the current ratio rises. More debt means more interest, so coverage falls.">Both get worse</button>
+      <button data-ok data-fb="Right. Cash raises current assets while current liabilities are unchanged, so the current ratio improves. The new debt adds interest, and nothing has been added to operating income, so coverage falls. This is what Delta's ratios did in 2020.">The current ratio improves and coverage gets worse</button>
+      <button data-fb="No. Coverage is operating income over interest. Borrowing adds interest and does nothing for operating income.">Both improve</button>
+    </div>
+    <p class="fb"></p>
+  </div></div>
+</section>
+
+<!-- ============================ 2.7 ============================ -->
+<section id="s27" data-title="2.7 Valuation ratios">
+  <div class="sec-head reveal"><p class="sec-no">Section 2.7</p><h2>Valuation ratios compare what investors pay with what the statements show</h2></div>
+  <div class="prose">
+    <p class="lead reveal">Every ratio so far has used only the company's own statements. Valuation ratios bring in one number from outside: the price investors pay for the shares.</p>
+    <p class="reveal">The <strong>market-to-book ratio</strong> divides the market value of the shares by the book value of equity. The market value used here is the one each company prints on the cover of its 10-K, which counts only the shares held by outside investors. Shares held by insiders are left out, so both ratios below come out lower than they would on all the shares, by a little for most companies and by a lot where insiders own a large part. It asks how the market values the firm against what its owners have put in and left in. The <strong>price-to-earnings ratio</strong>, or P/E, divides the market value of the shares by net income. It asks what investors are paying for a dollar of this firm's earnings. You will often see P/E computed per share, as price per share over earnings per share. It is the same ratio: divide top and bottom by the number of shares and nothing changes.</p>
+  </div>
+
+  <div class="band">
+    <div class="scrolly" id="sc-value">
+      <div class="sticky">
+        <div class="fig-card" id="f-value">
+          <div class="fig-head"><span class="fig-q"><b></b>: market value against the statements</span></div>
+          <svg viewBox="0 0 720 396" role="img" aria-label="Book value of equity against market value of the shares, and the price as a multiple of earnings"></svg>
+          <p class="fig-note"></p>
+          <div class="switch"></div>
+          <p class="fig-src"></p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step" style="--c:var(--msft)"><div>
+          <p class="tag">Two values of the same equity</p>
+          <p>The blue square is <span class="co c-msft">Microsoft's</span> equity as its balance sheet records it. The red square is what investors paid for the shares. The areas are drawn to scale.</p>
+          <p>The balance sheet records what the owners put in and the profits the company kept. Investors pay for the profits they expect in the future.</p>
+        </div></div>
+        <div class="step" style="--c:var(--garnet)"><div>
+          <p class="tag">Market-to-book</p>
+          <p>Microsoft's market-to-book ratio is {{MSFT.mb}}. Investors pay that many dollars for each $1 of book equity.</p>
+          <p>A ratio above 1 says investors expect the company to earn more on its equity than they could earn elsewhere. For a company whose ROE is {{MSFT.roe}}, that is no surprise.</p>
+        </div></div>
+        <div class="step" style="--c:var(--garnet)"><div>
+          <p class="tag">Price-to-earnings</p>
+          <p>Microsoft's P/E is {{MSFT.pe}}. Each block in the strip is one year of this year's net income. At this year's profit, it would take that many years of earnings to add up to the price.</p>
+          <p>Nobody expects to wait that long, because investors expect the earnings to grow.</p>
+        </div></div>
+        <div class="step" style="--c:var(--hd)"><div>
+          <p class="tag">Home Depot</p>
+          <p><span class="co c-hd">Home Depot's</span> P/E is {{HD.pe}}, close to Microsoft's. Its market-to-book is {{HD.mb}}, several times higher.</p>
+          <p>The reason is the one behind its ROE. Buybacks left Home Depot with very little book equity, so anything divided by that equity is large. Market-to-book has the same small-denominator problem as ROE. P/E does not, because it uses earnings.</p>
+        </div></div>
+        <div class="step" style="--c:var(--cost)"><div>
+          <p class="tag">Costco</p>
+          <p><span class="co c-cost">Costco's</span> P/E is {{COST.pe}}, the highest of the three. Investors pay almost twice as much for a dollar of Costco's earnings as for a dollar of Microsoft's or Home Depot's.</p>
+          <p>The statements cannot tell you why. The next figure shows the three things a P/E depends on.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prose">
+    <h3 class="reveal">Growth, risk and interest rates move the P/E ratio</h3>
+    <p class="reveal">A simple model shows what a P/E should depend on. Suppose a company pays out half of its earnings each year, and earnings grow at a steady rate forever. Investors require a return equal to the risk-free rate, which is the interest rate on safe bonds, plus beta times a market risk premium of 5%. Beta measures how risky the firm is against the market as a whole, and 1 is average. The price of such a stock is its dividend divided by the required return minus the growth rate. The dividend in that formula is next year's, which is 50% of next year's earnings, so dividing both sides by next year's earnings gives P/E = 50% ÷ (required return − growth). The formula works only when growth is below the required return. Move the sliders.</p>
+  </div>
+  <figure class="figure">
+    <div class="card fig-card" id="f-pe" style="--firm:var(--garnet)">
+      <div class="fig-head"><span class="fig-q">What moves a P/E</span></div>
+      <div class="ctl">
+        <label>Growth in earnings <input type="range" data-k="g" min="0" max="6" step="0.5" value="4"><output>4.0%</output></label>
+        <label>Beta <input type="range" data-k="beta" min="0.4" max="1.6" step="0.1" value="1"><output>1.0</output></label>
+        <label>Risk-free rate <input type="range" data-k="rate" min="1" max="8" step="0.5" value="4"><output>4.0%</output></label>
+      </div>
+      <p class="pe-line l1"></p><p class="pe-line l2"></p>
+      <p class="pe-big"></p><p class="pe-line l3"></p>
+      <div class="strip"></div><p class="pe-line">each block is one year of next year's earnings</p>
+    </div>
+  </figure>
+  <div class="prose">
+    <p class="reveal">Three things move the result. <strong>Growth potential:</strong> investors pay more today for earnings that will be larger later. <strong>Riskiness of the firm:</strong> the less certain the earnings, the less investors pay for each dollar of them. <strong>Interest rates:</strong> when the risk-free rate rises, a dollar of future earnings is worth less today, and P/E ratios fall across the whole market. A high P/E is therefore not a verdict that a stock is expensive, and a low one is not a verdict that it is cheap. Each is a statement about what investors expect.</p>
+    <p class="reveal">The same reasoning applies to the stock market as a whole, and history shows how far the market's P/E can move.</p>
+  </div>
+
+  <div class="band">
+    <div class="scrolly" id="sc-hist">
+      <div class="sticky">
+        <div class="fig-card" id="f-hist" style="--firm:var(--msft)">
+          <div class="fig-head"><span class="fig-q">The P/E of the U.S. stock market since 1871</span></div>
+          <svg viewBox="0 0 760 372" role="img" aria-label="Price to earnings ratio of the United States stock market since 1871"></svg>
+          <p class="fig-note"></p>
+          <p class="fig-src" style="display:block">Source: Robert Shiller, online stock market data. Price of the S&amp;P composite index divided by its earnings over the last twelve months.</p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step" style="--c:var(--msft)"><div>
+          <p class="tag">A century and a half</p>
+          <p>Each point is the price of the U.S. stock market divided by its earnings over the last twelve months. The ratio has been as low as {{MKT.lo}} and as high as about {{MKT.hi}}.</p>
+        </div></div>
+        <div class="step" style="--c:var(--garnet)"><div>
+          <p class="tag">The middle</p>
+          <p>In half of all months since 1871 the market's P/E has been below {{MKT.median}}. The latest figure, for {{MKT.lastYear}}, is {{MKT.last}}.</p>
+          <p>By the standard of its own history, investors today are paying a high price for a dollar of earnings.</p>
+        </div></div>
+        <div class="step" style="--c:var(--t)"><div>
+          <p class="tag">A high price</p>
+          <p>A high P/E can mean a high price. In the late 1990s investors paid more and more for each dollar of earnings, expecting internet companies to grow without limit. Prices rose much faster than earnings did.</p>
+        </div></div>
+        <div class="step" style="--c:var(--t)"><div>
+          <p class="tag">Or collapsed earnings</p>
+          <p>Or it can mean that earnings collapsed. The highest P/E on record came during the financial crisis, when profits had almost vanished. Stocks were not expensive then. The denominator was tiny.</p>
+          <p>Always ask which half of the ratio moved.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="quiz"><div class="card">
+    <p class="k">Check yourself</p>
+    <p class="ask">A company's P/E rises from 15 to 60 in one year, and its share price fell during that year. What happened?</p>
+    <div class="opts">
+      <button data-fb="No. If investors were paying more, the price would have risen. It fell.">Investors became much more optimistic</button>
+      <button data-ok data-fb="Right. The price is the numerator and it fell, so the denominator must have fallen much further. Earnings dropped by more than three quarters. A very high P/E often signals collapsed earnings, as it did for the whole market in 2009.">Its earnings fell much more than its price</button>
+      <button data-fb="No. A lower interest rate would raise prices, and P/E with them. Here the price fell.">Interest rates fell</button>
+    </div>
+    <p class="fb"></p>
+  </div></div>
+</section>
+
+<!-- ============================ 2.8 ============================ -->
+<section id="s28" data-title="2.8 Reading ratios with care">
+  <div class="sec-head reveal"><p class="sec-no">Section 2.8</p><h2>Ask the same five questions of every ratio</h2></div>
+  <div class="prose">
+    <p class="lead reveal">There are more ratios than anyone can memorize, and analysts invent new ones all the time. You do not need a list. You need a habit.</p>
+    <p class="reveal">Whenever you meet a ratio, in this course or in an analyst's report, ask five things about it.</p>
+  </div>
+  <div class="keys">
+    <p class="reveal"><b>How is it computed?</b> Know exactly which lines of which statement are on the top and the bottom.</p>
+    <p class="reveal"><b>What is it trying to tell us?</b> Each ratio answers one question about the business.</p>
+    <p class="reveal"><b>What is the unit of measurement?</b> A percentage, a number of times, a number of days or a number of dollars.</p>
+    <p class="reveal"><b>What are the appropriate benchmarks?</b> The company's own past and its closest competitors.</p>
+    <p class="reveal"><b>How can we use it to improve corporate performance?</b> A ratio is useful when it points to something a manager can change.</p>
+  </div>
+  <div class="prose">
+    <h3 class="reveal">Ratios mislead in predictable ways</h3>
+    <p class="reveal">Ratios are quick to compute and easy to compare, which is why they are used everywhere. They also fail in a small number of known ways. Each of the six below has a case among the course companies.</p>
+  </div>
+  <div class="six" id="limits">
+    <article class="reveal" style="--c:var(--msft);--i:0"><h4>It is often not clear which ratios matter most for a firm or an industry</h4><p></p></article>
+    <article class="reveal" style="--c:var(--t);--i:1"><h4>A firm in several businesses has no clean benchmark</h4><p></p></article>
+    <article class="reveal" style="--c:var(--cost);--i:2"><h4>International competitors follow different accounting rules</h4><p></p></article>
+    <article class="reveal" style="--c:var(--l);--i:0"><h4>Firms make different accounting choices and use different fiscal years</h4><p></p></article>
+    <article class="reveal" style="--c:var(--hd);--i:1"><h4>An unusually large item can throw off a ratio</h4><p></p></article>
+    <article class="reveal" style="--c:var(--garnet);--i:2"><h4>A small denominator makes a huge ratio</h4><p></p></article>
+  </div>
+  <div class="prose">
+    <p class="reveal">The last of these is the story of this chapter. Home Depot's ROE is far above 100% because its equity is small, and a few years ago its equity was so small that the ratio stopped meaning anything. When a ratio is far outside the usual range, look at the denominator first.</p>
+    <h3 class="reveal">Which company is which?</h3>
+    <p class="reveal">If the ratios in this chapter describe businesses, you should be able to recognize a business from its ratios alone. Here are five of the course companies with their names removed.</p>
+  </div>
+  <figure class="figure">
+    <div class="card fig-card" id="f-which" style="--firm:var(--garnet)"><table class="which"></table><p class="which-say"></p></div>
+  </figure>
+
+  <div class="prose"><h3 class="reveal">Key points</h3></div>
+  <div class="keys">
+    <p class="reveal">In theory profit, the stock price, shareholder value and firm value are aligned. They diverge when a manager raises this year's profit at the expense of later years.</p>
+    <p class="reveal">Return on equity is net income divided by shareholders' equity. It is the product of profit margin, asset turnover and financial leverage.</p>
+    <p class="reveal">Companies reach their returns by different routes: Microsoft on margin, Costco on turnover, Home Depot on leverage. The routes follow industries, so ratios are judged against competitors and the company's own past.</p>
+    <p class="reveal">Leverage amplifies ROE in both directions. Return on assets and return on invested capital compare businesses with the financing set aside.</p>
+    <p class="reveal">Margins, efficiency ratios, and liquidity, leverage and coverage ratios each explain one piece of ROE in more detail. Liquidity and coverage matter most in bad years.</p>
+    <p class="reveal">Valuation ratios compare the market's price with the statements. Growth, risk and interest rates move the P/E.</p>
+    <p class="reveal">Ratios mislead in predictable ways. When one looks extreme, check the denominator, the accounting and the benchmark before drawing a conclusion.</p>
+  </div>
+
+  <div class="next"><div class="card">
+    <p class="k">Up next</p>
+    <h3>Chapter 3: Cost of Capital</h3>
+    <p>Ratios describe what a company earned. The next question is what investors require it to earn, and that depends on risk.</p>
+  </div></div>
+</section>
+
+</main>
+
+<script src="../decks/deck/lib.js?v=114"></script>
+<script src="book.js?v=1"></script>
+<script src="ch02.js?v=2"></script>
+</body>
+</html>

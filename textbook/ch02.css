@@ -1,0 +1,103 @@
+/* Chapter 2 only. Everything shared lives in book.css. */
+:root {
+  --hd: #e8641b; --msft: #2378c9; --cost: #12946b;
+  --m: #b3203a;   /* profit margin */
+  --t: #c98a1b;   /* asset turnover */
+  --l: #5b5bd6;   /* financial leverage */
+  --firm: #e8641b;
+}
+.c-hd { --c: var(--hd); } .c-msft { --c: var(--msft); } .c-cost { --c: var(--cost); } .c-dal { --c: #7a4cc2; }
+.n-m { color: var(--m); font-weight: 600; } .n-t { color: #a26d0d; font-weight: 600; } .n-l { color: var(--l); font-weight: 600; }
+.hero.ch2 { background: radial-gradient(900px 520px at 85% 0%, rgba(35,120,201,.55), transparent 60%),
+              radial-gradient(700px 480px at 0% 100%, rgba(18,148,107,.42), transparent 60%),
+              radial-gradient(600px 400px at 55% 110%, rgba(232,100,27,.42), transparent 60%),
+              linear-gradient(135deg, #14122b 0%, #2a1650 45%, #3b0d24 100%); }
+.rail { gap: 11px; }
+
+/* svg text and motion */
+.fig-card svg, .figure svg { width: 100%; height: auto; display: block; overflow: visible; font-family: var(--body); }
+svg .th { font-family: var(--head); font-weight: 700; }
+svg .anim { transition: all .7s cubic-bezier(.2,.8,.2,1); }
+svg .fade { transition: opacity .55s ease; }
+svg .halo { paint-order: stroke; stroke: #fff; stroke-width: 5px; stroke-linejoin: round; }
+.figure .fig-card { padding: 24px 28px 16px; }
+.play .pop { opacity: 0; transition: opacity .6s ease; transition-delay: calc(var(--i, 0) * 70ms); }
+.play.in .pop { opacity: 1; }
+
+/* four goals, and other card rows */
+.quad { max-width: 1040px; margin: 34px auto; padding: 0 24px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.quad article, .six article { background: var(--paper); border-radius: 18px; box-shadow: var(--shadow); padding: 0 20px 20px; overflow: hidden; transition-delay: calc(var(--i) * 110ms); }
+.quad article::before, .six article::before { content: ""; display: block; height: 7px; margin: 0 -20px 18px; background: var(--c); }
+.quad h4, .six h4 { font-family: var(--head); font-size: 20px; margin: 0 0 6px; letter-spacing: -.01em; line-height: 1.2; }
+.quad p, .six p { margin: 0; font-size: 16px; line-height: 1.5; color: var(--ink2); }
+.six p b { color: var(--ink); font-weight: 600; }
+.six { max-width: 1040px; margin: 34px auto; padding: 0 24px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+@media (max-width: 860px) { .quad { grid-template-columns: 1fr 1fr; } .six { grid-template-columns: 1fr; } }
+
+/* a ratio worked out for one company */
+.calc { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 10px 0 8px; font-size: 16px; }
+.frac2 { display: inline-grid; text-align: center; line-height: 1.25; }
+.frac2 span:first-child { border-bottom: 2px solid currentColor; padding: 0 6px 2px; }
+.frac2 span:last-child { padding: 2px 6px 0; }
+.calc b { font-family: var(--head); font-size: 26px; color: var(--c); }
+.trio .who { font-family: var(--head); font-size: 23px; margin: 2px 0 2px; }
+
+/* formula boxes inside the prose */
+.formulas { max-width: 940px; margin: 26px auto; padding: 0 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; }
+.formulas div { background: var(--paper); border-radius: 16px; box-shadow: var(--shadow); padding: 16px 18px; border-top: 5px solid var(--c, var(--garnet)); }
+.formulas h5 { font-family: var(--head); font-size: 17px; margin: 0 0 8px; }
+.formulas .f { font-size: 15.5px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.formulas p { margin: 8px 0 0; font-size: 14.5px; color: var(--ink2); line-height: 1.45; }
+
+/* ROE = margin x turnover x leverage */
+.dup { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; gap: 8px; align-items: stretch; }
+.dup .op { align-self: center; font-family: var(--head); font-weight: 800; font-size: 26px; color: var(--ink2); }
+.fac { --c: var(--m); border-radius: 16px; padding: 12px 12px 10px; background: color-mix(in srgb, var(--c) 8%, #fff); border: 1.5px solid color-mix(in srgb, var(--c) 30%, #fff); min-width: 0; }
+.fac:nth-of-type(2) { --c: var(--t); } .fac:nth-of-type(3) { --c: var(--l); }
+.fac .fn { font-family: var(--head); font-weight: 700; font-size: 16px; margin: 0 0 6px; color: color-mix(in srgb, var(--c) 80%, #000); }
+.fac .frac2 { font-size: 15px; display: grid; margin-bottom: 6px; }
+.fac .frac2 s { color: #b9b4bd; }
+.fac .fv { font-family: var(--head); font-weight: 800; font-size: clamp(24px, 2.6vw, 34px); line-height: 1; margin: 0 0 8px; color: color-mix(in srgb, var(--c) 82%, #000); transition: opacity .4s; }
+.fac .meter { height: 8px; border-radius: 99px; background: color-mix(in srgb, var(--c) 14%, #fff); overflow: hidden; }
+.fac .meter i { display: block; height: 100%; width: 0; border-radius: 99px; background: var(--c); transition: width .8s cubic-bezier(.2,.8,.2,1); }
+.fac .fq { font-size: 13.5px; line-height: 1.35; color: var(--ink2); margin: 7px 0 0; }
+.dup-res { margin: 14px 0 0; padding: 12px 16px; border-radius: 14px; background: var(--ink); color: #fff; font-family: var(--head); font-weight: 700; font-size: clamp(17px, 1.8vw, 22px); transition: opacity .4s; }
+.dup-res b { color: #ffd98a; }
+@media (max-width: 640px) { .dup { grid-template-columns: 1fr; } .dup .op { justify-self: center; } }
+
+/* sliders and small tables under a figure */
+.ctl { display: grid; gap: 8px; margin: 10px 0 6px; font-size: 15.5px; }
+.ctl label { display: grid; grid-template-columns: 11em 1fr 3.6em; gap: 12px; align-items: center; color: var(--ink2); }
+.ctl output { text-align: right; font-weight: 700; color: var(--ink); }
+.ctl input[type=range] { width: 100%; accent-color: var(--garnet); }
+table.lev { width: 100%; border-collapse: collapse; font-size: 15px; margin-top: 8px; }
+table.lev th { text-align: right; font-family: var(--head); font-size: 13.5px; color: var(--ink2); padding: 2px 6px; }
+table.lev td { padding: 3px 6px; border-top: 1px solid var(--rule); text-align: right; }
+table.lev td:first-child, table.lev th:first-child { text-align: left; }
+table.lev tr.tot td { font-weight: 700; border-top: 2px solid var(--ink); }
+.tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 10px; }
+.tabs button { font: inherit; font-size: 15px; font-weight: 600; border: 1.5px solid var(--rule); background: #fff; color: var(--ink2); border-radius: 10px; padding: 5px 13px; cursor: pointer; transition: all .2s; }
+.tabs button.on { background: var(--ink); border-color: var(--ink); color: #fff; }
+.pe-big { font-family: var(--head); font-weight: 800; font-size: clamp(54px, 7vw, 86px); line-height: 1; color: var(--garnet); margin: 6px 0 2px; }
+.pe-line { font-size: 15.5px; color: var(--ink2); margin: 2px 0; }
+.strip { display: flex; gap: 2px; margin: 10px 0 4px; height: 28px; }
+.strip i { flex: 1; background: var(--garnet); border-radius: 3px; transition: opacity .3s; }
+
+/* which company is which */
+table.which { width: 100%; border-collapse: collapse; font-size: 16px; }
+table.which th, table.which td { padding: 7px 8px; text-align: right; border-bottom: 1px solid var(--rule); }
+table.which td:first-child, table.which th:first-child { text-align: left; }
+table.which th button { font: inherit; font-family: var(--head); font-weight: 700; border: 1.5px solid var(--rule); background: #fff; border-radius: 10px; padding: 4px 10px; cursor: pointer; white-space: nowrap; }
+table.which th button.open { background: var(--ink); color: #fff; border-color: var(--ink); cursor: default; }
+table.which td.key { background: #fdf3d2; font-weight: 700; }
+.which-say { min-height: 3.2em; margin: 12px 0 0; font-size: 16px; line-height: 1.5; }
+
+/* key points and numbered questions */
+.keys { max-width: 720px; margin: 20px auto; padding: 0 24px; counter-reset: k; display: grid; gap: 12px; }
+.keys p { margin: 0; padding: 14px 18px 14px 62px; background: var(--paper); border-radius: 16px; box-shadow: var(--shadow); position: relative; font-size: 17.5px; line-height: 1.5; }
+.keys p::before { counter-increment: k; content: counter(k); position: absolute; left: 16px; top: 13px; width: 32px; height: 32px; border-radius: 50%; background: var(--garnet); color: #fff; font-family: var(--head); font-weight: 700; display: grid; place-items: center; }
+@media (max-width: 960px) { .ctl label { grid-template-columns: 8em 1fr 3.4em; } table.lev { font-size: 13.5px; } }
+
+#f-which { overflow-x: auto; }
+#f-lever svg { max-height: 38vh; }
+#f-lever table.lev td, #f-lever table.lev th { padding-top: 5px; padding-bottom: 5px; }

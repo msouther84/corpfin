@@ -1,0 +1,6544 @@
+{
+ "as_of": "2026-12-14",
+ "source": "SEC EDGAR 10-K filings (XBRL data files); $ millions",
+ "firms": {
+  "AAPL": {
+   "fy_end": "2026-09-26",
+   "filing": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+   "fy_start": "2025-09-27",
+   "filings": [
+    {
+     "form": "8-K",
+     "filed": "2025-10-30",
+     "period": "2025-10-30"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-12-05",
+     "period": "2025-12-04"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-01-02",
+     "period": "2025-12-30"
+    },
+    {
+     "form": "DEF 14A",
+     "filed": "2026-01-08",
+     "period": "2026-02-24",
+     "meeting": "2026-02-24"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-01-29",
+     "period": "2026-01-29"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2026-01-30",
+     "period": "2025-12-27"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-02-24",
+     "period": "2026-02-24"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-04-20",
+     "period": "2026-04-17"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-04-30",
+     "period": "2026-04-30"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2026-05-01",
+     "period": "2026-03-28"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-07-30",
+     "period": "2026-07-30"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2026-07-31",
+     "period": "2026-06-27"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-11-02",
+     "period": "2026-11-02"
+    },
+    {
+     "form": "10-K",
+     "filed": "2026-11-03",
+     "period": "2026-09-26"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-11-09",
+     "period": "2026-11-05"
+    }
+   ],
+   "auditor": "Ernst & Young LLP",
+   "public_float": {
+    "value": 3647099.0,
+    "as_of": "2026-03-27"
+   },
+   "shares_outstanding": {
+    "value": 14532.2,
+    "as_of": "2026-10-23"
+   },
+   "segments": {
+    "basis": "product or service",
+    "rows": [
+     {
+      "label": "iPhone",
+      "value": 254098.0,
+      "prior": 209586.0
+     },
+     {
+      "label": "Service",
+      "value": 123301.0,
+      "prior": 109158.0
+     },
+     {
+      "label": "Mac",
+      "value": 37929.0,
+      "prior": 33708.0
+     },
+     {
+      "label": "Wearables, Home and Accessories",
+      "value": 35577.0,
+      "prior": 35686.0
+     },
+     {
+      "label": "iPad",
+      "value": 27929.0,
+      "prior": 28023.0
+     }
+    ]
+   },
+   "tax": {
+    "statutory": 33440.0,
+    "items": [
+     {
+      "label": "Foreign operations",
+      "value": -5204.0,
+      "detail": [
+       {
+        "label": "Lower tax rate in Singapore",
+        "value": -5492.0
+       },
+       {
+        "label": "Lower tax rate in Ireland",
+        "value": -3464.0
+       },
+       {
+        "label": "Minimum tax charged by Singapore",
+        "value": 2510.0
+       },
+       {
+        "label": "Other items, other countries",
+        "value": 2341.0
+       },
+       {
+        "label": "U.S. rules on foreign profits, net",
+        "value": -2307.0
+       },
+       {
+        "label": "Other items in Ireland",
+        "value": 897.0
+       },
+       {
+        "label": "Other items in Singapore",
+        "value": 311.0
+       }
+      ]
+     },
+     {
+      "label": "Tax credits",
+      "value": -2167.0,
+      "detail": [
+       {
+        "label": "Research credit",
+        "value": -1894.0
+       },
+       {
+        "label": "Other tax credits",
+        "value": -273.0
+       }
+      ]
+     },
+     {
+      "label": "Other items",
+      "value": 993.0,
+      "detail": [
+       {
+        "label": "Other items",
+        "value": 993.0
+       }
+      ]
+     }
+    ]
+   },
+   "income_as_filed": {
+    "lines": [
+     {
+      "label": "Net sales",
+      "value": 478834.0,
+      "bucket": "revenue"
+     },
+     {
+      "label": "Cost of sales",
+      "value": 245232.0,
+      "bucket": "cogs"
+     },
+     {
+      "label": "Gross margin",
+      "value": 233602.0,
+      "kind": "total"
+     },
+     {
+      "label": "Research and development",
+      "value": 45765.0,
+      "bucket": "rnd"
+     },
+     {
+      "label": "Selling, general and administrative",
+      "value": 29774.0,
+      "bucket": "sga"
+     },
+     {
+      "label": "Total operating expenses",
+      "value": 75539.0,
+      "kind": "total"
+     },
+     {
+      "label": "Operating income",
+      "value": 158063.0,
+      "kind": "total"
+     },
+     {
+      "label": "Other income/(expense), net",
+      "value": 1174.0,
+      "bucket": "nonop"
+     },
+     {
+      "label": "Income before provision for income taxes",
+      "value": 159237.0,
+      "kind": "total"
+     },
+     {
+      "label": "Provision for income taxes",
+      "value": 27062.0,
+      "bucket": "tax"
+     },
+     {
+      "label": "Net income",
+      "value": 132175.0,
+      "kind": "total"
+     }
+    ],
+    "partial": false,
+    "standard": [
+     {
+      "key": "revenue",
+      "label": "Revenue",
+      "value": 478834.0
+     },
+     {
+      "key": "cogs",
+      "label": "Cost of revenue",
+      "value": -245232.0
+     },
+     {
+      "key": "sga",
+      "label": "Selling, general and administrative",
+      "value": -29774.0
+     },
+     {
+      "key": "rnd",
+      "label": "Research and development",
+      "value": -45765.0
+     },
+     {
+      "key": "nonop",
+      "label": "Other non-operating items",
+      "value": 1174.0
+     },
+     {
+      "key": "tax",
+      "label": "Income taxes",
+      "value": -27062.0
+     }
+    ],
+    "net_income": 132175.0,
+    "gap": 0.0
+   },
+   "tenk_parts": {
+    "total_words": 34500,
+    "parts": [
+     {
+      "label": "Business",
+      "items": [
+       "1"
+      ],
+      "words": 2975
+     },
+     {
+      "label": "Risk factors",
+      "items": [
+       "1A"
+      ],
+      "words": 12332
+     },
+     {
+      "label": "Properties, legal and other",
+      "items": [
+       "1B",
+       "1C",
+       "2",
+       "3",
+       "4"
+      ],
+      "words": 1272
+     },
+     {
+      "label": "The company's stock",
+      "items": [
+       "5",
+       "6"
+      ],
+      "words": 525
+     },
+     {
+      "label": "Management's discussion (MD&A)",
+      "items": [
+       "7",
+       "7A"
+      ],
+      "words": 3172
+     },
+     {
+      "label": "Financial statements",
+      "items": [
+       "8s"
+      ],
+      "words": 1265
+     },
+     {
+      "label": "Notes to the statements",
+      "items": [
+       "8n"
+      ],
+      "words": 8374
+     },
+     {
+      "label": "Controls",
+      "items": [
+       "9",
+       "9A",
+       "9B"
+      ],
+      "words": 809
+     },
+     {
+      "label": "Directors and pay",
+      "items": [
+       "10",
+       "11",
+       "12",
+       "13",
+       "14"
+      ],
+      "words": 185
+     },
+     {
+      "label": "Exhibits",
+      "items": [
+       "15",
+       "16"
+      ],
+      "words": 2267
+     }
+    ]
+   },
+   "tenk_examples": [
+    {
+     "part": "Risk factors",
+     "title": "Google search payments at legal risk",
+     "summary": "Apple is paid by Google to make Google the search engine on Apple devices, and a U.S. antitrust case against Google (now on appeal) could end with a court order that stops Google from making those payments.",
+     "anchor": "For example, the Company earns revenue from licensing arrangements with",
+     "quote": "For example, the Company earns revenue from licensing arrangements with Google LLC (\u201cGoogle\u201d) and other companies to offer their search services on the Company\u2019s platforms and applications, and certain of these arrangements are currently subject to government investigations and legal proceedings."
+    },
+    {
+     "part": "Properties, legal and other",
+     "title": "EU fines over App Store rules",
+     "summary": "The European Commission fined Apple 500 million euros in April 2025 over its App Store rules, and a second open investigation under the same law could bring fines of up to 10% of Apple's worldwide annual sales.",
+     "anchor": "On April 23, 2025, the Commission fined the Company",
+     "quote": "On April 23, 2025, the Commission fined the Company \u20ac500 million in the Article 5(4) Investigation and issued a cease and desist order requiring the Company to remove technical and commercial restrictions that prevent developers from steering users to alternative distribution channels outside the App Store."
+    },
+    {
+     "part": "Management's discussion (MD&A)",
+     "title": "Promised payments to manufacturers",
+     "summary": "Apple has committed to buy $89.7 billion of components and assembly work from its outside manufacturers, $82.7 billion of it within the next 12 months, and this commitment is not recorded as a liability on the balance sheet.",
+     "anchor": "As of September 26, 2026, the Company had manufacturing purchase",
+     "quote": "As of September 26, 2026, the Company had manufacturing purchase obligations of $89.7 billion, with $82.7 billion payable within 12 months."
+    },
+    {
+     "part": "Notes to the statements",
+     "title": "Products built by outside partners in Asia",
+     "summary": "Substantially all of Apple's hardware is manufactured by outside partners located mainly in China mainland, India, Japan, South Korea, Taiwan and Vietnam, rather than in factories Apple owns.",
+     "anchor": "hardware products are manufactured by outsourcing partners that are located",
+     "quote": "Substantially all of the Company\u2019s hardware products are manufactured by outsourcing partners that are located primarily in China mainland, India, Japan, South Korea, Taiwan and Vietnam."
+    }
+   ]
+  },
+  "MSFT": {
+   "fy_end": "2026-06-30",
+   "filing": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+   "fy_start": "2025-06-30",
+   "filings": [
+    {
+     "form": "8-K",
+     "filed": "2025-07-01",
+     "period": "2025-07-01"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-07-30",
+     "period": "2025-07-30"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-09-30",
+     "period": "2025-09-24"
+    },
+    {
+     "form": "DEF 14A",
+     "filed": "2025-10-21",
+     "period": "2025-12-05",
+     "meeting": "2025-12-05"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2025-10-29",
+     "period": "2025-09-30"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-10-29",
+     "period": "2025-10-28"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-12-08",
+     "period": "2025-12-05"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2026-01-28",
+     "period": "2025-12-31"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-01-28",
+     "period": "2026-01-28"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2026-04-29",
+     "period": "2026-03-31"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-04-29",
+     "period": "2026-04-29"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-05-14",
+     "period": "2026-05-13"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-06-05",
+     "period": "2026-06-02"
+    },
+    {
+     "form": "10-K",
+     "filed": "2026-07-29",
+     "period": "2026-06-30"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-07-29",
+     "period": "2026-07-29"
+    }
+   ],
+   "auditor": "Deloitte & Touche LLP",
+   "public_float": {
+    "value": 3600000.0,
+    "as_of": "2025-12-31"
+   },
+   "shares_outstanding": {
+    "value": 7425.5,
+    "as_of": "2026-07-23"
+   },
+   "segments": {
+    "basis": "product or service",
+    "rows": [
+     {
+      "label": "Server Products And Cloud Services",
+      "value": 129425.0,
+      "prior": 98435.0
+     },
+     {
+      "label": "Microsoft Three Six Five Commercial Products And Cloud Services",
+      "value": 101997.0,
+      "prior": 87767.0
+     },
+     {
+      "label": "XBOX",
+      "value": 21790.0,
+      "prior": 23455.0
+     },
+     {
+      "label": "Linked In Corporation",
+      "value": 19817.0,
+      "prior": 17812.0
+     },
+     {
+      "label": "Windows and Devices",
+      "value": 17084.0,
+      "prior": 17314.0
+     },
+     {
+      "label": "Search Advertising",
+      "value": 15176.0,
+      "prior": 13878.0
+     },
+     {
+      "label": "Microsoft Three Six Five Consumer Products and Cloud Services",
+      "value": 9175.0,
+      "prior": 7404.0
+     },
+     {
+      "label": "Dynamics Products And Cloud Services",
+      "value": 9006.0,
+      "prior": 7827.0
+     },
+     {
+      "label": "Enterprise and Partner Services",
+      "value": 8260.0,
+      "prior": 7760.0
+     },
+     {
+      "label": "Other Products And Services",
+      "value": 109.0,
+      "prior": 72.0
+     }
+    ]
+   },
+   "tax": {
+    "statutory": 34846.0,
+    "items": [
+     {
+      "label": "Foreign operations",
+      "value": -4131.0,
+      "detail": [
+       {
+        "label": "Credit for tax already paid abroad",
+        "value": -9151.0
+       },
+       {
+        "label": "U.S. minimum tax on foreign profits",
+        "value": 5068.0
+       },
+       {
+        "label": "Lower tax rate in Ireland",
+        "value": -4301.0
+       },
+       {
+        "label": "Higher tax rate in other countries",
+        "value": 3248.0
+       },
+       {
+        "label": "Other items in Ireland",
+        "value": 809.0
+       },
+       {
+        "label": "U.S. rules on foreign profits, net",
+        "value": 799.0
+       },
+       {
+        "label": "U.S. deduction for income from exports",
+        "value": -603.0
+       }
+      ]
+     },
+     {
+      "label": "State and local taxes",
+      "value": 2573.0,
+      "detail": [
+       {
+        "label": "State income taxes",
+        "value": 2573.0
+       }
+      ]
+     },
+     {
+      "label": "Tax credits",
+      "value": -1467.0,
+      "detail": [
+       {
+        "label": "Research credit",
+        "value": -1453.0
+       },
+       {
+        "label": "Other tax credits",
+        "value": -14.0
+       }
+      ]
+     },
+     {
+      "label": "Other items",
+      "value": 364.0,
+      "detail": [
+       {
+        "label": "Disputed tax positions",
+        "value": 1094.0
+       },
+       {
+        "label": "Other items",
+        "value": -730.0
+       }
+      ]
+     }
+    ]
+   },
+   "income_as_filed": {
+    "lines": [
+     {
+      "label": "Revenue",
+      "value": 331839.0,
+      "bucket": "revenue"
+     },
+     {
+      "label": "Cost of revenue",
+      "value": 106374.0,
+      "bucket": "cogs"
+     },
+     {
+      "label": "Gross margin",
+      "value": 225465.0,
+      "kind": "total"
+     },
+     {
+      "label": "Research and development",
+      "value": 35562.0,
+      "bucket": "rnd"
+     },
+     {
+      "label": "Sales and marketing",
+      "value": 26710.0,
+      "bucket": "sga"
+     },
+     {
+      "label": "General and administrative",
+      "value": 7956.0,
+      "bucket": "sga"
+     },
+     {
+      "label": "Operating income",
+      "value": 155237.0,
+      "kind": "total"
+     },
+     {
+      "label": "Other income (expense), net",
+      "value": 10697.0,
+      "bucket": "nonop"
+     },
+     {
+      "label": "Income before income taxes",
+      "value": 165934.0,
+      "kind": "total"
+     },
+     {
+      "label": "Provision for income taxes",
+      "value": 32185.0,
+      "bucket": "tax"
+     },
+     {
+      "label": "Net income",
+      "value": 133749.0,
+      "kind": "total"
+     }
+    ],
+    "partial": false,
+    "standard": [
+     {
+      "key": "revenue",
+      "label": "Revenue",
+      "value": 331839.0
+     },
+     {
+      "key": "cogs",
+      "label": "Cost of revenue",
+      "value": -106374.0
+     },
+     {
+      "key": "sga",
+      "label": "Selling, general and administrative",
+      "value": -34666.0
+     },
+     {
+      "key": "rnd",
+      "label": "Research and development",
+      "value": -35562.0
+     },
+     {
+      "key": "nonop",
+      "label": "Other non-operating items",
+      "value": 10697.0
+     },
+     {
+      "key": "tax",
+      "label": "Income taxes",
+      "value": -32185.0
+     }
+    ],
+    "net_income": 133749.0,
+    "gap": 0.0
+   },
+   "tenk_parts": {
+    "total_words": 48319,
+    "parts": [
+     {
+      "label": "Business",
+      "items": [
+       "1"
+      ],
+      "words": 5853
+     },
+     {
+      "label": "Risk factors",
+      "items": [
+       "1A"
+      ],
+      "words": 11754
+     },
+     {
+      "label": "Properties, legal and other",
+      "items": [
+       "1B",
+       "1C",
+       "2",
+       "3",
+       "4"
+      ],
+      "words": 1394
+     },
+     {
+      "label": "The company's stock",
+      "items": [
+       "5",
+       "6"
+      ],
+      "words": 292
+     },
+     {
+      "label": "Management's discussion (MD&A)",
+      "items": [
+       "7",
+       "7A"
+      ],
+      "words": 7971
+     },
+     {
+      "label": "Financial statements",
+      "items": [
+       "8s"
+      ],
+      "words": 1002
+     },
+     {
+      "label": "Notes to the statements",
+      "items": [
+       "8n"
+      ],
+      "words": 14998
+     },
+     {
+      "label": "Controls",
+      "items": [
+       "9",
+       "9A",
+       "9B"
+      ],
+      "words": 1243
+     },
+     {
+      "label": "Directors and pay",
+      "items": [
+       "10",
+       "11",
+       "12",
+       "13",
+       "14"
+      ],
+      "words": 431
+     },
+     {
+      "label": "Exhibits",
+      "items": [
+       "15",
+       "16"
+      ],
+      "words": 2245
+     }
+    ]
+   },
+   "tenk_examples": [
+    {
+     "part": "Risk factors",
+     "title": "IRS seeks $28.9 billion more",
+     "summary": "The IRS has told Microsoft it owes an additional $28.9 billion in tax, plus penalties and interest, for the years 2004 to 2013, mainly over how profits were divided among its subsidiaries in different countries, and Microsoft is contesting the claim.",
+     "anchor": "We are currently under IRS audit for prior tax years",
+     "quote": "We are currently under IRS audit for prior tax years and have received Notices of Proposed Adjustment (\u201cNOPAs\u201d) from the IRS for the tax years 2004 to 2013. The primary issues in the NOPAs relate to intercompany transfer pricing. In the NOPAs, the IRS is seeking an additional tax payment of $28.9 billion plus penalties and interest."
+    },
+    {
+     "part": "Management's discussion (MD&A)",
+     "title": "$744 billion of future commitments",
+     "summary": "Microsoft has $743.8 billion of contractual payments ahead of it, including $443.5 billion of lease payments and $194.1 billion of purchase commitments that are mostly for datacenters, compared with only $46.1 billion of long-term debt principal.",
+     "anchor": "The following table summarizes the payments due by fiscal year",
+     "quote": null
+    },
+    {
+     "part": "Notes to the statements",
+     "title": "OpenAI is a big customer and investment",
+     "summary": "Microsoft is a major investor in OpenAI and also sells to it: in fiscal 2026 it recorded $24.1 billion of revenue from OpenAI, about 7% of Microsoft's total, with $6.0 billion still owed to it at year-end.",
+     "anchor": "For fiscal year 2026, we recorded revenue from commercial arrangements",
+     "quote": "For fiscal year 2026, we recorded revenue from commercial arrangements with OpenAI, inclusive of revenue-sharing payments, of $24.1 billion, and accounts receivable from OpenAI as of June 30, 2026 was $6.0 billion."
+    }
+   ]
+  },
+  "AMZN": {
+   "fy_end": "2025-12-31",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+   "fy_start": "2024-12-31",
+   "filings": [
+    {
+     "form": "8-K",
+     "filed": "2025-02-06",
+     "period": "2025-02-06"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-04-10",
+     "period": "2025-04-10"
+    },
+    {
+     "form": "DEF 14A",
+     "filed": "2025-04-10",
+     "period": "2025-05-21",
+     "meeting": "2025-05-21"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-05-01",
+     "period": "2025-05-01"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2025-05-02",
+     "period": "2025-03-31"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-05-22",
+     "period": "2025-05-21"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-07-31",
+     "period": "2025-07-31"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2025-08-01",
+     "period": "2025-06-30"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-10-30",
+     "period": "2025-10-30"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2025-10-31",
+     "period": "2025-09-30"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-11-20",
+     "period": "2025-11-20"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-02-05",
+     "period": "2026-02-05"
+    },
+    {
+     "form": "10-K",
+     "filed": "2026-02-06",
+     "period": "2025-12-31"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-02-27",
+     "period": "2026-02-27"
+    }
+   ],
+   "auditor": "Ernst & Young LLP",
+   "public_float": {
+    "value": 2118061.4,
+    "as_of": "2025-06-30"
+   },
+   "shares_outstanding": {
+    "value": 10734.9,
+    "as_of": "2026-01-28"
+   },
+   "segments": {
+    "basis": "product or service",
+    "rows": [
+     {
+      "label": "Online Stores",
+      "value": 269287.0,
+      "prior": 247029.0
+     },
+     {
+      "label": "Third-Party Seller Services",
+      "value": 172162.0,
+      "prior": 156146.0
+     },
+     {
+      "label": "Amazon Web Services",
+      "value": 128725.0,
+      "prior": 107556.0
+     },
+     {
+      "label": "Advertising",
+      "value": 68635.0,
+      "prior": 56214.0
+     },
+     {
+      "label": "Subscription Services",
+      "value": 49619.0,
+      "prior": 44374.0
+     },
+     {
+      "label": "Physical Stores",
+      "value": 22561.0,
+      "prior": 21215.0
+     },
+     {
+      "label": "Other Services",
+      "value": 5935.0,
+      "prior": 5425.0
+     }
+    ]
+   },
+   "tax": {
+    "statutory": 20435.0,
+    "items": [
+     {
+      "label": "Foreign operations",
+      "value": 82.0,
+      "detail": [
+       {
+        "label": "Foreign tax rates above 21%",
+        "value": 1517.0
+       },
+       {
+        "label": "Credit for tax already paid abroad",
+        "value": -642.0
+       },
+       {
+        "label": "U.S. deduction for income from exports",
+        "value": -522.0
+       },
+       {
+        "label": "U.S. rules on foreign profits, net",
+        "value": -271.0
+       }
+      ]
+     },
+     {
+      "label": "State and local taxes",
+      "value": 2455.0,
+      "detail": [
+       {
+        "label": "State income taxes",
+        "value": 2455.0
+       }
+      ]
+     },
+     {
+      "label": "Tax credits",
+      "value": -2542.0,
+      "detail": [
+       {
+        "label": "Research credit",
+        "value": -2403.0
+       },
+       {
+        "label": "Other tax credits",
+        "value": -139.0
+       }
+      ]
+     },
+     {
+      "label": "Other items",
+      "value": -1343.0,
+      "detail": [
+       {
+        "label": "Stock-based pay",
+        "value": -2029.0
+       },
+       {
+        "label": "Other items",
+        "value": 486.0
+       },
+       {
+        "label": "Costs that cannot be deducted",
+        "value": 372.0
+       },
+       {
+        "label": "Adjustments to earlier years",
+        "value": -172.0
+       }
+      ]
+     }
+    ]
+   },
+   "income_as_filed": {
+    "lines": [
+     {
+      "label": "Total net sales",
+      "value": 716924.0,
+      "bucket": "revenue"
+     },
+     {
+      "label": "Cost of sales",
+      "value": 356414.0,
+      "bucket": "cogs"
+     },
+     {
+      "label": "Fulfillment",
+      "value": 109074.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Technology and infrastructure",
+      "value": 108521.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Sales and marketing",
+      "value": 47129.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "General and administrative",
+      "value": 11172.0,
+      "bucket": "sga"
+     },
+     {
+      "label": "Other operating expense (income), net",
+      "value": 4639.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Total operating expenses",
+      "value": 636949.0,
+      "kind": "total"
+     },
+     {
+      "label": "Operating income",
+      "value": 79975.0,
+      "kind": "total"
+     },
+     {
+      "label": "Interest income",
+      "value": 4381.0,
+      "bucket": "interest"
+     },
+     {
+      "label": "Interest expense",
+      "value": -2274.0,
+      "bucket": "interest"
+     },
+     {
+      "label": "Other income (expense), net",
+      "value": 15229.0,
+      "bucket": "nonop"
+     },
+     {
+      "label": "Total non-operating income",
+      "value": 17336.0,
+      "kind": "total"
+     },
+     {
+      "label": "Income before income taxes",
+      "value": 97311.0,
+      "kind": "total"
+     },
+     {
+      "label": "Provision for income taxes",
+      "value": -19087.0,
+      "bucket": "tax"
+     },
+     {
+      "label": "Equity-method investment activity, net of tax",
+      "value": -554.0,
+      "bucket": "other"
+     },
+     {
+      "label": "Net income",
+      "value": 77670.0,
+      "kind": "total"
+     }
+    ],
+    "partial": false,
+    "standard": [
+     {
+      "key": "revenue",
+      "label": "Revenue",
+      "value": 716924.0
+     },
+     {
+      "key": "cogs",
+      "label": "Cost of revenue",
+      "value": -356414.0
+     },
+     {
+      "key": "sga",
+      "label": "Selling, general and administrative",
+      "value": -11172.0
+     },
+     {
+      "key": "opother",
+      "label": "Other operating items",
+      "value": -269363.0
+     },
+     {
+      "key": "interest",
+      "label": "Interest, net",
+      "value": 2107.0
+     },
+     {
+      "key": "nonop",
+      "label": "Other non-operating items",
+      "value": 15229.0
+     },
+     {
+      "key": "tax",
+      "label": "Income taxes",
+      "value": -19087.0
+     },
+     {
+      "key": "other",
+      "label": "Minority interests and other",
+      "value": -554.0
+     }
+    ],
+    "net_income": 77670.0,
+    "gap": 0.0
+   },
+   "tenk_parts": {
+    "total_words": 42136,
+    "parts": [
+     {
+      "label": "Business",
+      "items": [
+       "1"
+      ],
+      "words": 1958
+     },
+     {
+      "label": "Risk factors",
+      "items": [
+       "1A"
+      ],
+      "words": 8809
+     },
+     {
+      "label": "Properties, legal and other",
+      "items": [
+       "1B",
+       "1C",
+       "2",
+       "3",
+       "4"
+      ],
+      "words": 795
+     },
+     {
+      "label": "The company's stock",
+      "items": [
+       "5",
+       "6"
+      ],
+      "words": 79
+     },
+     {
+      "label": "Management's discussion (MD&A)",
+      "items": [
+       "7",
+       "7A"
+      ],
+      "words": 7859
+     },
+     {
+      "label": "Financial statements",
+      "items": [
+       "8s"
+      ],
+      "words": 2381
+     },
+     {
+      "label": "Notes to the statements",
+      "items": [
+       "8n"
+      ],
+      "words": 15968
+     },
+     {
+      "label": "Controls",
+      "items": [
+       "9",
+       "9A",
+       "9B"
+      ],
+      "words": 1415
+     },
+     {
+      "label": "Directors and pay",
+      "items": [
+       "10",
+       "11",
+       "12",
+       "13",
+       "14"
+      ],
+      "words": 337
+     },
+     {
+      "label": "Exhibits",
+      "items": [
+       "15",
+       "16"
+      ],
+      "words": 1623
+     }
+    ]
+   },
+   "tenk_examples": [
+    {
+     "part": "Risk factors",
+     "title": "Government antitrust lawsuits against Amazon",
+     "summary": "The Federal Trade Commission and several state attorneys general are suing Amazon for alleged price fixing and monopolization, cases that could end in large payments or forced changes to how its store operates.",
+     "anchor": "For example, we are litigating a number of matters alleging",
+     "quote": "For example, we are litigating a number of matters alleging price fixing, monopolization, and consumer protection claims, including those brought by state attorneys general and the Federal Trade Commission."
+    },
+    {
+     "part": "Management's discussion (MD&A)",
+     "title": "Cloud unit earns most of the profit",
+     "summary": "Amazon Web Services brought in only 18% of 2025 sales but $45.6 billion of the $80.0 billion in operating income, about 57% of the total.",
+     "anchor": "Operating income by segment is as follows",
+     "quote": null
+    },
+    {
+     "part": "Notes to the statements",
+     "title": "$440 billion of future commitments",
+     "summary": "Amazon has promised to pay about $439.7 billion in future years for debt, leases and purchase contracts, including $96.4 billion for leases that have not started yet and so are not on the balance sheet.",
+     "anchor": "The following summarizes our principal contractual commitments, excluding open",
+     "quote": null
+    }
+   ]
+  },
+  "COST": {
+   "fy_end": "2026-08-30",
+   "filing": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+   "fy_start": "2025-08-31",
+   "filings": [
+    {
+     "form": "8-K",
+     "filed": "2025-09-25",
+     "period": "2025-09-25"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-10-15",
+     "period": "2025-10-15"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-10-20",
+     "period": "2025-10-14"
+    },
+    {
+     "form": "DEF 14A",
+     "filed": "2025-12-04",
+     "period": "2025-08-31",
+     "meeting": "2026-01-15"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-12-11",
+     "period": "2025-12-11"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2025-12-17",
+     "period": "2025-11-23"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-01-21",
+     "period": "2026-01-15"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-03-05",
+     "period": "2026-03-05"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2026-03-11",
+     "period": "2026-02-15"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-04-15",
+     "period": "2026-04-15"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-05-28",
+     "period": "2026-05-28"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2026-06-03",
+     "period": "2026-05-10"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-07-08",
+     "period": "2026-07-07"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-09-24",
+     "period": "2026-09-24"
+    },
+    {
+     "form": "10-K",
+     "filed": "2026-10-07",
+     "period": "2026-08-30"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-10-14",
+     "period": "2026-10-14"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-10-16",
+     "period": "2026-10-13"
+    }
+   ],
+   "auditor": "KPMG LLP",
+   "public_float": {
+    "value": 451600.0,
+    "as_of": "2026-02-15"
+   },
+   "shares_outstanding": {
+    "value": 443.1,
+    "as_of": "2026-09-29"
+   },
+   "segments": {
+    "basis": "product or service",
+    "rows": [
+     {
+      "label": "Food and Sundries",
+      "value": 116788.0,
+      "prior": 109564.0
+     },
+     {
+      "label": "Non-Foods",
+      "value": 77375.0,
+      "prior": 71190.0
+     },
+     {
+      "label": "Other",
+      "value": 61369.0,
+      "prior": 51170.0
+     },
+     {
+      "label": "Fresh Food",
+      "value": 41715.0,
+      "prior": 37988.0
+     },
+     {
+      "label": "Membership",
+      "value": 5907.0,
+      "prior": 5323.0
+     }
+    ]
+   },
+   "tax": {
+    "statutory": 2573.0,
+    "items": [
+     {
+      "label": "Foreign operations",
+      "value": 59.0,
+      "detail": [
+       {
+        "label": "Higher tax rate in other countries",
+        "value": 117.0
+       },
+       {
+        "label": "U.S. rules on foreign profits, net",
+        "value": -46.0
+       },
+       {
+        "label": "Lower tax rate in Canada",
+        "value": -12.0
+       }
+      ]
+     },
+     {
+      "label": "State and local taxes",
+      "value": 587.0,
+      "detail": [
+       {
+        "label": "State income taxes",
+        "value": 587.0
+       }
+      ]
+     },
+     {
+      "label": "Tax credits",
+      "value": -233.0,
+      "detail": [
+       {
+        "label": "Research credit",
+        "value": -134.0
+       },
+       {
+        "label": "Other tax credits",
+        "value": -99.0
+       }
+      ]
+     },
+     {
+      "label": "Other items",
+      "value": 39.0,
+      "detail": [
+       {
+        "label": "Extra deductions",
+        "value": -75.0
+       },
+       {
+        "label": "Tax benefits it could not count",
+        "value": 62.0
+       },
+       {
+        "label": "Disputed tax positions",
+        "value": 50.0
+       },
+       {
+        "label": "Other items",
+        "value": 2.0
+       }
+      ]
+     }
+    ]
+   },
+   "income_as_filed": {
+    "lines": [
+     {
+      "label": "Total revenue",
+      "value": 303154.0,
+      "bucket": "revenue"
+     },
+     {
+      "label": "Merchandise costs",
+      "value": 264279.0,
+      "bucket": "cogs"
+     },
+     {
+      "label": "Selling, general and administrative",
+      "value": 27190.0,
+      "bucket": "sga"
+     },
+     {
+      "label": "Operating income",
+      "value": 11685.0,
+      "kind": "total"
+     },
+     {
+      "label": "Interest expense",
+      "value": -145.0,
+      "bucket": "interest"
+     },
+     {
+      "label": "Interest income and other, net",
+      "value": 711.0,
+      "bucket": "interest"
+     },
+     {
+      "label": "INCOME BEFORE INCOME TAXES",
+      "value": 12251.0,
+      "kind": "total"
+     },
+     {
+      "label": "Provision for income taxes",
+      "value": 3025.0,
+      "bucket": "tax"
+     },
+     {
+      "label": "NET INCOME",
+      "value": 9226.0,
+      "kind": "total"
+     }
+    ],
+    "partial": false,
+    "standard": [
+     {
+      "key": "revenue",
+      "label": "Revenue",
+      "value": 303154.0
+     },
+     {
+      "key": "cogs",
+      "label": "Cost of revenue",
+      "value": -264279.0
+     },
+     {
+      "key": "sga",
+      "label": "Selling, general and administrative",
+      "value": -27190.0
+     },
+     {
+      "key": "interest",
+      "label": "Interest, net",
+      "value": 566.0
+     },
+     {
+      "key": "tax",
+      "label": "Income taxes",
+      "value": -3025.0
+     }
+    ],
+    "net_income": 9226.0,
+    "gap": 0.0
+   },
+   "tenk_parts": {
+    "total_words": 31509,
+    "parts": [
+     {
+      "label": "Business",
+      "items": [
+       "1"
+      ],
+      "words": 2961
+     },
+     {
+      "label": "Risk factors",
+      "items": [
+       "1A"
+      ],
+      "words": 6450
+     },
+     {
+      "label": "Properties, legal and other",
+      "items": [
+       "1B",
+       "1C",
+       "2",
+       "3",
+       "4"
+      ],
+      "words": 873
+     },
+     {
+      "label": "The company's stock",
+      "items": [
+       "5",
+       "6"
+      ],
+      "words": 479
+     },
+     {
+      "label": "Management's discussion (MD&A)",
+      "items": [
+       "7",
+       "7A"
+      ],
+      "words": 5026
+     },
+     {
+      "label": "Financial statements",
+      "items": [
+       "8s"
+      ],
+      "words": 2598
+     },
+     {
+      "label": "Notes to the statements",
+      "items": [
+       "8n"
+      ],
+      "words": 10150
+     },
+     {
+      "label": "Controls",
+      "items": [
+       "9",
+       "9A",
+       "9B"
+      ],
+      "words": 595
+     },
+     {
+      "label": "Directors and pay",
+      "items": [
+       "10",
+       "11",
+       "12",
+       "13",
+       "14"
+      ],
+      "words": 324
+     },
+     {
+      "label": "Exhibits",
+      "items": [
+       "15",
+       "16"
+      ],
+      "words": 898
+     }
+    ]
+   },
+   "tenk_examples": [
+    {
+     "part": "Business",
+     "title": "Nine in ten members renew",
+     "summary": "Costco's business depends on members paying their annual fee again each year, and 92.3% of members in the U.S. and Canada (89.8% worldwide) renewed.",
+     "anchor": "Our member renewal rate was 92.3% in the U.S. and",
+     "quote": "Our member renewal rate was 92.3% in the U.S. and Canada and 89.8% worldwide at the end of 2026."
+    },
+    {
+     "part": "Risk factors",
+     "title": "Heavy reliance on U.S. and Canada",
+     "summary": "The U.S. and Canada produced 86% of Costco's sales and 83% of its operating income in 2026, and California alone accounted for 26% of U.S. sales.",
+     "anchor": "Our financial and operational performance is highly dependent on",
+     "quote": "Our financial and operational performance is highly dependent on our U.S. and Canadian operations, which comprised 86% and 83% of net sales and operating income in 2026. Within the U.S., we are highly dependent on our California operations, which comprised 26% of U.S. net sales in 2026."
+    }
+   ]
+  },
+  "WMT": {
+   "fy_end": "2026-01-31",
+   "filing": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/wmt-20260131.htm",
+   "fy_start": "2025-01-31",
+   "filings": [
+    {
+     "form": "8-K",
+     "filed": "2025-02-20",
+     "period": "2025-02-20"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-03-17",
+     "period": "2025-03-17"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-03-17",
+     "period": "2025-03-17"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-04-09",
+     "period": "2025-04-09"
+    },
+    {
+     "form": "DEF 14A",
+     "filed": "2025-04-24",
+     "period": "2025-01-31",
+     "meeting": "2025-06-05"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-04-28",
+     "period": "2025-04-23"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-05-15",
+     "period": "2025-05-15"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-06-06",
+     "period": "2025-06-05"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2025-06-06",
+     "period": "2025-04-30"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-08-21",
+     "period": "2025-08-21"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2025-08-29",
+     "period": "2025-07-31"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-09-05",
+     "period": "2025-09-05"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-09-19",
+     "period": "2025-09-19"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-09-22",
+     "period": "2025-09-22"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-10-22",
+     "period": "2025-10-22"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-11-14",
+     "period": "2025-11-11"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-11-20",
+     "period": "2025-11-19"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2025-12-03",
+     "period": "2025-10-31"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-12-29",
+     "period": "2025-12-24"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-01-08",
+     "period": "2026-01-08"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-01-16",
+     "period": "2026-01-15"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-02-19",
+     "period": "2026-02-19"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-03-13",
+     "period": "2026-03-10"
+    },
+    {
+     "form": "10-K",
+     "filed": "2026-03-13",
+     "period": "2026-01-31"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-03-27",
+     "period": "2026-03-27"
+    }
+   ],
+   "auditor": "Ernst & Young LLP",
+   "public_float": {
+    "value": 391703.5,
+    "as_of": "2025-07-31"
+   },
+   "shares_outstanding": {
+    "value": 7972.4,
+    "as_of": "2026-03-11"
+   },
+   "segments": {
+    "basis": "business segment",
+    "rows": [
+     {
+      "label": "Walmart US",
+      "value": 482975.0,
+      "prior": 462415.0
+     },
+     {
+      "label": "Walmart International",
+      "value": 130423.0,
+      "prior": 121885.0
+     },
+     {
+      "label": "Sam's Club US",
+      "value": 93015.0,
+      "prior": 90238.0
+     }
+    ]
+   },
+   "tax": {
+    "statutory": 6188.0,
+    "items": [
+     {
+      "label": "Foreign operations",
+      "value": 766.0,
+      "detail": [
+       {
+        "label": "Restructuring charges in Luxembourg",
+        "value": 1814.0
+       },
+       {
+        "label": "Tax benefits it can now count in Luxembourg",
+        "value": -1811.0
+       },
+       {
+        "label": "Credit for tax already paid abroad",
+        "value": -586.0
+       },
+       {
+        "label": "Foreign tax rates above 21%",
+        "value": 498.0
+       },
+       {
+        "label": "Tax benefits it could not count in India",
+        "value": 461.0
+       },
+       {
+        "label": "U.S. rules on foreign profits, net",
+        "value": 400.0
+       },
+       {
+        "label": "Other items in India",
+        "value": -93.0
+       },
+       {
+        "label": "Other items in Luxembourg",
+        "value": 83.0
+       }
+      ]
+     },
+     {
+      "label": "State and local taxes",
+      "value": 760.0,
+      "detail": [
+       {
+        "label": "State income taxes",
+        "value": 760.0
+       }
+      ]
+     },
+     {
+      "label": "Tax credits",
+      "value": -490.0,
+      "detail": [
+       {
+        "label": "Research credit",
+        "value": -323.0
+       },
+       {
+        "label": "Other tax credits",
+        "value": -167.0
+       }
+      ]
+     },
+     {
+      "label": "Other items",
+      "value": -25.0,
+      "detail": [
+       {
+        "label": "Tax benefits it could not count",
+        "value": 374.0
+       },
+       {
+        "label": "Stock-based pay",
+        "value": -373.0
+       },
+       {
+        "label": "Restructuring charges",
+        "value": -349.0
+       },
+       {
+        "label": "Disputed tax positions",
+        "value": 301.0
+       },
+       {
+        "label": "Costs that cannot be deducted",
+        "value": 132.0
+       },
+       {
+        "label": "Other items",
+        "value": -110.0
+       }
+      ]
+     }
+    ]
+   },
+   "income_as_filed": {
+    "lines": [
+     {
+      "label": "Net sales",
+      "value": 706413.0,
+      "bucket": "revenue"
+     },
+     {
+      "label": "Membership and other income",
+      "value": 6750.0,
+      "bucket": "revenue"
+     },
+     {
+      "label": "Total revenues",
+      "value": 713163.0,
+      "kind": "total"
+     },
+     {
+      "label": "Cost of sales",
+      "value": 535395.0,
+      "bucket": "cogs"
+     },
+     {
+      "label": "Operating, selling, general and administrative expenses",
+      "value": 147943.0,
+      "bucket": "sga"
+     },
+     {
+      "label": "Operating income",
+      "value": 29825.0,
+      "kind": "total"
+     },
+     {
+      "label": "Debt",
+      "value": 2318.0,
+      "bucket": "interest"
+     },
+     {
+      "label": "Finance lease",
+      "value": 481.0,
+      "bucket": "interest"
+     },
+     {
+      "label": "Interest income",
+      "value": -368.0,
+      "bucket": "interest"
+     },
+     {
+      "label": "Interest, net",
+      "value": 2431.0,
+      "kind": "total"
+     },
+     {
+      "label": "Other (gains) and losses",
+      "value": -2075.0,
+      "bucket": "nonop"
+     },
+     {
+      "label": "Income before income taxes",
+      "value": 29469.0,
+      "kind": "total"
+     },
+     {
+      "label": "Provision for income taxes",
+      "value": 7199.0,
+      "bucket": "tax"
+     },
+     {
+      "label": "Consolidated net income",
+      "value": 22270.0,
+      "kind": "total"
+     },
+     {
+      "label": "Consolidated net income attributable to noncontrolling interest",
+      "value": -377.0,
+      "bucket": "other"
+     },
+     {
+      "label": "Consolidated net income attributable to Walmart",
+      "value": 21893.0,
+      "kind": "total"
+     }
+    ],
+    "partial": false,
+    "standard": [
+     {
+      "key": "revenue",
+      "label": "Revenue",
+      "value": 713163.0
+     },
+     {
+      "key": "cogs",
+      "label": "Cost of revenue",
+      "value": -535395.0
+     },
+     {
+      "key": "sga",
+      "label": "Selling, general and administrative",
+      "value": -147943.0
+     },
+     {
+      "key": "interest",
+      "label": "Interest, net",
+      "value": -2431.0
+     },
+     {
+      "key": "nonop",
+      "label": "Other non-operating items",
+      "value": 2075.0
+     },
+     {
+      "key": "tax",
+      "label": "Income taxes",
+      "value": -7199.0
+     },
+     {
+      "key": "other",
+      "label": "Minority interests and other",
+      "value": -377.0
+     }
+    ],
+    "net_income": 21893.0,
+    "gap": 0.0
+   },
+   "tenk_parts": {
+    "total_words": 53780,
+    "parts": [
+     {
+      "label": "Business",
+      "items": [
+       "1"
+      ],
+      "words": 5469
+     },
+     {
+      "label": "Risk factors",
+      "items": [
+       "1A"
+      ],
+      "words": 13559
+     },
+     {
+      "label": "Properties, legal and other",
+      "items": [
+       "1B",
+       "1C",
+       "2",
+       "3",
+       "4"
+      ],
+      "words": 2374
+     },
+     {
+      "label": "The company's stock",
+      "items": [
+       "5",
+       "6"
+      ],
+      "words": 459
+     },
+     {
+      "label": "Management's discussion (MD&A)",
+      "items": [
+       "7",
+       "7A"
+      ],
+      "words": 9822
+     },
+     {
+      "label": "Financial statements",
+      "items": [
+       "8s"
+      ],
+      "words": 2806
+     },
+     {
+      "label": "Notes to the statements",
+      "items": [
+       "8n"
+      ],
+      "words": 13503
+     },
+     {
+      "label": "Controls",
+      "items": [
+       "9",
+       "9A",
+       "9B"
+      ],
+      "words": 787
+     },
+     {
+      "label": "Directors and pay",
+      "items": [
+       "10",
+       "11",
+       "12",
+       "13",
+       "14"
+      ],
+      "words": 576
+     },
+     {
+      "label": "Exhibits",
+      "items": [
+       "15",
+       "16"
+      ],
+      "words": 2093
+     }
+    ]
+   },
+   "tenk_examples": [
+    {
+     "part": "Management's discussion (MD&A)",
+     "title": "Imports and tariff exposure",
+     "summary": "Walmart says a little under one third of what it sells in the U.S. is imported, mostly from China, Mexico, Vietnam, India and Canada, so tariffs on those countries raise its costs.",
+     "anchor": "While we operate in a highly dynamic tariff environment, less",
+     "quote": "While we operate in a highly dynamic tariff environment, less than one third of what we sell in the U.S. is imported, with most of our imports coming from China, Mexico, Vietnam, India and Canada."
+    },
+    {
+     "part": "Notes to the statements",
+     "title": "Federal opioid lawsuit still pending",
+     "summary": "The U.S. Department of Justice is suing Walmart for allegedly filling opioid prescriptions unlawfully at its pharmacies, with trial set for November 2027; Walmart has set aside nothing for this or the other remaining opioid cases, after paying about $3.3 billion in earlier opioid settlements.",
+     "anchor": "On December 22, 2020, the U.S. Department of Justice",
+     "quote": "On December 22, 2020, the U.S. Department of Justice (the \"DOJ\") filed a civil complaint in the U.S. District Court for the District of Delaware alleging that the Company unlawfully dispensed controlled substances from its pharmacies and unlawfully distributed controlled substances to those pharmacies."
+    }
+   ]
+  },
+  "HD": {
+   "fy_end": "2026-02-01",
+   "filing": "https://www.sec.gov/Archives/edgar/data/354950/000162828026019436/hd-20260201.htm",
+   "fy_start": "2025-02-02",
+   "filings": [
+    {
+     "form": "8-K",
+     "filed": "2025-02-25",
+     "period": "2025-02-25"
+    },
+    {
+     "form": "DEF 14A",
+     "filed": "2025-04-07",
+     "period": "2025-05-22",
+     "meeting": "2025-05-22"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-05-06",
+     "period": "2025-05-06"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-05-20",
+     "period": "2025-05-20"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-05-28",
+     "period": "2025-05-22"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2025-05-28",
+     "period": "2025-05-04"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-08-19",
+     "period": "2025-08-19"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2025-08-26",
+     "period": "2025-08-03"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-09-10",
+     "period": "2025-09-08"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-09-15",
+     "period": "2025-09-15"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-11-18",
+     "period": "2025-11-18"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-11-18",
+     "period": "2025-11-18"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-11-24",
+     "period": "2025-11-20"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2025-11-25",
+     "period": "2025-11-02"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-02-24",
+     "period": "2026-02-24"
+    },
+    {
+     "form": "10-K",
+     "filed": "2026-03-18",
+     "period": "2026-02-01"
+    },
+    {
+     "form": "DEF 14A",
+     "filed": "2026-04-07",
+     "period": "2026-05-21",
+     "meeting": "2026-05-21"
+    }
+   ],
+   "auditor": "KPMG LLP",
+   "public_float": {
+    "value": 371800.0,
+    "as_of": "2025-08-01"
+   },
+   "shares_outstanding": {
+    "value": 996.0,
+    "as_of": "2026-03-04"
+   },
+   "segments": {
+    "basis": "product line",
+    "rows": [
+     {
+      "label": "Appliances",
+      "value": 13987.0,
+      "prior": 14068.0
+     },
+     {
+      "label": "Bath",
+      "value": 6495.0,
+      "prior": 6462.0
+     },
+     {
+      "label": "Building Materials",
+      "value": 12375.0,
+      "prior": 12429.0
+     },
+     {
+      "label": "Electrical",
+      "value": 8010.0,
+      "prior": 7875.0
+     },
+     {
+      "label": "Flooring",
+      "value": 8232.0,
+      "prior": 8692.0
+     },
+     {
+      "label": "Hardware",
+      "value": 8983.0,
+      "prior": 8982.0
+     },
+     {
+      "label": "Indoor Garden",
+      "value": 10176.0,
+      "prior": 10302.0
+     },
+     {
+      "label": "Kitchen and Blinds",
+      "value": 7982.0,
+      "prior": 7889.0
+     },
+     {
+      "label": "Lighting",
+      "value": 4006.0,
+      "prior": 4221.0
+     },
+     {
+      "label": "Lumber",
+      "value": 11391.0,
+      "prior": 11768.0
+     },
+     {
+      "label": "Millwork",
+      "value": 8187.0,
+      "prior": 8328.0
+     },
+     {
+      "label": "Outdoor Garden",
+      "value": 10467.0,
+      "prior": 10329.0
+     },
+     {
+      "label": "Paint",
+      "value": 10977.0,
+      "prior": 11193.0
+     },
+     {
+      "label": "Plumbing",
+      "value": 12476.0,
+      "prior": 12462.0
+     },
+     {
+      "label": "Power",
+      "value": 13168.0,
+      "prior": 13210.0
+     },
+     {
+      "label": "Storage & Organization",
+      "value": 5054.0,
+      "prior": 4898.0
+     },
+     {
+      "label": "Other businesses",
+      "value": 12717.0,
+      "prior": 6406.0
+     }
+    ]
+   },
+   "tax": {
+    "statutory": 3906.0,
+    "items": [
+     {
+      "label": "Foreign operations",
+      "value": 190.0,
+      "detail": [
+       {
+        "label": "Foreign tax rates above 21%",
+        "value": 190.0
+       }
+      ]
+     },
+     {
+      "label": "State and local taxes",
+      "value": 663.0,
+      "detail": [
+       {
+        "label": "State income taxes",
+        "value": 663.0
+       }
+      ]
+     },
+     {
+      "label": "Tax credits",
+      "value": -142.0,
+      "detail": [
+       {
+        "label": "Tax credits",
+        "value": -142.0
+       }
+      ]
+     },
+     {
+      "label": "Other items",
+      "value": -171.0,
+      "detail": [
+       {
+        "label": "Other items",
+        "value": -171.0
+       }
+      ]
+     }
+    ]
+   },
+   "income_as_filed": {
+    "lines": [
+     {
+      "label": "Net sales",
+      "value": 164683.0,
+      "bucket": "revenue"
+     },
+     {
+      "label": "Cost of sales",
+      "value": 109818.0,
+      "bucket": "cogs"
+     },
+     {
+      "label": "Gross profit",
+      "value": 54865.0,
+      "kind": "total"
+     },
+     {
+      "label": "Selling, general and administrative",
+      "value": 30702.0,
+      "bucket": "sga"
+     },
+     {
+      "label": "Depreciation and amortization",
+      "value": 3273.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Total operating expenses",
+      "value": 33975.0,
+      "kind": "total"
+     },
+     {
+      "label": "Operating income",
+      "value": 20890.0,
+      "kind": "total"
+     },
+     {
+      "label": "Interest income and other, net",
+      "value": -124.0,
+      "bucket": "interest"
+     },
+     {
+      "label": "Interest expense",
+      "value": 2412.0,
+      "bucket": "interest"
+     },
+     {
+      "label": "Interest and other, net",
+      "value": 2288.0,
+      "kind": "total"
+     },
+     {
+      "label": "Earnings before provision for income taxes",
+      "value": 18602.0,
+      "kind": "total"
+     },
+     {
+      "label": "Provision for income taxes",
+      "value": 4446.0,
+      "bucket": "tax"
+     },
+     {
+      "label": "Net earnings",
+      "value": 14156.0,
+      "kind": "total"
+     }
+    ],
+    "partial": false,
+    "standard": [
+     {
+      "key": "revenue",
+      "label": "Revenue",
+      "value": 164683.0
+     },
+     {
+      "key": "cogs",
+      "label": "Cost of revenue",
+      "value": -109818.0
+     },
+     {
+      "key": "sga",
+      "label": "Selling, general and administrative",
+      "value": -30702.0
+     },
+     {
+      "key": "opother",
+      "label": "Other operating items",
+      "value": -3273.0
+     },
+     {
+      "key": "interest",
+      "label": "Interest, net",
+      "value": -2288.0
+     },
+     {
+      "key": "tax",
+      "label": "Income taxes",
+      "value": -4446.0
+     }
+    ],
+    "net_income": 14156.0,
+    "gap": 0.0
+   },
+   "tenk_parts": {
+    "total_words": 49265,
+    "parts": [
+     {
+      "label": "Business",
+      "items": [
+       "1"
+      ],
+      "words": 6281
+     },
+     {
+      "label": "Risk factors",
+      "items": [
+       "1A"
+      ],
+      "words": 10810
+     },
+     {
+      "label": "Properties, legal and other",
+      "items": [
+       "1B",
+       "1C",
+       "2",
+       "3",
+       "4"
+      ],
+      "words": 1888
+     },
+     {
+      "label": "The company's stock",
+      "items": [
+       "5",
+       "6"
+      ],
+      "words": 748
+     },
+     {
+      "label": "Management's discussion (MD&A)",
+      "items": [
+       "7",
+       "7A"
+      ],
+      "words": 5163
+     },
+     {
+      "label": "Financial statements",
+      "items": [
+       "8s"
+      ],
+      "words": 2218
+     },
+     {
+      "label": "Notes to the statements",
+      "items": [
+       "8n"
+      ],
+      "words": 15568
+     },
+     {
+      "label": "Controls",
+      "items": [
+       "9",
+       "9A",
+       "9B"
+      ],
+      "words": 1376
+     },
+     {
+      "label": "Directors and pay",
+      "items": [
+       "10",
+       "11",
+       "12",
+       "13",
+       "14"
+      ],
+      "words": 1405
+     },
+     {
+      "label": "Exhibits",
+      "items": [
+       "15",
+       "16"
+      ],
+      "words": 1960
+     }
+    ]
+   },
+   "tenk_examples": [
+    {
+     "part": "Risk factors",
+     "title": "Fewer homes are changing hands",
+     "summary": "High interest rates and home prices have cut the number of homes being bought and sold to historically low levels, which reduces demand for the renovation projects that usually come with a move.",
+     "anchor": "For instance, the high interest rate environment that persisted throughout fiscal 2025",
+     "quote": "For instance, the high interest rate environment that persisted throughout fiscal 2025 and the significant increase in home prices in recent years have impacted housing affordability. Together, these factors have contributed to historically low levels of housing turnover, which has reduced demand for projects and other purchases associated with buying and selling a home."
+    },
+    {
+     "part": "Management's discussion (MD&A)",
+     "title": "Buybacks stopped to pay down debt",
+     "summary": "Home Depot stopped buying back its shares in March 2024 when it bought SRS and does not plan to resume in fiscal 2026 while it reduces debt; it had $48.8 billion of senior notes outstanding at year end.",
+     "anchor": "In March 2024, we paused share repurchases in connection with the SRS acquisition",
+     "quote": "In March 2024, we paused share repurchases in connection with the SRS acquisition and do not have plans to resume share repurchases in fiscal 2026 as we seek to reduce our outstanding debt."
+    },
+    {
+     "part": "Notes to the statements",
+     "title": "Two acquisitions for about $23 billion",
+     "summary": "Home Depot paid about $18.0 billion for SRS in 2024 and $5.1 billion for GMS in 2025, both distributors that sell building materials to contractors; together they brought in $12.7 billion of its $164.7 billion of sales in fiscal 2025.",
+     "anchor": "On June 29, 2025, we entered into a definitive agreement to acquire GMS, a leading distributor of specialty building products including drywall",
+     "quote": "On June 29, 2025, we entered into a definitive agreement to acquire GMS, a leading distributor of specialty building products including drywall, ceilings, steel framing and other complementary construction products, through branches located across the U.S. and Canada. Under the terms of the merger agreement, we, through a wholly owned subsidiary, made a cash tender offer to purchase all outstanding shares of GMS common stock for $110 per share."
+    }
+   ]
+  },
+  "KSS": {
+   "fy_end": "2026-01-31",
+   "filing": "https://www.sec.gov/Archives/edgar/data/885639/000119312526115982/kss-20260131.htm",
+   "fy_start": "2025-02-01",
+   "filings": [
+    {
+     "form": "8-K",
+     "filed": "2025-03-11",
+     "period": "2025-03-11"
+    },
+    {
+     "form": "DEF 14A",
+     "filed": "2025-03-28",
+     "period": "2025-05-14",
+     "meeting": "2025-05-14"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-04-01",
+     "period": "2025-04-01"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-05-01",
+     "period": "2025-04-30"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-05-08",
+     "period": "2025-05-05"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-05-13",
+     "period": "2025-05-09"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-05-14",
+     "period": "2025-05-14"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-05-16",
+     "period": "2025-05-15"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-05-29",
+     "period": "2025-05-29"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-05-30",
+     "period": "2025-05-30"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2025-06-06",
+     "period": "2025-05-03"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-08-12",
+     "period": "2025-08-12"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-08-27",
+     "period": "2025-08-27"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2025-09-04",
+     "period": "2025-08-02"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-11-12",
+     "period": "2025-11-12"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-11-24",
+     "period": "2025-11-23"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-11-25",
+     "period": "2025-11-25"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2025-12-03",
+     "period": "2025-11-01"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-01-28",
+     "period": "2026-01-28"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-02-25",
+     "period": "2026-02-25"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-03-04",
+     "period": "2026-02-27"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-03-10",
+     "period": "2026-03-10"
+    },
+    {
+     "form": "10-K",
+     "filed": "2026-03-19",
+     "period": "2026-01-31"
+    },
+    {
+     "form": "DEF 14A",
+     "filed": "2026-04-10",
+     "period": "2026-05-20",
+     "meeting": "2026-05-20"
+    }
+   ],
+   "auditor": "Ernst & Young LLP",
+   "public_float": {
+    "value": 1200.0,
+    "as_of": "2025-08-01"
+   },
+   "shares_outstanding": {
+    "value": 112.2,
+    "as_of": "2026-03-13"
+   },
+   "segments": {
+    "basis": "product or service",
+    "rows": [
+     {
+      "label": "Product",
+      "value": 14775.0,
+      "prior": 15385.0
+     },
+     {
+      "label": "Product and Service, Other",
+      "value": 752.0,
+      "prior": 836.0
+     }
+    ]
+   },
+   "tax": {
+    "statutory": 70.0,
+    "items": [
+     {
+      "label": "State and local taxes",
+      "value": 11.0,
+      "detail": [
+       {
+        "label": "State income taxes",
+        "value": 11.0
+       }
+      ]
+     },
+     {
+      "label": "Tax credits",
+      "value": -10.0,
+      "detail": [
+       {
+        "label": "Tax credits",
+        "value": -10.0
+       }
+      ]
+     },
+     {
+      "label": "Other items",
+      "value": -7.0,
+      "detail": [
+       {
+        "label": "Costs that cannot be deducted",
+        "value": 9.0
+       },
+       {
+        "label": "Other items",
+        "value": -9.0
+       },
+       {
+        "label": "Disputed tax positions",
+        "value": -7.0
+       }
+      ]
+     }
+    ]
+   },
+   "income_as_filed": {
+    "lines": [
+     {
+      "label": "Total revenue",
+      "value": 15527.0,
+      "bucket": "revenue"
+     },
+     {
+      "label": "Cost of merchandise sold",
+      "value": 9228.0,
+      "bucket": "cogs"
+     },
+     {
+      "label": "Selling, general, and administrative",
+      "value": 5089.0,
+      "bucket": "sga"
+     },
+     {
+      "label": "Depreciation and amortization",
+      "value": 700.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Impairments, store closing, and other costs",
+      "value": 15.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "(Gain) on legal settlement",
+      "value": -129.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Operating income",
+      "value": 624.0,
+      "kind": "total"
+     },
+     {
+      "label": "Interest expense, net",
+      "value": 288.0,
+      "bucket": "interest"
+     },
+     {
+      "label": "Income before income taxes",
+      "value": 336.0,
+      "kind": "total"
+     },
+     {
+      "label": "Provision for income taxes",
+      "value": 64.0,
+      "bucket": "tax"
+     },
+     {
+      "label": "Net income",
+      "value": 272.0,
+      "kind": "total"
+     }
+    ],
+    "partial": false,
+    "standard": [
+     {
+      "key": "revenue",
+      "label": "Revenue",
+      "value": 15527.0
+     },
+     {
+      "key": "cogs",
+      "label": "Cost of revenue",
+      "value": -9228.0
+     },
+     {
+      "key": "sga",
+      "label": "Selling, general and administrative",
+      "value": -5089.0
+     },
+     {
+      "key": "opother",
+      "label": "Other operating items",
+      "value": -586.0
+     },
+     {
+      "key": "interest",
+      "label": "Interest, net",
+      "value": -288.0
+     },
+     {
+      "key": "tax",
+      "label": "Income taxes",
+      "value": -64.0
+     }
+    ],
+    "net_income": 272.0,
+    "gap": 0.0
+   },
+   "tenk_parts": {
+    "total_words": 31841,
+    "parts": [
+     {
+      "label": "Business",
+      "items": [
+       "1"
+      ],
+      "words": 1847
+     },
+     {
+      "label": "Risk factors",
+      "items": [
+       "1A"
+      ],
+      "words": 6817
+     },
+     {
+      "label": "Properties, legal and other",
+      "items": [
+       "1B",
+       "1C",
+       "2",
+       "3",
+       "4"
+      ],
+      "words": 1962
+     },
+     {
+      "label": "The company's stock",
+      "items": [
+       "5",
+       "6"
+      ],
+      "words": 472
+     },
+     {
+      "label": "Management's discussion (MD&A)",
+      "items": [
+       "7",
+       "7A"
+      ],
+      "words": 6262
+     },
+     {
+      "label": "Financial statements",
+      "items": [
+       "8s"
+      ],
+      "words": 2470
+     },
+     {
+      "label": "Notes to the statements",
+      "items": [
+       "8n"
+      ],
+      "words": 6811
+     },
+     {
+      "label": "Controls",
+      "items": [
+       "9",
+       "9A",
+       "9B"
+      ],
+      "words": 1375
+     },
+     {
+      "label": "Directors and pay",
+      "items": [
+       "10",
+       "11",
+       "12",
+       "13",
+       "14"
+      ],
+      "words": 723
+     },
+     {
+      "label": "Exhibits",
+      "items": [
+       "15",
+       "16"
+      ],
+      "words": 2224
+     }
+    ]
+   },
+   "tenk_examples": [
+    {
+     "part": "Risk factors",
+     "title": "Credit rating cut deeper into junk",
+     "summary": "Rating agencies downgraded Kohl's debt in 2024 and again in 2025 (Moody's now rates its senior unsecured debt B3, well below investment grade), which has already raised its borrowing cost, and a further S&P downgrade would raise it again.",
+     "anchor": "During 2024, S&P downgraded our senior unsecured credit rating",
+     "quote": "During 2024, S&P downgraded our senior unsecured credit rating from BB to BB- and Moody's downgraded our rating from Ba3 to B1. These downgrades have caused our cost of borrowing to increase. During 2025, Moody's further downgraded our senior unsecured credit rating from B1 to B3; however, further downgrades by Moody's do not trigger incremental interest rate increases on our existing debt."
+    },
+    {
+     "part": "Management's discussion (MD&A)",
+     "title": "Sephora gets half the profit",
+     "summary": "Sephora is the exclusive beauty offering in more than 1,100 Kohl's stores; Kohl's owns the inventory and pays for building the shops, but the two companies split the operating profit of the arrangement equally.",
+     "anchor": "The parties share equally in the operating profit of",
+     "quote": "The parties share equally in the operating profit of the arrangement which incorporates all expenses to run the arrangement including depreciation expense related to the assets."
+    },
+    {
+     "part": "Notes to the statements",
+     "title": "New debt at 10%, backed by warehouses",
+     "summary": "In 2025 Kohl's borrowed $360 million at a 10% interest rate, secured by eleven of its distribution and e-commerce fulfillment centers, in the same quarter that $353 million of 4.25% notes came due.",
+     "anchor": "Certain of these guarantees are secured by eleven distribution centers",
+     "quote": "Certain of these guarantees are secured by eleven distribution centers and E-commerce Fulfillment Centers, which are held by our subsidiaries, as well as the equity interests in one of our subsidiaries. Also in the second quarter of 2025, $353 million in aggregate principal amount of our 4.25% notes matured and were repaid."
+    }
+   ]
+  },
+  "TSLA": {
+   "fy_end": "2025-12-31",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+   "fy_start": "2024-12-31",
+   "filings": [
+    {
+     "form": "8-K",
+     "filed": "2025-01-02",
+     "period": "2025-01-02"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-01-29",
+     "period": "2025-01-29"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-04-02",
+     "period": "2025-04-02"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-04-22",
+     "period": "2025-04-22"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2025-04-23",
+     "period": "2025-03-31"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-05-16",
+     "period": "2025-05-15"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-05-16",
+     "period": "2025-05-15"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-07-02",
+     "period": "2025-07-02"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-07-10",
+     "period": "2025-07-09"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-07-23",
+     "period": "2025-07-23"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2025-07-24",
+     "period": "2025-06-30"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-08-04",
+     "period": "2025-08-03"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-09-05",
+     "period": "2025-09-03"
+    },
+    {
+     "form": "DEF 14A",
+     "filed": "2025-09-17",
+     "period": "2025-11-06",
+     "meeting": "2025-11-06"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-10-02",
+     "period": "2025-10-02"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-10-22",
+     "period": "2025-10-22"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2025-10-23",
+     "period": "2025-09-30"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-11-07",
+     "period": "2025-11-06"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-01-02",
+     "period": "2026-01-02"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-01-28",
+     "period": "2026-01-28"
+    },
+    {
+     "form": "10-K",
+     "filed": "2026-01-29",
+     "period": "2025-12-31"
+    }
+   ],
+   "auditor": "PricewaterhouseCoopers LLP",
+   "public_float": {
+    "value": 892930.0,
+    "as_of": "2025-06-30"
+   },
+   "shares_outstanding": {
+    "value": 3752.4,
+    "as_of": "2026-01-23"
+   },
+   "segments": {
+    "basis": "product or service",
+    "rows": [
+     {
+      "label": "Automotive Sales",
+      "value": 65821.0,
+      "prior": 72480.0
+     },
+     {
+      "label": "Services And Other",
+      "value": 12530.0,
+      "prior": 10534.0
+     },
+     {
+      "label": "Energy Generation And Storage Sales",
+      "value": 12270.0,
+      "prior": 9564.0
+     },
+     {
+      "label": "Automotive Regulatory Credits",
+      "value": 1993.0,
+      "prior": 2763.0
+     },
+     {
+      "label": "Automotive Leasing",
+      "value": 1712.0,
+      "prior": 1827.0
+     },
+     {
+      "label": "Energy Generation And Storage Leasing",
+      "value": 501.0,
+      "prior": 522.0
+     }
+    ]
+   },
+   "tax": {
+    "statutory": 1108.0,
+    "items": [
+     {
+      "label": "Foreign operations",
+      "value": 388.0,
+      "detail": [
+       {
+        "label": "Stock-based pay in China",
+        "value": 361.0
+       },
+       {
+        "label": "Higher tax rate in other countries",
+        "value": 331.0
+       },
+       {
+        "label": "Credit for tax already paid abroad",
+        "value": -327.0
+       },
+       {
+        "label": "Higher tax rate in China",
+        "value": 60.0
+       },
+       {
+        "label": "Other items in China",
+        "value": -37.0
+       }
+      ]
+     },
+     {
+      "label": "Tax credits",
+      "value": -352.0,
+      "detail": [
+       {
+        "label": "Research credit",
+        "value": -352.0
+       }
+      ]
+     },
+     {
+      "label": "Other items",
+      "value": 279.0,
+      "detail": [
+       {
+        "label": "Tax benefits it could not count",
+        "value": 389.0
+       },
+       {
+        "label": "Income that is not taxed",
+        "value": -354.0
+       },
+       {
+        "label": "Disputed tax positions",
+        "value": 194.0
+       },
+       {
+        "label": "Stock-based pay",
+        "value": -172.0
+       },
+       {
+        "label": "Other items",
+        "value": 139.0
+       },
+       {
+        "label": "Costs that cannot be deducted",
+        "value": 83.0
+       }
+      ]
+     }
+    ]
+   },
+   "income_as_filed": {
+    "lines": [
+     {
+      "label": "Revenues",
+      "value": 94827.0,
+      "bucket": "revenue"
+     },
+     {
+      "label": "Total cost of revenues",
+      "value": 77733.0,
+      "bucket": "cogs"
+     },
+     {
+      "label": "Gross profit",
+      "value": 17094.0,
+      "kind": "total"
+     },
+     {
+      "label": "Research and development",
+      "value": 6411.0,
+      "bucket": "rnd"
+     },
+     {
+      "label": "Selling, general and administrative",
+      "value": 5834.0,
+      "bucket": "sga"
+     },
+     {
+      "label": "Restructuring and other",
+      "value": 494.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Total operating expenses",
+      "value": 12739.0,
+      "kind": "total"
+     },
+     {
+      "label": "Income from operations",
+      "value": 4355.0,
+      "kind": "total"
+     },
+     {
+      "label": "Interest income",
+      "value": 1680.0,
+      "bucket": "interest"
+     },
+     {
+      "label": "Interest expense",
+      "value": -338.0,
+      "bucket": "interest"
+     },
+     {
+      "label": "Other (expense) income, net",
+      "value": -419.0,
+      "bucket": "nonop"
+     },
+     {
+      "label": "Income before income taxes",
+      "value": 5278.0,
+      "kind": "total"
+     },
+     {
+      "label": "Provision for (benefit from) income taxes",
+      "value": 1423.0,
+      "bucket": "tax"
+     },
+     {
+      "label": "Net income",
+      "value": 3855.0,
+      "kind": "total"
+     },
+     {
+      "label": "Net income (loss) attributable to noncontrolling interests and redeemable noncontrolling interests in subsidiaries",
+      "value": 61.0,
+      "bucket": "other"
+     },
+     {
+      "label": "Net income attributable to common stockholders",
+      "value": 3794.0,
+      "kind": "total"
+     }
+    ],
+    "partial": false,
+    "standard": [
+     {
+      "key": "revenue",
+      "label": "Revenue",
+      "value": 94827.0
+     },
+     {
+      "key": "cogs",
+      "label": "Cost of revenue",
+      "value": -77733.0
+     },
+     {
+      "key": "sga",
+      "label": "Selling, general and administrative",
+      "value": -5834.0
+     },
+     {
+      "key": "rnd",
+      "label": "Research and development",
+      "value": -6411.0
+     },
+     {
+      "key": "opother",
+      "label": "Other operating items",
+      "value": -494.0
+     },
+     {
+      "key": "interest",
+      "label": "Interest, net",
+      "value": 1342.0
+     },
+     {
+      "key": "nonop",
+      "label": "Other non-operating items",
+      "value": -419.0
+     },
+     {
+      "key": "tax",
+      "label": "Income taxes",
+      "value": -1423.0
+     },
+     {
+      "key": "other",
+      "label": "Minority interests and other",
+      "value": -61.0
+     }
+    ],
+    "net_income": 3794.0,
+    "gap": 0.0
+   },
+   "tenk_parts": {
+    "total_words": 59834,
+    "parts": [
+     {
+      "label": "Business",
+      "items": [
+       "1"
+      ],
+      "words": 6549
+     },
+     {
+      "label": "Risk factors",
+      "items": [
+       "1A"
+      ],
+      "words": 12650
+     },
+     {
+      "label": "Properties, legal and other",
+      "items": [
+       "1B",
+       "1C",
+       "2",
+       "3",
+       "4"
+      ],
+      "words": 1000
+     },
+     {
+      "label": "The company's stock",
+      "items": [
+       "5",
+       "6"
+      ],
+      "words": 434
+     },
+     {
+      "label": "Management's discussion (MD&A)",
+      "items": [
+       "7",
+       "7A"
+      ],
+      "words": 8690
+     },
+     {
+      "label": "Financial statements",
+      "items": [
+       "8s"
+      ],
+      "words": 4014
+     },
+     {
+      "label": "Notes to the statements",
+      "items": [
+       "8n"
+      ],
+      "words": 22270
+     },
+     {
+      "label": "Controls",
+      "items": [
+       "9",
+       "9A",
+       "9B"
+      ],
+      "words": 1145
+     },
+     {
+      "label": "Directors and pay",
+      "items": [
+       "10",
+       "11",
+       "12",
+       "13",
+       "14"
+      ],
+      "words": 214
+     },
+     {
+      "label": "Exhibits",
+      "items": [
+       "15",
+       "16"
+      ],
+      "words": 1603
+     }
+    ]
+   },
+   "tenk_examples": [
+    {
+     "part": "Risk factors",
+     "title": "The chief executive does not work full time on Tesla",
+     "summary": "Tesla says it depends heavily on Elon Musk, yet he does not work for Tesla full time because he also holds management positions at SpaceX, xAI, Neuralink and The Boring Company.",
+     "anchor": "Although Mr. Musk spends significant time with Tesla and is highly active",
+     "quote": "Although Mr. Musk spends significant time with Tesla and is highly active in our management, he does not devote his full time and attention to Tesla."
+    },
+    {
+     "part": "Management's discussion (MD&A)",
+     "title": "Spending on AI will more than double",
+     "summary": "Tesla expects to spend more than $20 billion in 2026 on data centers, computing power, factories and its self-driving fleet, compared with $8.53 billion of such spending in 2025.",
+     "anchor": "We currently expect our capital expenditures to be in excess of $20 billion",
+     "quote": "We currently expect our capital expenditures to be in excess of $20 billion in 2026, driven by our AI initiatives, including investments in compute infrastructure and data centers, the expansion and ramp of our manufacturing and R&D production lines and facilities, and growth in our fleet of company-operated AI-enabled assets and our retail, service and charging footprint."
+    },
+    {
+     "part": "Notes to the statements",
+     "title": "Selling emission credits is nearly pure profit",
+     "summary": "Tesla took in $1.99 billion in 2025, down from $2.76 billion in 2024, by selling emission credits to other carmakers, and these credits cost it almost nothing, so nearly all of that revenue is profit.",
+     "anchor": "We recognize revenue on the sale of automotive regulatory credits, which have negligible",
+     "quote": "We recognize revenue on the sale of automotive regulatory credits, which have negligible incremental costs associated with them, at the time control of the regulatory credits is transferred to the purchasing party."
+    }
+   ]
+  },
+  "DAL": {
+   "fy_end": "2025-12-31",
+   "filing": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000013/dal-20251231.htm",
+   "fy_start": "2024-12-31",
+   "filings": [
+    {
+     "form": "8-K",
+     "filed": "2025-01-10",
+     "period": "2025-01-10"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-01-15",
+     "period": "2025-01-15"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-03-10",
+     "period": "2025-03-10"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2025-04-09",
+     "period": "2025-03-31"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-04-09",
+     "period": "2025-04-09"
+    },
+    {
+     "form": "DEF 14A",
+     "filed": "2025-04-25",
+     "period": "2025-06-19",
+     "meeting": "2025-06-19"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-05-01",
+     "period": "2025-04-29"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-05-09",
+     "period": "2025-05-09"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-06-10",
+     "period": "2025-06-05"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-06-20",
+     "period": "2025-06-19"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2025-07-10",
+     "period": "2025-06-30"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-07-10",
+     "period": "2025-07-10"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-09-11",
+     "period": "2025-09-11"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-09-30",
+     "period": "2025-09-30"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2025-10-09",
+     "period": "2025-09-30"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-10-09",
+     "period": "2025-10-09"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-12-03",
+     "period": "2025-12-03"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-12-17",
+     "period": "2025-12-11"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-01-13",
+     "period": "2026-01-12"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-01-27",
+     "period": "2026-01-27"
+    },
+    {
+     "form": "10-K",
+     "filed": "2026-02-11",
+     "period": "2025-12-31"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-02-13",
+     "period": "2026-02-11"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-03-05",
+     "period": "2026-02-27"
+    }
+   ],
+   "auditor": "Ernst & Young LLP",
+   "public_float": {
+    "value": 32100.0,
+    "as_of": "2025-06-30"
+   },
+   "shares_outstanding": {
+    "value": 653.1,
+    "as_of": "2026-01-31"
+   },
+   "segments": {
+    "basis": "product or service",
+    "rows": [
+     {
+      "label": "Passenger, Air Traffic",
+      "value": 45488.0,
+      "prior": 45096.0
+     },
+     {
+      "label": "Product And Service, Other, Refinery",
+      "value": 5077.0,
+      "prior": 4642.0
+     },
+     {
+      "label": "Passenger, Loyalty Travel Awards",
+      "value": 4237.0,
+      "prior": 3841.0
+     },
+     {
+      "label": "Product And Service, Other, Loyalty Program",
+      "value": 3362.0,
+      "prior": 3297.0
+     },
+     {
+      "label": "Passenger, Travel Related Services",
+      "value": 2043.0,
+      "prior": 1957.0
+     },
+     {
+      "label": "Product And Service, Other, Miscellaneous",
+      "value": 1320.0,
+      "prior": 1216.0
+     },
+     {
+      "label": "Product And Service, Other, Ancillary Businesses",
+      "value": 937.0,
+      "prior": 772.0
+     },
+     {
+      "label": "Cargo and Freight",
+      "value": 900.0,
+      "prior": 822.0
+     }
+    ]
+   },
+   "tax": {
+    "statutory": 1299.0,
+    "items": [
+     {
+      "label": "State and local taxes",
+      "value": 123.0,
+      "detail": [
+       {
+        "label": "State income taxes",
+        "value": 123.0
+       }
+      ]
+     },
+     {
+      "label": "Other items",
+      "value": -242.0,
+      "detail": [
+       {
+        "label": "Tax benefits it can now count",
+        "value": -272.0
+       },
+       {
+        "label": "Costs that cannot be deducted",
+        "value": 41.0
+       },
+       {
+        "label": "Other items",
+        "value": -11.0
+       }
+      ]
+     }
+    ]
+   },
+   "income_as_filed": {
+    "lines": [
+     {
+      "label": "Total operating revenue",
+      "value": 63364.0,
+      "bucket": "revenue"
+     },
+     {
+      "label": "Salaries and related costs",
+      "value": 17520.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Aircraft fuel and related taxes",
+      "value": 9819.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Ancillary businesses and refinery",
+      "value": 5987.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Contracted services",
+      "value": 4617.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Landing fees and other rents",
+      "value": 3564.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Regional carrier expense",
+      "value": 2553.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Passenger commissions and other selling expenses",
+      "value": 2485.0,
+      "bucket": "sga"
+     },
+     {
+      "label": "Depreciation and amortization",
+      "value": 2443.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Aircraft maintenance materials and outside repairs",
+      "value": 2432.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Passenger service",
+      "value": 1855.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Profit sharing",
+      "value": 1337.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Aircraft rent",
+      "value": 542.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Pilot agreement and related expenses",
+      "value": 0.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Other",
+      "value": 2388.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Total operating expense",
+      "value": 57542.0,
+      "kind": "total"
+     },
+     {
+      "label": "Operating Income",
+      "value": 5822.0,
+      "kind": "total"
+     },
+     {
+      "label": "Interest expense, net",
+      "value": -679.0,
+      "bucket": "interest"
+     },
+     {
+      "label": "Gain/(loss) on investments, net",
+      "value": 1212.0,
+      "bucket": "nonop"
+     },
+     {
+      "label": "Loss on extinguishment of debt",
+      "value": -26.0,
+      "bucket": "nonop"
+     },
+     {
+      "label": "Miscellaneous, net",
+      "value": -144.0,
+      "bucket": "nonop"
+     },
+     {
+      "label": "Total non-operating income/(expense), net",
+      "value": 363.0,
+      "kind": "total"
+     },
+     {
+      "label": "Income Before Income Taxes",
+      "value": 6185.0,
+      "kind": "total"
+     },
+     {
+      "label": "Income Tax Provision",
+      "value": -1180.0,
+      "bucket": "tax"
+     },
+     {
+      "label": "Net Income",
+      "value": 5005.0,
+      "kind": "total"
+     }
+    ],
+    "partial": false,
+    "standard": [
+     {
+      "key": "revenue",
+      "label": "Revenue",
+      "value": 63364.0
+     },
+     {
+      "key": "cogs",
+      "label": "Cost of revenue",
+      "value": 0.0
+     },
+     {
+      "key": "sga",
+      "label": "Selling, general and administrative",
+      "value": -2485.0
+     },
+     {
+      "key": "opother",
+      "label": "Other operating items",
+      "value": -55057.0
+     },
+     {
+      "key": "interest",
+      "label": "Interest, net",
+      "value": -679.0
+     },
+     {
+      "key": "nonop",
+      "label": "Other non-operating items",
+      "value": 1042.0
+     },
+     {
+      "key": "tax",
+      "label": "Income taxes",
+      "value": -1180.0
+     }
+    ],
+    "net_income": 5005.0,
+    "gap": 0.0
+   },
+   "tenk_parts": {
+    "total_words": 53932,
+    "parts": [
+     {
+      "label": "Business",
+      "items": [
+       "1"
+      ],
+      "words": 9029
+     },
+     {
+      "label": "Risk factors",
+      "items": [
+       "1A"
+      ],
+      "words": 7677
+     },
+     {
+      "label": "Properties, legal and other",
+      "items": [
+       "1B",
+       "1C",
+       "2",
+       "3",
+       "4"
+      ],
+      "words": 2146
+     },
+     {
+      "label": "The company's stock",
+      "items": [
+       "5"
+      ],
+      "words": 456
+     },
+     {
+      "label": "Management's discussion (MD&A)",
+      "items": [
+       "7",
+       "7A"
+      ],
+      "words": 10176
+     },
+     {
+      "label": "Financial statements",
+      "items": [
+       "8s"
+      ],
+      "words": 2545
+     },
+     {
+      "label": "Notes to the statements",
+      "items": [
+       "8n"
+      ],
+      "words": 16408
+     },
+     {
+      "label": "Controls",
+      "items": [
+       "9",
+       "9A",
+       "9B"
+      ],
+      "words": 1017
+     },
+     {
+      "label": "Directors and pay",
+      "items": [
+       "10",
+       "12",
+       "13",
+       "14"
+      ],
+      "words": 542
+     },
+     {
+      "label": "Exhibits",
+      "items": [
+       "15",
+       "16"
+      ],
+      "words": 2830
+     }
+    ]
+   },
+   "tenk_examples": [
+    {
+     "part": "Business",
+     "title": "American Express card deal",
+     "summary": "Delta's co-brand credit card partner American Express paid it $8.2 billion in 2025 under their SkyMiles card agreement, and Delta expects that to reach $10 billion within a few years.",
+     "anchor": "Our most significant and valuable contract to sell miles relates",
+     "quote": "Our most significant and valuable contract to sell miles relates to our co-brand credit card relationship with American Express. In 2025, remuneration from American Express totaled $8.2 billion, which we expect to grow to $10 billion over the next few years."
+    },
+    {
+     "part": "Risk factors",
+     "title": "One in five workers is unionized",
+     "summary": "About 20% of Delta's employees are unionized, and they are mainly its pilots, the one group the airline cannot fly without.",
+     "anchor": "As of December 31, 2025, approximately 20% of our workforce",
+     "quote": "As of December 31, 2025, approximately 20% of our workforce, primarily pilots, was unionized."
+    },
+    {
+     "part": "Notes to the statements",
+     "title": "Aircraft orders of $15.4 billion",
+     "summary": "Delta has signed contracts to buy new aircraft for about $15.4 billion, most of it due in 2026 through 2028, and none of this appears as a liability on the balance sheet.",
+     "anchor": "Our future aircraft purchase commitments totaled approximately",
+     "quote": "Our future aircraft purchase commitments totaled approximately $15.4 billion at December 31, 2025"
+    }
+   ]
+  },
+  "DUK": {
+   "fy_end": "2025-12-31",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1326160/000132616026000014/duk-20251231.htm",
+   "fy_start": "2024-12-31",
+   "filings": [
+    {
+     "form": "8-K",
+     "filed": "2025-01-13",
+     "period": "2025-01-10"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-02-03",
+     "period": "2025-01-29"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-02-13",
+     "period": "2025-02-13"
+    },
+    {
+     "form": "DEF 14A",
+     "filed": "2025-03-14",
+     "period": "2025-05-01",
+     "meeting": "2025-05-01"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-03-17",
+     "period": "2025-03-14"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-05-05",
+     "period": "2025-04-29"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2025-05-06",
+     "period": "2025-03-31"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-05-06",
+     "period": "2025-05-06"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-07-29",
+     "period": "2025-07-27"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2025-08-05",
+     "period": "2025-06-30"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-08-05",
+     "period": "2025-08-05"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-08-05",
+     "period": "2025-08-04"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-09-11",
+     "period": "2025-09-11"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-09-12",
+     "period": "2025-09-11"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-10-30",
+     "period": "2025-10-27"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2025-11-07",
+     "period": "2025-09-30"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-11-07",
+     "period": "2025-11-07"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-11-12",
+     "period": "2025-11-11"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-11-20",
+     "period": "2025-11-20"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-12-12",
+     "period": "2025-12-12"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-02-10",
+     "period": "2026-02-10"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-02-18",
+     "period": "2026-02-17"
+    },
+    {
+     "form": "10-K",
+     "filed": "2026-02-26",
+     "period": "2025-12-31"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-03-03",
+     "period": "2026-03-03"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-03-06",
+     "period": "2026-03-06"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-03-09",
+     "period": "2026-03-09"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-03-10",
+     "period": "2026-03-10"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-03-12",
+     "period": "2026-03-12"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-03-16",
+     "period": "2026-03-16"
+    },
+    {
+     "form": "DEF 14A",
+     "filed": "2026-03-20",
+     "period": "2026-05-07",
+     "meeting": "2026-05-07"
+    }
+   ],
+   "auditor": "Deloitte & Touche LLP",
+   "public_float": {
+    "value": 91703.2,
+    "as_of": "2025-06-30"
+   },
+   "shares_outstanding": {
+    "value": 777.7,
+    "as_of": "2026-01-31"
+   },
+   "segments": {
+    "basis": "business segment",
+    "rows": [
+     {
+      "label": "Electric Utilities and Infrastructure",
+      "value": 29297.0,
+      "prior": 28020.0
+     },
+     {
+      "label": "Gas Utilities and Infrastructure",
+      "value": 2912.0,
+      "prior": 2299.0
+     }
+    ]
+   },
+   "tax": {
+    "statutory": 1200.0,
+    "items": [
+     {
+      "label": "Foreign operations",
+      "value": -6.0,
+      "detail": [
+       {
+        "label": "Foreign tax rates below 21%",
+        "value": -6.0
+       }
+      ]
+     },
+     {
+      "label": "State and local taxes",
+      "value": 106.0,
+      "detail": [
+       {
+        "label": "State income taxes",
+        "value": 106.0
+       }
+      ]
+     },
+     {
+      "label": "Tax credits",
+      "value": -149.0,
+      "detail": [
+       {
+        "label": "Energy credits",
+        "value": -101.0
+       },
+       {
+        "label": "Investment credits",
+        "value": -25.0
+       },
+       {
+        "label": "Other tax credits",
+        "value": -23.0
+       }
+      ]
+     },
+     {
+      "label": "Other items",
+      "value": -509.0,
+      "detail": [
+       {
+        "label": "Amortization the tax rules treat differently",
+        "value": -466.0
+       },
+       {
+        "label": "Income that is not taxed",
+        "value": -68.0
+       },
+       {
+        "label": "Depreciation the tax rules treat differently",
+        "value": 46.0
+       },
+       {
+        "label": "Extra deductions",
+        "value": -27.0
+       },
+       {
+        "label": "Tax benefits it could not count",
+        "value": 7.0
+       },
+       {
+        "label": "Disputed tax positions",
+        "value": -1.0
+       }
+      ]
+     }
+    ]
+   },
+   "income_as_filed": {
+    "lines": [
+     {
+      "label": "Regulated electric",
+      "value": 29060.0,
+      "bucket": "revenue"
+     },
+     {
+      "label": "Regulated natural gas",
+      "value": 2870.0,
+      "bucket": "revenue"
+     },
+     {
+      "label": "Nonregulated electric and other",
+      "value": 307.0,
+      "bucket": "revenue"
+     },
+     {
+      "label": "Total operating revenues",
+      "value": 32237.0,
+      "kind": "total"
+     },
+     {
+      "label": "Operation, maintenance and other",
+      "value": 6698.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Depreciation and amortization",
+      "value": 6324.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Property and other taxes",
+      "value": 1597.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Impairment of assets and other charges",
+      "value": -4.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Total operating expenses",
+      "value": 23656.0,
+      "kind": "total"
+     },
+     {
+      "label": "Gains on Sales of Other Assets and Other, net",
+      "value": 45.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Operating Income",
+      "value": 8626.0,
+      "kind": "total"
+     },
+     {
+      "label": "Equity in earnings (losses) of unconsolidated affiliates",
+      "value": 51.0,
+      "bucket": "nonop"
+     },
+     {
+      "label": "Other income and expenses, net",
+      "value": 669.0,
+      "bucket": "nonop"
+     },
+     {
+      "label": "Total other income and expenses",
+      "value": 720.0,
+      "kind": "total"
+     },
+     {
+      "label": "Interest Expense",
+      "value": 3634.0,
+      "bucket": "interest"
+     },
+     {
+      "label": "Income From Continuing Operations Before Income Taxes",
+      "value": 5712.0,
+      "kind": "total"
+     },
+     {
+      "label": "Income Tax Expense From Continuing Operations",
+      "value": 642.0,
+      "bucket": "tax"
+     },
+     {
+      "label": "Income From Continuing Operations",
+      "value": 5070.0,
+      "kind": "total"
+     },
+     {
+      "label": "(Loss) Income from discontinued operations, net of tax",
+      "value": 1.0,
+      "bucket": "other"
+     },
+     {
+      "label": "Net Income",
+      "value": 5071.0,
+      "kind": "total"
+     },
+     {
+      "label": "Less: Net Income Attributable to Noncontrolling Interests",
+      "value": 103.0,
+      "bucket": "other"
+     },
+     {
+      "label": "Net Income",
+      "value": 4968.0,
+      "kind": "total"
+     },
+     {
+      "label": "Less: Preferred Dividends",
+      "value": 56.0,
+      "kind": "total"
+     },
+     {
+      "label": "Less: Preferred Redemption Costs",
+      "value": 0.0,
+      "kind": "total"
+     },
+     {
+      "label": "Net Income Available to Duke Energy Corporation Common Stockholders",
+      "value": 4912.0,
+      "kind": "total"
+     }
+    ],
+    "partial": true,
+    "standard": [
+     {
+      "key": "revenue",
+      "label": "Revenue",
+      "value": 32237.0
+     },
+     {
+      "key": "cogs",
+      "label": "Cost of revenue",
+      "value": 0.0
+     },
+     {
+      "key": "opother",
+      "label": "Other operating items",
+      "value": -23611.0
+     },
+     {
+      "key": "interest",
+      "label": "Interest, net",
+      "value": -3634.0
+     },
+     {
+      "key": "nonop",
+      "label": "Other non-operating items",
+      "value": 720.0
+     },
+     {
+      "key": "tax",
+      "label": "Income taxes",
+      "value": -642.0
+     },
+     {
+      "key": "other",
+      "label": "Minority interests and other",
+      "value": -102.0
+     }
+    ],
+    "net_income": 4968.0,
+    "gap": -9041.0
+   },
+   "tenk_parts": {
+    "total_words": 160635,
+    "parts": [
+     {
+      "label": "Business",
+      "items": [
+       "1"
+      ],
+      "words": 10963
+     },
+     {
+      "label": "Risk factors",
+      "items": [
+       "1A"
+      ],
+      "words": 10208
+     },
+     {
+      "label": "Properties, legal and other",
+      "items": [
+       "1B",
+       "1C",
+       "2",
+       "3",
+       "4"
+      ],
+      "words": 3533
+     },
+     {
+      "label": "The company's stock",
+      "items": [
+       "5",
+       "6"
+      ],
+      "words": 337
+     },
+     {
+      "label": "Management's discussion (MD&A)",
+      "items": [
+       "7",
+       "7A"
+      ],
+      "words": 22613
+     },
+     {
+      "label": "Financial statements",
+      "items": [
+       "8s"
+      ],
+      "words": 12370
+     },
+     {
+      "label": "Notes to the statements",
+      "items": [
+       "8n"
+      ],
+      "words": 73873
+     },
+     {
+      "label": "Controls",
+      "items": [
+       "9",
+       "9A",
+       "9B"
+      ],
+      "words": 1443
+     },
+     {
+      "label": "Directors and pay",
+      "items": [
+       "10",
+       "11",
+       "12",
+       "13",
+       "14"
+      ],
+      "words": 1574
+     },
+     {
+      "label": "Exhibits",
+      "items": [
+       "15"
+      ],
+      "words": 19827
+     }
+    ]
+   },
+   "tenk_examples": [
+    {
+     "part": "Risk factors",
+     "title": "State regulators cap profits and cost recovery",
+     "summary": "State utility commissions set the return Duke may earn, so they can cut customer prices if it earns more than that, and they can refuse or delay letting it charge customers for costs it has already paid.",
+     "anchor": "If the Duke Energy Registrants\u2019 regulated utility earnings exceed the returns established",
+     "quote": "If the Duke Energy Registrants\u2019 regulated utility earnings exceed the returns established by the state utility commissions, retail electric and natural gas rates may be subject to review and possible reduction by the commissions, which may decrease the Duke Energy Registrants\u2019 earnings. Additionally, if regulatory or legislative bodies do not allow recovery of costs incurred in providing service, or do not do so on a timely basis, the Duke Energy Registrants\u2019 results of operations, financial position or cash flows could be negatively impacted."
+    },
+    {
+     "part": "Management's discussion (MD&A)",
+     "title": "A $200 billion-plus ten-year spending plan",
+     "summary": "Duke expects to invest roughly $200 billion to $220 billion in its regulated utilities over the next ten years to meet rising electricity demand, including about 7,500 megawatts of new natural gas power plants being built or awaiting approval.",
+     "anchor": "Over the next decade, we expect to deploy between approximately $200 billion",
+     "quote": "Over the next decade, we expect to deploy between approximately $200 billion and $220 billion of capital into our regulated businesses. Our energy modernization investments are designed to ensure reliable and cost-effective energy while meeting expected growth in long-term energy demand and already include approximately 7,500 MW of new natural gas generation projects under construction or seeking regulatory approval across our service territories."
+    },
+    {
+     "part": "Notes to the statements",
+     "title": "Duke owes $9.6 billion in cleanup costs",
+     "summary": "At the end of 2025 Duke carried a $9,625 million liability for future cleanup, mostly $4,668 million to dismantle its nuclear plants and $4,607 million to close the ponds that hold ash from its coal plants.",
+     "anchor": "The following table presents the AROs recorded on the Consolidated Balance Sheets.",
+     "quote": null
+    }
+   ]
+  },
+  "LLY": {
+   "fy_end": "2025-12-31",
+   "filing": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+   "fy_start": "2024-12-31",
+   "filings": [
+    {
+     "form": "8-K",
+     "filed": "2025-01-14",
+     "period": "2025-01-14"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-02-06",
+     "period": "2025-02-06"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-02-12",
+     "period": "2025-02-10"
+    },
+    {
+     "form": "DEF 14A",
+     "filed": "2025-03-21",
+     "period": "2025-03-21",
+     "meeting": "2025-05-05"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2025-05-01",
+     "period": "2025-03-31"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-05-01",
+     "period": "2025-05-01"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-05-08",
+     "period": "2025-05-05"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2025-08-07",
+     "period": "2025-06-30"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-08-07",
+     "period": "2025-08-07"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-08-20",
+     "period": "2025-08-18"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2025-10-30",
+     "period": "2025-09-30"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-10-30",
+     "period": "2025-10-30"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-11-21",
+     "period": "2025-11-18"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-02-04",
+     "period": "2026-02-04"
+    },
+    {
+     "form": "10-K",
+     "filed": "2026-02-12",
+     "period": "2025-12-31"
+    }
+   ],
+   "auditor": "Ernst & Young LLP",
+   "public_float": {
+    "value": 807887.0,
+    "as_of": "2025-06-30"
+   },
+   "shares_outstanding": {
+    "value": 943.4,
+    "as_of": "2026-02-09"
+   },
+   "segments": {
+    "basis": "product or service",
+    "rows": [
+     {
+      "label": "Mounjaro",
+      "value": 22966.0,
+      "prior": 11540.0
+     },
+     {
+      "label": "Zepbound",
+      "value": 13542.0,
+      "prior": 4926.0
+     },
+     {
+      "label": "Verzenio",
+      "value": 5723.0,
+      "prior": 5307.0
+     },
+     {
+      "label": "Trulicity",
+      "value": 4276.0,
+      "prior": 5254.0
+     },
+     {
+      "label": "Other Cardiometabolic Health",
+      "value": 4006.0,
+      "prior": 4460.0
+     },
+     {
+      "label": "Other Oncology",
+      "value": 3653.0,
+      "prior": 3446.0
+     },
+     {
+      "label": "Taltz",
+      "value": 3563.0,
+      "prior": 3260.0
+     },
+     {
+      "label": "Jardiance",
+      "value": 3432.0,
+      "prior": 3341.0
+     },
+     {
+      "label": "Other Immunology",
+      "value": 1684.0,
+      "prior": 1133.0
+     },
+     {
+      "label": "Neuroscience",
+      "value": 1391.0,
+      "prior": 1474.0
+     },
+     {
+      "label": "Other Product, Total",
+      "value": 943.0,
+      "prior": 903.0
+     }
+    ]
+   },
+   "tax": {
+    "statutory": 5404.0,
+    "items": [
+     {
+      "label": "Foreign operations",
+      "value": -613.0,
+      "detail": [
+       {
+        "label": "Lower tax rate in Ireland",
+        "value": -346.0
+       },
+       {
+        "label": "U.S. deduction for income from exports",
+        "value": -334.0
+       },
+       {
+        "label": "Other items in Ireland",
+        "value": 269.0
+       },
+       {
+        "label": "U.S. rules on foreign profits, net",
+        "value": -149.0
+       },
+       {
+        "label": "Lower tax rate in other countries",
+        "value": -53.0
+       }
+      ]
+     },
+     {
+      "label": "Tax credits",
+      "value": -327.0,
+      "detail": [
+       {
+        "label": "Tax credits",
+        "value": -327.0
+       }
+      ]
+     },
+     {
+      "label": "Other items",
+      "value": 627.0,
+      "detail": [
+       {
+        "label": "Research costs that cannot be deducted",
+        "value": 442.0
+       },
+       {
+        "label": "Other items",
+        "value": 306.0
+       },
+       {
+        "label": "Extra deductions",
+        "value": -121.0
+       }
+      ]
+     }
+    ]
+   },
+   "income_as_filed": {
+    "lines": [
+     {
+      "label": "Revenue",
+      "value": 65179.0,
+      "bucket": "revenue"
+     },
+     {
+      "label": "Cost of sales",
+      "value": 11052.0,
+      "bucket": "cogs"
+     },
+     {
+      "label": "Research and development",
+      "value": 13337.0,
+      "bucket": "rnd"
+     },
+     {
+      "label": "Marketing, selling, and administrative",
+      "value": 11094.0,
+      "bucket": "sga"
+     },
+     {
+      "label": "Acquired in-process research and development",
+      "value": 2910.0,
+      "bucket": "rnd"
+     },
+     {
+      "label": "Asset impairment, restructuring, and other special charges",
+      "value": 484.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Other\u2014net, (income) expense",
+      "value": 571.0,
+      "bucket": "nonop"
+     },
+     {
+      "label": "Costs, expenses, and other",
+      "value": 39448.0,
+      "kind": "total"
+     },
+     {
+      "label": "Income before income taxes",
+      "value": 25731.0,
+      "kind": "total"
+     },
+     {
+      "label": "Income taxes",
+      "value": 5091.0,
+      "bucket": "tax"
+     },
+     {
+      "label": "Net income",
+      "value": 20640.0,
+      "kind": "total"
+     }
+    ],
+    "partial": false,
+    "standard": [
+     {
+      "key": "revenue",
+      "label": "Revenue",
+      "value": 65179.0
+     },
+     {
+      "key": "cogs",
+      "label": "Cost of revenue",
+      "value": -11052.0
+     },
+     {
+      "key": "sga",
+      "label": "Selling, general and administrative",
+      "value": -11094.0
+     },
+     {
+      "key": "rnd",
+      "label": "Research and development",
+      "value": -16247.0
+     },
+     {
+      "key": "opother",
+      "label": "Other operating items",
+      "value": -484.0
+     },
+     {
+      "key": "nonop",
+      "label": "Other non-operating items",
+      "value": -571.0
+     },
+     {
+      "key": "tax",
+      "label": "Income taxes",
+      "value": -5091.0
+     }
+    ],
+    "net_income": 20640.0,
+    "gap": 0.0
+   },
+   "tenk_parts": {
+    "total_words": 53734,
+    "parts": [
+     {
+      "label": "Business",
+      "items": [
+       "1"
+      ],
+      "words": 11992
+     },
+     {
+      "label": "Risk factors",
+      "items": [
+       "1A"
+      ],
+      "words": 10929
+     },
+     {
+      "label": "Properties, legal and other",
+      "items": [
+       "1B",
+       "1C",
+       "2",
+       "3",
+       "4"
+      ],
+      "words": 1044
+     },
+     {
+      "label": "The company's stock",
+      "items": [
+       "5",
+       "6"
+      ],
+      "words": 526
+     },
+     {
+      "label": "Management's discussion (MD&A)",
+      "items": [
+       "7",
+       "7A"
+      ],
+      "words": 7292
+     },
+     {
+      "label": "Financial statements",
+      "items": [
+       "8s"
+      ],
+      "words": 1625
+     },
+     {
+      "label": "Notes to the statements",
+      "items": [
+       "8n"
+      ],
+      "words": 16051
+     },
+     {
+      "label": "Controls",
+      "items": [
+       "9",
+       "9A",
+       "9B"
+      ],
+      "words": 424
+     },
+     {
+      "label": "Directors and pay",
+      "items": [
+       "10",
+       "11",
+       "12",
+       "13",
+       "14"
+      ],
+      "words": 821
+     },
+     {
+      "label": "Exhibits",
+      "items": [
+       "15",
+       "16"
+      ],
+      "words": 1105
+     }
+    ]
+   },
+   "tenk_examples": [
+    {
+     "part": "Risk factors",
+     "title": "Two drugs bring in over half of revenue",
+     "summary": "Mounjaro and Zepbound, two brand names for the same drug, produced 56 percent of Lilly's revenue in 2025, and just six products produced 82 percent, so trouble with one medicine would hit the whole company.",
+     "anchor": "We derived direct product and/or collaboration and other revenues of more than",
+     "quote": "We derived direct product and/or collaboration and other revenues of more than $3 billion for each of Mounjaro, Zepbound, Verzenio, Trulicity, Taltz, and Jardiance (including Glyxambi, Synjardy, and Trijardy XR) that collectively accounted for 82 percent of our total revenues in 2025. In particular, Mounjaro and Zepbound accounted for 56 percent of our total revenues in 2025, and we expect cardiometabolic health products will continue to represent a significant and growing portion of our business, revenues, and prospects."
+    },
+    {
+     "part": "Management's discussion (MD&A)",
+     "title": "Rebates exceed the U.S. revenue Lilly keeps",
+     "summary": "In 2025 Lilly's main U.S. rebate, discount and return programs took $62.1 billion off its sales, up from $41.5 billion in 2024 and more than the $43.5 billion of U.S. revenue it actually reported.",
+     "anchor": "The following represents a roll-forward of our most significant U.S. sales rebate",
+     "quote": null
+    },
+    {
+     "part": "Notes to the statements",
+     "title": "Three wholesalers buy most of Lilly's drugs",
+     "summary": "Lilly's three largest wholesalers each bought between 16 and 24 percent of its revenue in 2023 through 2025, and each owed between 20 and 29 percent of the money customers owed Lilly at the end of 2025.",
+     "anchor": "For the years ended December 31, 2025, 2024, and 2023, our three largest wholesalers",
+     "quote": "For the years ended December 31, 2025, 2024, and 2023, our three largest wholesalers each accounted for between 16 percent and 24 percent of consolidated revenue. Further, they each accounted for between 20 percent and 29 percent of accounts receivable as of December 31, 2025 and 2024."
+    }
+   ]
+  },
+  "LMT": {
+   "fy_end": "2025-12-31",
+   "filing": "https://www.sec.gov/Archives/edgar/data/936468/000162828026004195/lmt-20251231.htm",
+   "fy_start": "2024-12-31",
+   "filings": [
+    {
+     "form": "8-K",
+     "filed": "2025-01-28",
+     "period": "2025-01-28"
+    },
+    {
+     "form": "DEF 14A",
+     "filed": "2025-03-27",
+     "period": "2025-05-09",
+     "meeting": "2025-05-09"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-04-17",
+     "period": "2025-04-16"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2025-04-22",
+     "period": "2025-03-30"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-04-22",
+     "period": "2025-04-22"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-05-09",
+     "period": "2025-05-09"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2025-07-22",
+     "period": "2025-06-29"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-07-22",
+     "period": "2025-07-22"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-07-28",
+     "period": "2025-07-28"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-08-29",
+     "period": "2025-08-28"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2025-10-21",
+     "period": "2025-09-28"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-10-21",
+     "period": "2025-10-21"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-12-09",
+     "period": "2025-12-05"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-12-18",
+     "period": "2025-12-18"
+    },
+    {
+     "form": "10-K",
+     "filed": "2026-01-29",
+     "period": "2025-12-31"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-01-29",
+     "period": "2026-01-29"
+    }
+   ],
+   "auditor": "Ernst & Young LLP",
+   "public_float": {
+    "value": 106500.0,
+    "as_of": "2025-06-27"
+   },
+   "shares_outstanding": {
+    "value": 230.1,
+    "as_of": "2026-01-26"
+   },
+   "segments": {
+    "basis": "business segment",
+    "rows": [
+     {
+      "label": "Aeronautics",
+      "value": 30257.0,
+      "prior": 28618.0
+     },
+     {
+      "label": "Rotary and Mission Systems",
+      "value": 17312.0,
+      "prior": 17264.0
+     },
+     {
+      "label": "Missiles And Fire Control",
+      "value": 14450.0,
+      "prior": 12682.0
+     },
+     {
+      "label": "Space",
+      "value": 13029.0,
+      "prior": 12479.0
+     }
+    ]
+   },
+   "tax": {
+    "statutory": 1244.0,
+    "items": [
+     {
+      "label": "Foreign operations",
+      "value": -25.0,
+      "detail": [
+       {
+        "label": "U.S. rules on foreign profits, net",
+        "value": -97.0
+       },
+       {
+        "label": "Foreign tax rates above 21%",
+        "value": 72.0
+       }
+      ]
+     },
+     {
+      "label": "Tax credits",
+      "value": -329.0,
+      "detail": [
+       {
+        "label": "Research credit",
+        "value": -329.0
+       }
+      ]
+     },
+     {
+      "label": "Other items",
+      "value": 15.0,
+      "detail": [
+       {
+        "label": "Settlements with tax authorities",
+        "value": 110.0
+       },
+       {
+        "label": "Deduction for dividends",
+        "value": -68.0
+       },
+       {
+        "label": "Disputed tax positions",
+        "value": -48.0
+       },
+       {
+        "label": "Other items",
+        "value": 21.0
+       }
+      ]
+     }
+    ]
+   },
+   "income_as_filed": {
+    "lines": [
+     {
+      "label": "Total sales",
+      "value": 75048.0,
+      "bucket": "revenue"
+     },
+     {
+      "label": "Impairment and other charges",
+      "value": -66.0,
+      "bucket": "cogs"
+     },
+     {
+      "label": "Other unallocated, net",
+      "value": 996.0,
+      "bucket": "cogs"
+     },
+     {
+      "label": "Total operating costs and expenses",
+      "value": -67429.0,
+      "kind": "total"
+     },
+     {
+      "label": "Gross profit",
+      "value": 7619.0,
+      "kind": "total"
+     },
+     {
+      "label": "Other income, net",
+      "value": 112.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Operating profit",
+      "value": 7731.0,
+      "kind": "total"
+     },
+     {
+      "label": "Interest expense",
+      "value": -1118.0,
+      "bucket": "interest"
+     },
+     {
+      "label": "Non-service FAS pension (expense) income",
+      "value": -874.0,
+      "bucket": "nonop"
+     },
+     {
+      "label": "Other non-operating income, net",
+      "value": 183.0,
+      "bucket": "nonop"
+     },
+     {
+      "label": "Earnings before income taxes",
+      "value": 5922.0,
+      "kind": "total"
+     },
+     {
+      "label": "Income tax expense",
+      "value": -905.0,
+      "bucket": "tax"
+     },
+     {
+      "label": "Net earnings",
+      "value": 5017.0,
+      "kind": "total"
+     }
+    ],
+    "partial": true,
+    "standard": [
+     {
+      "key": "revenue",
+      "label": "Revenue",
+      "value": 75048.0
+     },
+     {
+      "key": "cogs",
+      "label": "Cost of revenue",
+      "value": -67429.0
+     },
+     {
+      "key": "opother",
+      "label": "Other operating items",
+      "value": 112.0
+     },
+     {
+      "key": "interest",
+      "label": "Interest, net",
+      "value": -1118.0
+     },
+     {
+      "key": "nonop",
+      "label": "Other non-operating items",
+      "value": -691.0
+     },
+     {
+      "key": "tax",
+      "label": "Income taxes",
+      "value": -905.0
+     }
+    ],
+    "net_income": 5017.0,
+    "gap": -68359.0
+   },
+   "tenk_parts": {
+    "total_words": 65488,
+    "parts": [
+     {
+      "label": "Business",
+      "items": [
+       "1"
+      ],
+      "words": 5253
+     },
+     {
+      "label": "Risk factors",
+      "items": [
+       "1A"
+      ],
+      "words": 11591
+     },
+     {
+      "label": "Properties, legal and other",
+      "items": [
+       "1B",
+       "1C",
+       "2",
+       "3",
+       "4"
+      ],
+      "words": 2276
+     },
+     {
+      "label": "The company's stock",
+      "items": [
+       "5",
+       "6"
+      ],
+      "words": 658
+     },
+     {
+      "label": "Management's discussion (MD&A)",
+      "items": [
+       "7",
+       "7A"
+      ],
+      "words": 15011
+     },
+     {
+      "label": "Financial statements",
+      "items": [
+       "8s"
+      ],
+      "words": 2428
+     },
+     {
+      "label": "Notes to the statements",
+      "items": [
+       "8n"
+      ],
+      "words": 22372
+     },
+     {
+      "label": "Controls",
+      "items": [
+       "9",
+       "9A",
+       "9B"
+      ],
+      "words": 956
+     },
+     {
+      "label": "Directors and pay",
+      "items": [
+       "10",
+       "11",
+       "12",
+       "13",
+       "14"
+      ],
+      "words": 1049
+     },
+     {
+      "label": "Exhibits",
+      "items": [
+       "15",
+       "16"
+      ],
+      "words": 2960
+     }
+    ]
+   },
+   "tenk_examples": [
+    {
+     "part": "Risk factors",
+     "title": "One customer buys most of the output",
+     "summary": "The U.S. government paid for 72% of Lockheed's sales in 2025, and the military alone accounted for 63%, so the company's revenue depends on what Washington decides to spend on defense.",
+     "anchor": "We derived 72% of our total consolidated sales from the U.S. Government",
+     "quote": "We derived 72% of our total consolidated sales from the U.S. Government in 2025, including 63% from the Department of War (DoW), also known as the Department of Defense under 10 U.S.C. \u00a7 111(a)."
+    },
+    {
+     "part": "Management's discussion (MD&A)",
+     "title": "Cost overruns on fixed-price contracts cut profit",
+     "summary": "In 2025 Lockheed booked losses of $950 million on a secret aircraft program, $570 million on Canadian navy helicopters and $95 million on Turkish helicopters, because it had agreed to prices that its expected costs now exceed.",
+     "anchor": "The impact in 2025 includes reach-forward losses of $950 million",
+     "quote": "The impact in 2025 includes reach-forward losses of $950 million on an ongoing classified program at our Aeronautics business segment, $570 million on Canadian Maritime Helicopter Program (CMHP) and $95 million on T\u00fcrkish Utility Helicopter Program (TUHP) at our RMS business segment, and $140 million of unfavorable profit adjustments on C-130 program at our Aeronautics business segment."
+    },
+    {
+     "part": "Notes to the statements",
+     "title": "One fighter jet brings in a quarter of sales",
+     "summary": "The F-35 fighter jet program alone produced about 27% of Lockheed's sales in 2025 and 26% in each of 2024 and 2023, so a cut or delay in orders for this one aircraft would hit the whole company.",
+     "anchor": "Sales for the F-35 program represented approximately 27% of our consolidated",
+     "quote": "Sales for the F-35 program represented approximately 27% of our consolidated sales during 2025 and 26% during both 2024 and 2023."
+    }
+   ]
+  },
+  "FCX": {
+   "fy_end": "2025-12-31",
+   "filing": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000012/fcx-20251231.htm",
+   "fy_start": "2024-12-31",
+   "filings": [
+    {
+     "form": "8-K",
+     "filed": "2025-01-23",
+     "period": "2025-01-23"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-03-31",
+     "period": "2025-03-31"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-04-24",
+     "period": "2025-04-24"
+    },
+    {
+     "form": "DEF 14A",
+     "filed": "2025-04-25",
+     "period": "2025-06-11",
+     "meeting": "2025-06-11"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2025-05-08",
+     "period": "2025-03-31"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-06-12",
+     "period": "2025-06-11"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-07-23",
+     "period": "2025-07-23"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2025-08-08",
+     "period": "2025-06-30"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-09-09",
+     "period": "2025-09-09"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-09-10",
+     "period": "2025-09-04"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-09-12",
+     "period": "2025-09-11"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-09-24",
+     "period": "2025-09-24"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-10-06",
+     "period": "2025-10-05"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-10-23",
+     "period": "2025-10-23"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2025-11-06",
+     "period": "2025-09-30"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-11-18",
+     "period": "2025-11-18"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-01-16",
+     "period": "2026-01-14"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-01-22",
+     "period": "2026-01-22"
+    },
+    {
+     "form": "10-K",
+     "filed": "2026-02-13",
+     "period": "2025-12-31"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-02-24",
+     "period": "2026-02-18"
+    }
+   ],
+   "auditor": "Ernst & Young LLP",
+   "public_float": {
+    "value": 61900.0,
+    "as_of": "2025-06-30"
+   },
+   "shares_outstanding": {
+    "value": 1437.2,
+    "as_of": "2026-01-31"
+   },
+   "segments": {
+    "basis": "product or service",
+    "rows": [
+     {
+      "label": "Copper Cathode",
+      "value": 8147.0,
+      "prior": 8317.0
+     },
+     {
+      "label": "Copper In Concentrates",
+      "value": 6310.0,
+      "prior": 6734.0
+     },
+     {
+      "label": "Refined Copper Products",
+      "value": 4419.0,
+      "prior": 3851.0
+     },
+     {
+      "label": "Gold",
+      "value": 3900.0,
+      "prior": 4446.0
+     },
+     {
+      "label": "Molybdenum",
+      "value": 1966.0,
+      "prior": 1786.0
+     },
+     {
+      "label": "Other Products Or Services",
+      "value": 749.0,
+      "prior": 646.0
+     },
+     {
+      "label": "Purchased Copper",
+      "value": 449.0,
+      "prior": 684.0
+     }
+    ]
+   },
+   "tax": {
+    "statutory": 1338.0,
+    "items": [
+     {
+      "label": "Foreign operations",
+      "value": 1000.0,
+      "detail": [
+       {
+        "label": "Mining taxes in Indonesia",
+        "value": 290.0
+       },
+       {
+        "label": "Higher tax rate in Peru",
+        "value": 205.0
+       },
+       {
+        "label": "Higher tax rate in Indonesia",
+        "value": 154.0
+       },
+       {
+        "label": "Tax withheld on payments from Indonesia",
+        "value": 128.0
+       },
+       {
+        "label": "Mining taxes in Peru",
+        "value": 110.0
+       },
+       {
+        "label": "Higher tax rate in other countries",
+        "value": 50.0
+       },
+       {
+        "label": "Tax withheld on payments from Peru",
+        "value": 33.0
+       },
+       {
+        "label": "Credit for tax already paid abroad",
+        "value": 32.0
+       },
+       {
+        "label": "Other items in Peru",
+        "value": -31.0
+       },
+       {
+        "label": "Other items in Indonesia",
+        "value": 27.0
+       },
+       {
+        "label": "U.S. rules on foreign profits, net",
+        "value": 2.0
+       }
+      ]
+     },
+     {
+      "label": "State and local taxes",
+      "value": -9.0,
+      "detail": [
+       {
+        "label": "State income taxes",
+        "value": -9.0
+       }
+      ]
+     },
+     {
+      "label": "Tax credits",
+      "value": 25.0,
+      "detail": [
+       {
+        "label": "Other tax credits",
+        "value": 25.0
+       }
+      ]
+     },
+     {
+      "label": "Other items",
+      "value": -133.0,
+      "detail": [
+       {
+        "label": "Deduction for using up mineral reserves",
+        "value": -210.0
+       },
+       {
+        "label": "Tax benefits it could not count",
+        "value": 50.0
+       },
+       {
+        "label": "Costs that cannot be deducted",
+        "value": 13.0
+       },
+       {
+        "label": "Other items",
+        "value": 8.0
+       },
+       {
+        "label": "Disputed tax positions",
+        "value": 6.0
+       }
+      ]
+     }
+    ]
+   },
+   "income_as_filed": {
+    "lines": [
+     {
+      "label": "Revenues",
+      "value": 25915.0,
+      "bucket": "revenue"
+     },
+     {
+      "label": "Production and delivery",
+      "value": 16374.0,
+      "bucket": "cogs"
+     },
+     {
+      "label": "Depreciation, depletion and amortization",
+      "value": 2244.0,
+      "bucket": "cogs"
+     },
+     {
+      "label": "Total cost of sales",
+      "value": 18618.0,
+      "kind": "total"
+     },
+     {
+      "label": "Selling, general and administrative expenses",
+      "value": 545.0,
+      "bucket": "sga"
+     },
+     {
+      "label": "Exploration Expense",
+      "value": 192.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Environmental obligations and shutdown costs",
+      "value": 58.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Gain on sales of assets",
+      "value": -16.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Total costs and expenses",
+      "value": 19397.0,
+      "kind": "total"
+     },
+     {
+      "label": "Operating income",
+      "value": 6518.0,
+      "kind": "total"
+     },
+     {
+      "label": "Interest expense, net",
+      "value": -369.0,
+      "bucket": "interest"
+     },
+     {
+      "label": "Net gain on early extinguishment of debt",
+      "value": 0.0,
+      "bucket": "nonop"
+     },
+     {
+      "label": "Other income, net",
+      "value": 223.0,
+      "bucket": "nonop"
+     },
+     {
+      "label": "Income before income taxes and equity in affiliated companies\u2019 net earnings",
+      "value": 6372.0,
+      "kind": "total"
+     },
+     {
+      "label": "Provision for (benefit from) income taxes",
+      "value": -2221.0,
+      "bucket": "tax"
+     },
+     {
+      "label": "Equity in affiliated companies\u2019 net earnings",
+      "value": 1.0,
+      "bucket": "other"
+     },
+     {
+      "label": "Net income",
+      "value": 4152.0,
+      "kind": "total"
+     },
+     {
+      "label": "Net income attributable to noncontrolling interests",
+      "value": -1948.0,
+      "bucket": "other"
+     },
+     {
+      "label": "Net income attributable to common stockholders",
+      "value": 2204.0,
+      "kind": "total"
+     }
+    ],
+    "partial": false,
+    "standard": [
+     {
+      "key": "revenue",
+      "label": "Revenue",
+      "value": 25915.0
+     },
+     {
+      "key": "cogs",
+      "label": "Cost of revenue",
+      "value": -18618.0
+     },
+     {
+      "key": "sga",
+      "label": "Selling, general and administrative",
+      "value": -545.0
+     },
+     {
+      "key": "opother",
+      "label": "Other operating items",
+      "value": -234.0
+     },
+     {
+      "key": "interest",
+      "label": "Interest, net",
+      "value": -369.0
+     },
+     {
+      "key": "nonop",
+      "label": "Other non-operating items",
+      "value": 223.0
+     },
+     {
+      "key": "tax",
+      "label": "Income taxes",
+      "value": -2221.0
+     },
+     {
+      "key": "other",
+      "label": "Minority interests and other",
+      "value": -1947.0
+     }
+    ],
+    "net_income": 2204.0,
+    "gap": 0.0
+   },
+   "tenk_parts": {
+    "total_words": 109423,
+    "parts": [
+     {
+      "label": "Business",
+      "items": [
+       "1"
+      ],
+      "words": 25821
+     },
+     {
+      "label": "Risk factors",
+      "items": [
+       "1A"
+      ],
+      "words": 19267
+     },
+     {
+      "label": "Properties, legal and other",
+      "items": [
+       "1B",
+       "1C",
+       "3",
+       "4"
+      ],
+      "words": 4197
+     },
+     {
+      "label": "The company's stock",
+      "items": [
+       "5",
+       "6"
+      ],
+      "words": 561
+     },
+     {
+      "label": "Management's discussion (MD&A)",
+      "items": [
+       "7"
+      ],
+      "words": 23125
+     },
+     {
+      "label": "Financial statements",
+      "items": [
+       "8s"
+      ],
+      "words": 3787
+     },
+     {
+      "label": "Notes to the statements",
+      "items": [
+       "8n"
+      ],
+      "words": 26511
+     },
+     {
+      "label": "Controls",
+      "items": [
+       "9",
+       "9A",
+       "9B"
+      ],
+      "words": 244
+     },
+     {
+      "label": "Directors and pay",
+      "items": [
+       "10",
+       "11",
+       "12",
+       "13",
+       "14"
+      ],
+      "words": 669
+     },
+     {
+      "label": "Exhibits",
+      "items": [
+       "15",
+       "16"
+      ],
+      "words": 4380
+     }
+    ]
+   },
+   "tenk_examples": [
+    {
+     "part": "Risk factors",
+     "title": "Indonesian license must be extended in 2031",
+     "summary": "Freeport's license to mine in Indonesia runs only to 2031, and it expects to have mined just 34% of its reserves there by then, so the rest depends on the government granting a ten-year extension to 2041.",
+     "anchor": "Prior to the end of 2031, we expect to mine 34% of aggregate",
+     "quote": "Prior to the end of 2031, we expect to mine 34% of aggregate proven and probable recoverable mineral reserves at December 31, 2025, representing 38% of FCX\u2019s net equity share of recoverable copper reserves in Indonesia and 36% of FCX\u2019s net equity share of recoverable gold reserves in Indonesia."
+    },
+    {
+     "part": "Management's discussion (MD&A)",
+     "title": "Ten cents of copper moves $330 million",
+     "summary": "Each 10-cent change in the average price of a pound of copper moves Freeport's 2026 operating cash flow by about $330 million, and each $100 change in the price of an ounce of gold moves it by about $75 million.",
+     "anchor": "The impact of price changes on operating cash flows for the year 2026",
+     "quote": "The impact of price changes on operating cash flows for the year 2026 would approximate $330 million for each $0.10 per pound change in the average price of copper, $75 million for each $100 per ounce change in the average price of gold and $160 million for each $2 per pound change in the average price of molybdenum."
+    },
+    {
+     "part": "Notes to the statements",
+     "title": "Grasberg mud rush cost $743 million",
+     "summary": "After mud flooded the Grasberg underground mine in Indonesia on September 8, 2025, killing seven workers and halting mining, Freeport recorded $743 million in 2025 for the costs of the idled mine and the recovery work.",
+     "anchor": "During 2025, PTFI recorded idle facility costs and direct recovery expenses totaling",
+     "quote": "During 2025, PTFI recorded idle facility costs and direct recovery expenses totaling $743 million (consisting of $625 million in production and delivery costs and $118 million in DD&A expense)."
+    }
+   ]
+  },
+  "VKTX": {
+   "fy_end": "2025-12-31",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1607678/000119312526046876/vktx-20251231.htm",
+   "fy_start": "2024-12-31",
+   "filings": [
+    {
+     "form": "8-K",
+     "filed": "2025-02-05",
+     "period": "2025-02-05"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-03-11",
+     "period": "2025-03-10"
+    },
+    {
+     "form": "DEF 14A",
+     "filed": "2025-04-08",
+     "period": "2025-05-20",
+     "meeting": "2025-05-20"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-04-23",
+     "period": "2025-04-23"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-04-23",
+     "period": "2025-04-18"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2025-04-24",
+     "period": "2025-03-31"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-05-27",
+     "period": "2025-05-20"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2025-07-23",
+     "period": "2025-06-30"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-07-23",
+     "period": "2025-07-23"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-08-19",
+     "period": "2025-08-19"
+    },
+    {
+     "form": "8-K",
+     "filed": "2025-10-22",
+     "period": "2025-10-22"
+    },
+    {
+     "form": "10-Q",
+     "filed": "2025-10-23",
+     "period": "2025-09-30"
+    },
+    {
+     "form": "10-K",
+     "filed": "2026-02-11",
+     "period": "2025-12-31"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-02-11",
+     "period": "2026-02-11"
+    }
+   ],
+   "auditor": "CBIZ CPAs P.C.",
+   "public_float": {
+    "value": 2976.7,
+    "as_of": "2025-06-30"
+   },
+   "shares_outstanding": {
+    "value": 115.6,
+    "as_of": "2026-01-31"
+   },
+   "tax": {
+    "statutory": -75.5,
+    "items": [
+     {
+      "label": "Foreign operations",
+      "value": 13.3,
+      "detail": [
+       {
+        "label": "Different tax rate in Ireland",
+        "value": 13.2
+       },
+       {
+        "label": "Different tax rate in other countries",
+        "value": 0.1
+       }
+      ]
+     },
+     {
+      "label": "Tax credits",
+      "value": -22.6,
+      "detail": [
+       {
+        "label": "Research credit",
+        "value": -22.6
+       }
+      ]
+     },
+     {
+      "label": "Tax benefit not recorded",
+      "value": 79.8,
+      "detail": [
+       {
+        "label": "Tax benefits it could not count, U.S.",
+        "value": 60.4
+       },
+       {
+        "label": "Tax benefits it could not count, Ireland",
+        "value": 19.5
+       }
+      ]
+     },
+     {
+      "label": "Other items",
+      "value": 5.0,
+      "detail": [
+       {
+        "label": "Stock-based pay",
+        "value": 4.2
+       },
+       {
+        "label": "Costs that cannot be deducted",
+        "value": 0.6
+       },
+       {
+        "label": "Other items",
+        "value": 0.2
+       }
+      ]
+     }
+    ]
+   },
+   "income_as_filed": {
+    "lines": [
+     {
+      "label": "Revenues",
+      "value": 0.0,
+      "bucket": "revenue"
+     },
+     {
+      "label": "Research and development",
+      "value": 345.0,
+      "bucket": "rnd"
+     },
+     {
+      "label": "General and administrative",
+      "value": 48.4,
+      "bucket": "sga"
+     },
+     {
+      "label": "Total operating expenses",
+      "value": 393.3,
+      "kind": "total"
+     },
+     {
+      "label": "Loss from operations",
+      "value": -393.3,
+      "kind": "total"
+     },
+     {
+      "label": "Amortization of financing costs",
+      "value": -0.1,
+      "bucket": "nonop"
+     },
+     {
+      "label": "Interest income, net",
+      "value": 33.7,
+      "bucket": "interest"
+     },
+     {
+      "label": "Realized gain on investments, net",
+      "value": 0.1,
+      "bucket": "nonop"
+     },
+     {
+      "label": "Total other income, net",
+      "value": 33.7,
+      "kind": "total"
+     },
+     {
+      "label": "Net loss",
+      "value": -359.6,
+      "kind": "total"
+     }
+    ],
+    "partial": false,
+    "standard": [
+     {
+      "key": "revenue",
+      "label": "Revenue",
+      "value": 0.0
+     },
+     {
+      "key": "cogs",
+      "label": "Cost of revenue",
+      "value": 0.0
+     },
+     {
+      "key": "sga",
+      "label": "Selling, general and administrative",
+      "value": -48.4
+     },
+     {
+      "key": "rnd",
+      "label": "Research and development",
+      "value": -345.0
+     },
+     {
+      "key": "interest",
+      "label": "Interest, net",
+      "value": 33.7
+     },
+     {
+      "key": "tax",
+      "label": "Income taxes",
+      "value": 0.0
+     }
+    ],
+    "net_income": -359.6,
+    "gap": -0.0
+   },
+   "tenk_parts": {
+    "total_words": 81448,
+    "parts": [
+     {
+      "label": "Business",
+      "items": [
+       "1"
+      ],
+      "words": 20131
+     },
+     {
+      "label": "Risk factors",
+      "items": [
+       "1A"
+      ],
+      "words": 33082
+     },
+     {
+      "label": "Properties, legal and other",
+      "items": [
+       "1B",
+       "1C",
+       "2",
+       "3",
+       "4"
+      ],
+      "words": 1256
+     },
+     {
+      "label": "The company's stock",
+      "items": [
+       "5",
+       "6"
+      ],
+      "words": 284
+     },
+     {
+      "label": "Management's discussion (MD&A)",
+      "items": [
+       "7",
+       "7A"
+      ],
+      "words": 6883
+     },
+     {
+      "label": "Financial statements",
+      "items": [
+       "8s"
+      ],
+      "words": 2517
+     },
+     {
+      "label": "Notes to the statements",
+      "items": [
+       "8n"
+      ],
+      "words": 12879
+     },
+     {
+      "label": "Controls",
+      "items": [
+       "9",
+       "9A",
+       "9B"
+      ],
+      "words": 1300
+     },
+     {
+      "label": "Directors and pay",
+      "items": [
+       "10",
+       "11",
+       "12",
+       "13",
+       "14"
+      ],
+      "words": 274
+     },
+     {
+      "label": "Exhibits",
+      "items": [
+       "15",
+       "16"
+      ],
+      "words": 1387
+     }
+    ]
+   },
+   "tenk_examples": [
+    {
+     "part": "Risk factors",
+     "title": "No sales, and $848 million lost so far",
+     "summary": "Viking has never had any revenue and has lost $847.5 million in total since it was founded; it expects the losses to grow as its drug trials get larger.",
+     "anchor": "We also have not generated any revenue to date",
+     "quote": "We also have not generated any revenue to date, and we continue to incur significant research and development and other expenses. As of December 31, 2025, we had an accumulated deficit of $847.5 million."
+    },
+    {
+     "part": "Management's discussion (MD&A)",
+     "title": "Cash lasts into early 2027",
+     "summary": "Viking held $705.7 million of cash and investments at year end and says that is enough to fund operations through at least the first quarter of 2027, so it will need to raise more money to finish developing its drugs.",
+     "anchor": "As of December 31, 2025, we had cash, cash equivalents and short-term investments of",
+     "quote": "As of December 31, 2025, we had cash, cash equivalents and short-term investments of $705.7 million. As such, we believe our cash, cash equivalents and short-term investments will be sufficient to fund our operations through at least the first quarter of 2027, which is more than one year after the date our December 31, 2025 financial statements were issued."
+    }
+   ]
+  },
+  "JPM": {
+   "fy_end": "2025-12-31",
+   "filing": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm",
+   "fy_start": "2024-12-31",
+   "filings": [
+    {
+     "form": "8-K",
+     "filed": "2026-01-13",
+     "period": "2026-01-13"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-01-13",
+     "period": "2026-01-13"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-01-22",
+     "period": "2026-01-20"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-01-22",
+     "period": "2026-01-22"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-02-05",
+     "period": "2026-02-05"
+    },
+    {
+     "form": "10-K",
+     "filed": "2026-02-13",
+     "period": "2025-12-31"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-02-23",
+     "period": "2026-02-23"
+    }
+   ],
+   "auditor": "PricewaterhouseCoopers LLP",
+   "public_float": {
+    "value": 794433.8,
+    "as_of": "2025-06-30"
+   },
+   "shares_outstanding": {
+    "value": 2697.0,
+    "as_of": "2026-01-31"
+   },
+   "tax": {
+    "statutory": 15245.0,
+    "items": [
+     {
+      "label": "Foreign operations",
+      "value": 1044.0,
+      "detail": [
+       {
+        "label": "Foreign tax rates above 21%",
+        "value": 1386.0
+       },
+       {
+        "label": "U.S. rules on foreign profits, net",
+        "value": -342.0
+       }
+      ]
+     },
+     {
+      "label": "State and local taxes",
+      "value": 2688.0,
+      "detail": [
+       {
+        "label": "State income taxes",
+        "value": 2688.0
+       }
+      ]
+     },
+     {
+      "label": "Tax credits",
+      "value": -4288.0,
+      "detail": [
+       {
+        "label": "Tax credits",
+        "value": -2144.0
+       },
+       {
+        "label": "Energy credits",
+        "value": -1135.0
+       },
+       {
+        "label": "Other tax credits",
+        "value": -1009.0
+       }
+      ]
+     },
+     {
+      "label": "Other items",
+      "value": -794.0,
+      "detail": [
+       {
+        "label": "Other items",
+        "value": -767.0
+       },
+       {
+        "label": "Disputed tax positions",
+        "value": -387.0
+       },
+       {
+        "label": "Tax benefits it could not count",
+        "value": 248.0
+       },
+       {
+        "label": "Income that is not taxed",
+        "value": 246.0
+       },
+       {
+        "label": "Change in Enacted Tax Rate",
+        "value": -134.0
+       }
+      ]
+     }
+    ]
+   },
+   "income_as_filed": {
+    "lines": [
+     {
+      "label": "Investment banking fees",
+      "value": 9615.0,
+      "bucket": "nonop"
+     },
+     {
+      "label": "Principal transactions",
+      "value": 27212.0,
+      "bucket": "revenue"
+     },
+     {
+      "label": "Lending- and deposit-related fees",
+      "value": 9093.0,
+      "bucket": "revenue"
+     },
+     {
+      "label": "Asset management fees",
+      "value": 20327.0,
+      "bucket": "revenue"
+     },
+     {
+      "label": "Commissions and other fees",
+      "value": 8539.0,
+      "bucket": "revenue"
+     },
+     {
+      "label": "Investment securities losses",
+      "value": -57.0,
+      "bucket": "nonop"
+     },
+     {
+      "label": "Mortgage fees and related income",
+      "value": 1381.0,
+      "bucket": "revenue"
+     },
+     {
+      "label": "Card income",
+      "value": 4720.0,
+      "bucket": "revenue"
+     },
+     {
+      "label": "Other income",
+      "value": 6174.0,
+      "bucket": "revenue"
+     },
+     {
+      "label": "Noninterest revenue",
+      "value": 87004.0,
+      "kind": "total"
+     },
+     {
+      "label": "Interest income",
+      "value": 193341.0,
+      "bucket": "interest"
+     },
+     {
+      "label": "Interest expense",
+      "value": 97898.0,
+      "bucket": "interest"
+     },
+     {
+      "label": "Net interest income",
+      "value": 95443.0,
+      "kind": "total"
+     },
+     {
+      "label": "Total net revenue",
+      "value": 182447.0,
+      "kind": "total"
+     },
+     {
+      "label": "Provision for credit losses",
+      "value": 14212.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Compensation expense",
+      "value": 54487.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Occupancy expense",
+      "value": 5461.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Technology, communications and equipment expense",
+      "value": 11029.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Professional and outside services",
+      "value": 12356.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Marketing",
+      "value": 5531.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Other expense",
+      "value": 6776.0,
+      "bucket": "opother"
+     },
+     {
+      "label": "Total noninterest expense",
+      "value": 95640.0,
+      "kind": "total"
+     },
+     {
+      "label": "Income/(loss) before income tax expense/(benefit)",
+      "value": 72595.0,
+      "kind": "total"
+     },
+     {
+      "label": "Income tax expense",
+      "value": 15547.0,
+      "bucket": "tax"
+     },
+     {
+      "label": "Net income",
+      "value": 57048.0,
+      "kind": "total"
+     },
+     {
+      "label": "Basic net income applicable to common stockholders",
+      "value": 55681.0,
+      "kind": "total"
+     },
+     {
+      "label": "Diluted net income applicable to common stockholders",
+      "value": 55681.0,
+      "kind": "total"
+     }
+    ],
+    "partial": false,
+    "standard": [
+     {
+      "key": "revenue",
+      "label": "Revenue",
+      "value": 77446.0
+     },
+     {
+      "key": "cogs",
+      "label": "Cost of revenue",
+      "value": 0.0
+     },
+     {
+      "key": "opother",
+      "label": "Other operating items",
+      "value": -109852.0
+     },
+     {
+      "key": "interest",
+      "label": "Interest, net",
+      "value": 95443.0
+     },
+     {
+      "key": "nonop",
+      "label": "Other non-operating items",
+      "value": 9558.0
+     },
+     {
+      "key": "tax",
+      "label": "Income taxes",
+      "value": -15547.0
+     }
+    ],
+    "net_income": 57048.0,
+    "gap": 0.0
+   },
+   "tenk_parts": {
+    "total_words": 175969,
+    "parts": [
+     {
+      "label": "Business",
+      "items": [
+       "1"
+      ],
+      "words": 5772
+     },
+     {
+      "label": "Risk factors",
+      "items": [
+       "1A"
+      ],
+      "words": 15516
+     },
+     {
+      "label": "Properties, legal and other",
+      "items": [
+       "1B",
+       "1C",
+       "2",
+       "3",
+       "4"
+      ],
+      "words": 384
+     },
+     {
+      "label": "The company's stock",
+      "items": [
+       "5",
+       "6"
+      ],
+      "words": 404
+     },
+     {
+      "label": "Management's discussion (MD&A)",
+      "items": [
+       "7",
+       "7A"
+      ],
+      "words": 93
+     },
+     {
+      "label": "Financial statements",
+      "items": [
+       "8s"
+      ],
+      "words": 8
+     },
+     {
+      "label": "Notes to the statements",
+      "items": [
+       "8n"
+      ],
+      "words": 45
+     },
+     {
+      "label": "Controls",
+      "items": [
+       "9",
+       "9A",
+       "9B"
+      ],
+      "words": 1250
+     },
+     {
+      "label": "Directors and pay",
+      "items": [
+       "10",
+       "11",
+       "12",
+       "13",
+       "14"
+      ],
+      "words": 841
+     },
+     {
+      "label": "Exhibits",
+      "items": [
+       "15"
+      ],
+      "words": 150578
+     }
+    ]
+   }
+  }
+ }
+}

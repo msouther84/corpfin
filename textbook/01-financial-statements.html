@@ -1,0 +1,1134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1. Financial Statements | Applied Corporate Finance</title>
+<link rel="stylesheet" href="../decks/deck/fonts.css">
+<link rel="stylesheet" href="book.css?v=6">
+</head>
+<body>
+
+<header class="topbar">
+  <span class="mark"></span>
+  <a class="book" href="index.html" style="color:inherit;text-decoration:none">Applied Corporate Finance</a>
+  <span class="chap">Chapter 1 · Financial Statements</span>
+  <span class="where"></span>
+  <span class="progress"></span>
+</header>
+
+<nav class="rail" aria-label="Sections">
+  <a href="#top"><i></i><span>Chapter opening</span></a>
+  <a href="#s11"><i></i><span>1.1 One question, three answers</span></a>
+  <a href="#s12"><i></i><span>1.2 A snapshot and the time between</span></a>
+  <a href="#s13"><i></i><span>1.3 Where the statements come from</span></a>
+  <a href="#s14"><i></i><span>1.4 The balance sheet</span></a>
+  <a href="#s15"><i></i><span>1.5 The income statement</span></a>
+  <a href="#s16"><i></i><span>1.6 Profit is not cash</span></a>
+  <a href="#s17"><i></i><span>1.7 The cash flow statement</span></a>
+  <a href="#s18"><i></i><span>1.8 Which earnings?</span></a>
+</nav>
+
+<main>
+
+<!-- ============================ opening ============================ -->
+<section class="hero" id="top" data-title="">
+  <div class="hero-in">
+    <p class="eyebrow">Applied Corporate Finance: An Interactive Approach for the Modern World · <b>Chapter 1</b></p>
+    <h1>Financial<br>Statements</h1>
+    <p class="sub">What a company owns, what it earned, and where the cash went.</p>
+    <p class="cast-h">Three companies carry this chapter</p>
+    <div class="cast">
+      <article style="--c:var(--aapl)" data-t="AAPL">
+        <h3>Apple</h3><p class="kind">Designs products that others build</p>
+        <p>Owns few factories, earns more cash than it can use, and sends most of it back to shareholders.</p>
+        <dl><dt>Total assets</dt><dd>{{AAPL.assets}}</dd><dt>Net income</dt><dd>{{AAPL.niS}}</dd></dl>
+      </article>
+      <article style="--c:var(--duk)" data-t="DUK">
+        <h3>Duke Energy</h3><p class="kind">Regulated electric and gas utility</p>
+        <p>Owns power plants, power lines and gas pipes, holds almost no cash, and borrows every year to build more.</p>
+        <dl><dt>Total assets</dt><dd>{{DUK.assets}}</dd><dt>Net income</dt><dd>{{DUK.niS}}</dd></dl>
+      </article>
+      <article style="--c:var(--vktx)" data-t="VKTX">
+        <h3>Viking Therapeutics</h3><p class="kind">Drug developer with nothing to sell yet</p>
+        <p>Has no sales and no debt. Its main asset is money raised from investors, waiting to be spent on research.</p>
+        <dl><dt>Total assets</dt><dd>{{VKTX.assets}}</dd><dt>Net income</dt><dd>{{VKTX.niS}}</dd></dl>
+      </article>
+    </div>
+    <p class="scrollcue"><i></i>Scroll to begin</p>
+  </div>
+</section>
+
+<!-- ============================ 1.1 ============================ -->
+<section id="s11" data-title="1.1 One question, three answers">
+  <div class="sec-head reveal">
+    <p class="sec-no">Section 1.1</p>
+    <h2>One question, three right answers</h2>
+  </div>
+  <div class="prose">
+    <p class="lead reveal">Ask how much money a company made last year and you will get a number. Ask a second person and you may get a different number. Both can be right.</p>
+    <p class="reveal">This is not a trick, and nobody is hiding anything. A company reports its year in three separate statements, and each statement measures something different. An investor who knows only one of the three numbers knows much less than they think. So before we define anything, start with the question itself, asked of <span class="co c-aapl">Apple</span> for its fiscal year {{AAPL.fy}}.</p>
+  </div>
+
+  <div class="band">
+    <div class="scrolly" id="sc-open">
+      <div class="sticky">
+        <div class="fig-card" id="f-open">
+          <div class="fig-head"><span class="fig-q">How much did <b></b> make last year?</span><span class="fig-fy"></span></div>
+          <div class="tiles">
+            <div class="tile" data-m="ni"><div class="t-num"></div><div class="t-lab"><div class="q">?</div><div class="a"><h4>Net income</h4><p>Profit under accounting rules, from the income statement.</p></div></div><div class="t-bar"><i></i></div></div>
+            <div class="tile" data-m="cfo"><div class="t-num"></div><div class="t-lab"><div class="q">?</div><div class="a"><h4>Cash from operations</h4><p>Cash the business actually produced, from the cash flow statement.</p></div></div><div class="t-bar"><i></i></div></div>
+            <div class="tile" data-m="paid"><div class="t-num"></div><div class="t-lab"><div class="q">?</div><div class="a"><h4>Paid to shareholders</h4><p>Dividends plus share repurchases, also from the cash flow statement.</p></div></div><div class="t-bar"><i></i></div></div>
+          </div>
+          <p class="fig-note"></p>
+          <div class="switch"></div>
+          <p class="fig-src"></p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step"><div>
+          <p class="tag">Three candidates</p>
+          <p>Here are three figures from Apple's annual report. Each one is a fair answer to "how much did Apple make?"</p>
+          <p>Before you scroll on, guess which is which. One is profit, one is cash the business produced, and one is cash handed to shareholders.</p>
+        </div></div>
+        <div class="step" style="--c:var(--is)"><div>
+          <p class="tag">Income statement</p>
+          <p>The first is <dfn tabindex="0" data-def="Sales minus every cost of the period, including taxes. Also called profit or earnings. It is the bottom line of the income statement.">net income</dfn>: <span class="n-is">{{AAPL.ni}}</span>.</p>
+          <p>This is profit as the accounting rules define it. Apple counts a sale when it delivers the product, and counts a cost when it uses up what it paid for. Neither has to match the day cash changes hands.</p>
+        </div></div>
+        <div class="step" style="--c:var(--cf)"><div>
+          <p class="tag">Cash flow statement</p>
+          <p>The second is <dfn tabindex="0" data-def="Cash collected from customers minus cash paid to suppliers, employees, lenders and tax authorities during the year. It is the first section of the cash flow statement.">cash from operations</dfn>: <span class="n-cf">{{AAPL.cfo}}</span>.</p>
+          <p>This is the cash Apple's business actually brought in during the year. It is larger than net income because some costs on the income statement, such as wear on equipment and pay given in shares, did not require Apple to hand over cash this year.</p>
+        </div></div>
+        <div class="step" style="--c:var(--pay)"><div>
+          <p class="tag">Cash flow statement</p>
+          <p>The third is what Apple paid to its shareholders: <span class="n-pay">{{AAPL.paid}}</span> in dividends and share repurchases.</p>
+          <p>That is {{AAPL.paidPct}}% of net income. Apple has few factories to build, so most of what it earns has nowhere to go inside the business. It goes back to the owners.</p>
+        </div></div>
+        <div class="step" style="--c:var(--duk)"><div>
+          <p class="tag">Now a utility</p>
+          <p>Ask the same question of <span class="co c-duk">Duke Energy</span> and the picture changes. Net income was <span class="n-is">{{DUK.ni}}</span>, but cash from operations was <span class="n-cf">{{DUK.cfo}}</span>, {{DUK.cfoX}} times as much.</p>
+          <p>The gap is mostly depreciation. Duke's income statement charges {{DUK.dep}} a year for the wearing out of plants it paid for long ago. That charge lowers profit, but no cash leaves this year.</p>
+          <p>Do not conclude that Duke is rich in cash. It spent {{DUK.capex}} on new plants and lines, more than its operations produced, and borrowed {{DUK.borrowed}} to cover the difference and its dividend.</p>
+        </div></div>
+        <div class="step" style="--c:var(--vktx)"><div>
+          <p class="tag">Now a company with no sales</p>
+          <p><span class="co c-vktx">Viking Therapeutics</span> is developing drugs it cannot yet sell. It lost <span class="n-is">{{VKTX.niAbs}}</span>, its operations used up <span class="n-cf">{{VKTX.cfoAbs}}</span> of cash, and it paid shareholders nothing.</p>
+          <p>Every number is negative or zero, and yet investors valued the company in the billions. The statements tell you what happened last year. What investors pay for is what they expect to happen next, and for Viking that depends on research the statements record only as a cost.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prose">
+    <p class="reveal">All three numbers are correct for all three companies. They differ because they answer different questions. Net income asks whether sales exceeded costs. Cash from operations asks whether the business brought in more cash than it used. Payouts ask what the owners actually received. A company can do well on one and badly on another, and the pattern across the three is often the most informative thing about it. Apple earns a lot and keeps little. Duke earns a modest profit, produces far more cash than profit, and still has to borrow. Viking does neither and lives on money it raised earlier.</p>
+    <p class="reveal">The three numbers come from two of the three financial statements. The third statement, the balance sheet, is where their effects pile up over time. Each statement has its own question and its own time frame.</p>
+  </div>
+
+  <div class="trio">
+    <article class="reveal" style="--c:var(--bs);--i:0"><p class="when">One day</p><h4>Balance sheet</h4><p><b>What does the company own, and who has a claim on it?</b> A list of assets, and of the lenders and owners who funded them, on the last day of the fiscal year.</p></article>
+    <article class="reveal" style="--c:var(--is);--i:1"><p class="when">One year</p><h4>Income statement</h4><p><b>Did sales exceed costs?</b> Sales for the year, less the costs of making them, down to net income.</p></article>
+    <article class="reveal" style="--c:var(--cf);--i:2"><p class="when">One year</p><h4>Cash flow statement</h4><p><b>Where did cash come from, and where did it go?</b> Cash produced by the business, cash invested, and cash raised from or returned to lenders and owners.</p></article>
+  </div>
+
+  <div class="prose">
+    <h3 class="reveal">Who reads them, and why</h3>
+    <p class="reveal">Shareholders are not the only audience. Everyone who deals with a company has money or a job that depends on it, and each of them opens the same statements looking for something different. A lender to Duke wants to know whether the cash coming in will cover the interest. A supplier to Apple wants to know whether it will be paid. A Viking employee who is paid partly in shares wants to know how many months of research the remaining cash will fund.</p>
+  </div>
+
+  <figure class="figure">
+    <div class="card"><svg id="f-ring" class="ring play" viewBox="0 0 900 360" role="img" aria-label="Six groups that read a company's financial statements, each with its own question"></svg></div>
+    <figcaption>Firms use the statements to communicate with investors. Investors use them to judge performance. All of them use the statements to estimate how much cash the company will produce, and need, in the future.</figcaption>
+  </figure>
+
+  <div class="quiz">
+    <div class="card">
+      <p class="k">Check yourself</p>
+      <p class="ask">Duke Energy reported net income of {{DUK.ni}} and cash from operations of {{DUK.cfo}}. Which statement would you open to see exactly why the two differ?</p>
+      <div class="opts">
+        <button data-fb="Not this one. The balance sheet shows what Duke owns and owes on one day. It does not explain a difference between two flows over the year.">The balance sheet</button>
+        <button data-fb="Close, but no. The income statement ends at net income. It shows the depreciation charge, but it never mentions cash.">The income statement</button>
+        <button data-ok data-fb="Right. The cash flow statement starts from net income and lists each adjustment needed to reach cash from operations. For Duke the largest is depreciation of {{DUK.dep}}.">The cash flow statement</button>
+      </div>
+      <p class="fb"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 1.2 ============================ -->
+<section id="s12" data-title="1.2 A snapshot and the time between">
+  <div class="sec-head reveal">
+    <p class="sec-no">Section 1.2</p>
+    <h2>A snapshot, and the time between snapshots</h2>
+  </div>
+  <div class="prose">
+    <p class="lead reveal">The three statements are not three separate reports. They are one account of the company, told in two ways: where it stands on a given day, and what happened to move it there.</p>
+    <p class="reveal">The balance sheet is a photograph. It lists what the company owned and owed at the close of business on one date, and it says nothing about how things got that way. The income statement and the cash flow statement are the record of the year between two photographs. Put two balance sheets side by side and the other two statements explain the difference between them.</p>
+  </div>
+
+  <div class="band">
+    <div class="scrolly" id="sc-time">
+      <div class="sticky">
+        <div class="fig-card" id="f-time">
+          <div class="fig-head"><span class="fig-q"><b></b>: two balance sheets, one year apart</span></div>
+          <svg viewBox="0 0 760 452" role="img" aria-label="Two balance sheets a year apart, connected by the income statement and the cash flow statement"></svg>
+          <p class="fig-note"></p>
+          <div class="switch"></div>
+          <p class="fig-src"></p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step" style="--c:var(--bs)"><div>
+          <p class="tag">Two photographs</p>
+          <p>Here is <span class="co c-aapl">Apple's</span> balance sheet on {{AAPL.d0}} and again on {{AAPL.d1}}, reduced to five lines.</p>
+          <p>Total assets rose from {{AAPL.a0}} to {{AAPL.a1}}. Equity, the owners' claim on those assets, rose by {{AAPL.dEabs}}. Cash barely moved. The balance sheets show that these things changed. They cannot show why.</p>
+        </div></div>
+        <div class="step" style="--c:var(--is)"><div>
+          <p class="tag">Why equity changed</p>
+          <p>The income statement covers the year in between, and it ends in net income. Net income belongs to the owners, so it is added to equity.</p>
+          <p>Apple earned <span class="n-is">{{AAPL.ni}}</span>. Had it kept all of that, equity would have risen by the same amount. Instead it paid <span class="n-pay">{{AAPL.paid}}</span> out to shareholders, which takes equity back down. What was left, with some smaller items, is the {{AAPL.dEabs}} increase.</p>
+        </div></div>
+        <div class="step" style="--c:var(--cf)"><div>
+          <p class="tag">Why cash changed</p>
+          <p>The cash flow statement explains one line of the balance sheet: cash. It sorts every dollar that came in or went out into three groups.</p>
+          <p>Apple's operations brought in <span class="n-cf">{{AAPL.oAbs}}</span>. Investing used {{AAPL.iAbs}}. Financing, which for Apple means buybacks, dividends and debt repaid, used {{AAPL.fAbs}}. Add the three and cash rose by only {{AAPL.dCabs}}.</p>
+          <p>A business that produced {{AAPL.oAbs}} of cash finished the year with almost exactly the cash it started with. You would never learn that from the balance sheets alone.</p>
+        </div></div>
+        <div class="step" style="--c:var(--duk)"><div>
+          <p class="tag">The same picture for Duke</p>
+          <p><span class="co c-duk">Duke Energy's</span> year runs the other way. Its operations brought in {{DUK.oAbs}}, but investing in plants and lines used {{DUK.iAbs}}. Operations did not cover it.</p>
+          <p>So financing is positive, {{DUK.fAbs}}: Duke raised more new money, mostly by borrowing, than it paid out in dividends and repayments. Apple's financing line sends cash out to investors. Duke's brings cash in from them.</p>
+          <p>Equity rose by {{DUK.dEabs}}: net income of {{DUK.ni}} less {{DUK.paid}} of dividends.</p>
+        </div></div>
+        <div class="step" style="--c:var(--vktx)"><div>
+          <p class="tag">And for Viking</p>
+          <p><span class="co c-vktx">Viking</span> lost {{VKTX.niAbs}}, so the income statement arrow now pulls equity down. Shares issued to employees and investors added back {{VKTX.eqOther}}, and equity fell by {{VKTX.dEabs}}.</p>
+          <p>Yet cash rose, from {{VKTX.c0}} to {{VKTX.c1}}. Operations used {{VKTX.oAbs}}. Viking covered that with investments that came due, which it had bought with money raised from shareholders earlier. That shows up as {{VKTX.iAbs}} of cash coming in from investing.</p>
+          <p>A rising cash balance does not mean a company is making money. You have to read which of the three groups the cash came from.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prose">
+    <p class="reveal">Keep this picture in mind for the rest of the chapter. Each statement gets its own section next, but none of them stands alone. Net income from the income statement lands in equity on the balance sheet. The cash flow statement ends at the cash line of the balance sheet. When a number on one statement surprises you, the explanation is usually on one of the other two.</p>
+    <p class="reveal">It also explains why the three companies will keep looking so different. Apple's story is told mostly by its payouts. Duke's is told by what it builds and borrows. Viking's is told by how fast its cash is being used up. Same three statements, three different places to look first.</p>
+  </div>
+
+  <div class="quiz">
+    <div class="card">
+      <p class="k">Check yourself</p>
+      <p class="ask">Viking's cash balance rose during {{VKTX.fy}}. What can you conclude?</p>
+      <div class="opts">
+        <button data-fb="No. Viking lost {{VKTX.niAbs}}. Cash on the balance sheet can rise for reasons that have nothing to do with profit.">Viking earned a profit</button>
+        <button data-fb="No. Its operations used {{VKTX.oAbs}} of cash. The increase came from elsewhere.">Viking's operations produced cash</button>
+        <button data-ok data-fb="Right. The balance sheet shows only that cash went up. The cash flow statement shows it came from investments that came due, while operations used {{VKTX.oAbs}}.">Nothing about profit, until you see where the cash came from</button>
+      </div>
+      <p class="fb"></p>
+    </div>
+  </div>
+
+</section>
+
+<!-- ============================ 1.3 ============================ -->
+<section id="s13" data-title="1.3 Where the statements come from">
+  <div class="sec-head reveal">
+    <p class="sec-no">Section 1.3</p>
+    <h2>Where the statements come from</h2>
+  </div>
+  <div class="prose">
+    <p class="lead reveal">You can read Apple's statements because the law requires Apple to publish them. A company whose shares trade on a public market must report on a fixed schedule, in a fixed form, and have an outsider check the annual numbers.</p>
+    <p class="reveal">Four parties are involved, and each one's job limits what the others can do. The company cannot choose its own rules. The auditor does not prepare the statements, it only gives an opinion on them. The regulator does not audit the numbers. It requires that they be filed, makes them public, and reviews filings to see that the rules were followed.</p>
+  </div>
+  <div class="quad">
+    <article class="reveal" style="--c:var(--aapl);--i:0"><p class="n">First</p><h4>The company</h4><p>prepares the statements under <dfn tabindex="0" data-def="Generally Accepted Accounting Principles: the accounting rules U.S. companies must follow. They are written by the Financial Accounting Standards Board (FASB).">GAAP</dfn>, the accounting rules set by the FASB.</p></article>
+    <article class="reveal" style="--c:var(--vktx);--i:1"><p class="n">Second</p><h4>The auditor</h4><p>an independent accounting firm, gives an opinion on the annual statements. Apple's auditor is {{AAPL.auditor}}.</p></article>
+    <article class="reveal" style="--c:var(--duk);--i:2"><p class="n">Third</p><h4>The SEC</h4><p>the Securities and Exchange Commission, requires the filings and publishes them on its EDGAR website.</p></article>
+    <article class="reveal" style="--c:var(--garnet);--i:3"><p class="n">Fourth</p><h4>Investors</h4><p>read them. Shareholders are also sent an annual report directly.</p></article>
+  </div>
+  <div class="prose">
+    <p class="reveal">The schedule matters as much as the content. Investors do not wait a year to hear from a company. Reports arrive in a regular rhythm, and each kind has its own name and its own deadline. Here is everything Apple filed with the SEC around its fiscal year {{AAPL.fy}}.</p>
+  </div>
+
+  <div class="band">
+    <div class="scrolly" id="sc-cal">
+      <div class="sticky">
+        <div class="fig-card" id="f-cal">
+          <div class="fig-head"><span class="fig-q"><b></b>: one year of filings</span></div>
+          <svg viewBox="0 0 760 290" role="img" aria-label="Timeline of a company's SEC filings over one fiscal year"></svg>
+          <p class="fig-note"></p>
+          <div class="switch"></div>
+          <p class="fig-src"></p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step" style="--c:var(--aapl)"><div>
+          <p class="tag">The fiscal year</p>
+          <p>A company picks its own twelve months. Apple's fiscal year {{AAPL.fy}} ran from {{AAPL.fyStart}} to {{AAPL.fyEnd}}, so its year-end numbers include the holiday quarter at the start of the year, not the end.</p>
+          <p>The dashed lines mark the end of each quarter. Every one of them triggers a report.</p>
+        </div></div>
+        <div class="step" style="--c:var(--is)"><div>
+          <p class="tag">10-Q</p>
+          <p>After each of the first three quarters, the company files a <b>10-Q</b>. It contains the three statements, updated through the end of that quarter, but nobody has audited them.</p>
+          <p>Apple filed each of its 10-Qs {{AAPL.qLag}} days after the quarter ended. The deadline for a large company is about 40 days.</p>
+        </div></div>
+        <div class="step" style="--c:var(--garnet)"><div>
+          <p class="tag">10-K</p>
+          <p>After the fourth quarter there is no 10-Q. The company files a <b>10-K</b>, the annual report, with statements for the full year that the auditor has examined.</p>
+          <p>Apple filed its 10-K {{AAPL.kLag}} days after its year ended. The deadline is about 60 days, longer than for a 10-Q because the audit takes time. This is the document the rest of this chapter reads from.</p>
+        </div></div>
+        <div class="step" style="--c:var(--pay)"><div>
+          <p class="tag">Proxy statement</p>
+          <p>Before its annual meeting, the company sends shareholders a <b>proxy statement</b>, filed as form DEF 14A. It covers what the financial statements leave out about the people in charge: who sits on the board, what the executives were paid, and what shareholders will vote on.</p>
+        </div></div>
+        <div class="step" style="--c:var(--bs)"><div>
+          <p class="tag">8-K</p>
+          <p>Some news cannot wait for the next quarterly report. A company announces it in an <b>8-K</b>: an earnings release, an executive leaving, an acquisition. The short ticks show Apple's {{AAPL.n8k}}.</p>
+          <p>Add them up and an investor in Apple heard from the company on the record about once a month.</p>
+        </div></div>
+        <div class="step" style="--c:var(--duk)"><div>
+          <p class="tag">A calendar-year company</p>
+          <p><span class="co c-duk">Duke Energy</span> follows the same rules on a different calendar. Its fiscal year is the calendar year, so its 10-K arrives in February, {{DUK.kLag}} days after December 31.</p>
+          <p>Duke filed {{DUK.n8k}} 8-Ks over the period shown.</p>
+          <p>Private companies generally prepare the same three statements, but they do not have to make them public.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prose">
+    <h3 class="reveal">Where to get them</h3>
+    <p class="reveal">The filing itself is free. Everything else is a copy of it, rearranged to be easier to read or easier to compare. That convenience has a cost, and you should know what it is before you rely on a number.</p>
+  </div>
+  <div class="quad">
+    <article class="reveal" style="--c:var(--garnet);--i:0"><p class="n">The original</p><h4>SEC EDGAR</h4><p>The official filing, exactly as the company wrote it. <a data-filing="AAPL" target="_blank" rel="noopener">Open Apple's 10-K</a>.</p></article>
+    <article class="reveal" style="--c:var(--aapl);--i:1"><p class="n">The company</p><h4>Investor relations</h4><p>The annual report and earnings releases, on the company's own website.</p></article>
+    <article class="reveal" style="--c:var(--vktx);--i:2"><p class="n">Paid data</p><h4>Capital IQ</h4><p>Every company in one standard layout, with a link back to the filing.</p></article>
+    <article class="reveal" style="--c:var(--duk);--i:3"><p class="n">Free sites</p><h4>Yahoo, Morningstar, Google</h4><p>Quick to read, and also in a standard layout.</p></article>
+  </div>
+  <div class="prose">
+    <p class="reveal">A company chooses its own lines for its statements and its own names for them. A data provider puts every company into the same rows so that they can be compared line for line. To do that, the provider has to decide which of the company's lines belong in which row. Duke, for example, reports no line called cost of goods sold, so someone at the provider decides which of Duke's costs go there. Net income comes out the same, but the detail and the company's own labels are gone. When a number matters, check it against the filing.</p>
+    <p class="reveal">The filing is also much more than three statements. A 10-K is a long document, and the statements are a small part of it. Knowing the layout saves hours.</p>
+  </div>
+
+  <div class="band">
+    <div class="scrolly" id="sc-tenk">
+      <div class="sticky">
+        <div class="fig-card" id="f-tenk">
+          <div class="fig-head"><span class="fig-q">What is inside <b></b>'s 10-K</span></div>
+          <svg role="img" aria-label="The parts of a 10-K by number of words"></svg>
+          <p class="fig-note"></p>
+          <div class="switch"></div>
+          <p class="fig-src"></p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step" style="--c:var(--aapl)"><div>
+          <p class="tag">The whole document</p>
+          <p>The numbered parts of Apple's 10-K run to about {{AAPL.kWords}} words. Each bar is one part, in the order the parts appear, and every 10-K uses the same order.</p>
+        </div></div>
+        <div class="step" style="--c:var(--garnet)"><div>
+          <p class="tag">Item 8</p>
+          <p>The three financial statements are only {{AAPL.stmtPct}}% of Apple's 10-K. The notes that follow them are {{AAPL.notesPct}}%.</p>
+          <p>The notes are where the statements are explained: how sales break down by product, what the tax bill is made of, when the debt comes due. A line on a statement that raises a question is usually answered in a note.</p>
+        </div></div>
+        <div class="step" style="--c:var(--vktx)"><div>
+          <p class="tag">Management's discussion</p>
+          <p>In the section called MD&amp;A, the company explains in its own words why the numbers changed from last year. Read it beside the statements. It tells you what management thinks is important, and sometimes what it would prefer you did not dwell on.</p>
+        </div></div>
+        <div class="step" style="--c:var(--aapl)"><div>
+          <p class="tag">Business and risk factors</p>
+          <p>The opening parts describe what the company does and list what could go wrong. Risk factors are written by lawyers and many are boilerplate, but the specific ones are worth finding. They are {{AAPL.riskPct}}% of Apple's filing, its longest part.</p>
+        </div></div>
+        <div class="step" style="--c:var(--duk)"><div>
+          <p class="tag">A longer filing</p>
+          <p><span class="co c-duk">Duke's</span> 10-K is about {{DUK.kWords}} words, several times Apple's, and {{DUK.notesPct}}% of it is notes. Duke's notes have to explain what its regulators allow in each state, its debt, and what it owes to clean up old plant sites.</p>
+        </div></div>
+        <div class="step" style="--c:var(--vktx)"><div>
+          <p class="tag">A filing about risk</p>
+          <p><span class="co c-vktx">Viking's</span> statements take few words, because not much has happened yet. Risk factors are {{VKTX.riskPct}}% of its 10-K. For a company with no sales, most of what an investor needs to know is what might go wrong before there are any.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="quiz">
+    <div class="card">
+      <p class="k">Check yourself</p>
+      <p class="ask">You want to know why Apple's sales changed from last year, in the company's own words. Where do you look?</p>
+      <div class="opts">
+        <button data-fb="No. An 8-K announces a single event. It does not walk through the year.">An 8-K</button>
+        <button data-ok data-fb="Right. Management's discussion and analysis in the 10-K explains why each major line changed from the year before.">The MD&amp;A section of the 10-K</button>
+        <button data-fb="No. The proxy statement is about the board, executive pay and shareholder votes.">The proxy statement</button>
+      </div>
+      <p class="fb"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 1.4 ============================ -->
+<section id="s14" data-title="1.4 The balance sheet">
+  <div class="sec-head reveal">
+    <p class="sec-no">Section 1.4</p>
+    <h2>The balance sheet: what it owns and who paid for it</h2>
+  </div>
+  <div class="prose">
+    <p class="lead reveal">Everything a company owns was paid for by someone. The balance sheet lists both: the things, and the people with a claim on them.</p>
+    <p class="reveal">The things are <strong>assets</strong>. The claims come in two kinds. <strong>Liabilities</strong> are what the company owes to others: suppliers it has not paid yet, lenders, the tax authorities. <strong>Equity</strong> is what is left for the owners after every liability is counted. Because equity is defined as whatever is left, the two sides are always equal. That is the only reason a balance sheet balances.</p>
+  </div>
+
+  <div class="band">
+    <div class="scrolly" id="sc-blocks">
+      <div class="sticky">
+        <div class="fig-card" id="f-blocks">
+          <div class="fig-head"><span class="fig-q"><b></b>'s balance sheet as two columns</span></div>
+          <svg viewBox="0 0 620 420" role="img" aria-label="Assets in one column and the claims on them in another"></svg>
+          <p class="fig-note"></p>
+          <div class="switch"></div>
+          <p class="fig-src"></p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step" style="--c:#17694f"><div>
+          <p class="tag">Assets</p>
+          <p>Start with what <span class="co c-aapl">Apple</span> owns: {{AAPL.a1}} of assets. Each block is drawn in proportion to its size.</p>
+          <p>Cash and investments are {{AAPL.pCash}}% of the total. Property and equipment is only {{AAPL.pPpe}}%, and inventory {{AAPL.pInv}}%. That is the balance sheet of a company that designs products and lets other firms own the factories that build them.</p>
+        </div></div>
+        <div class="step" style="--c:#1f5d94"><div>
+          <p class="tag">Liabilities</p>
+          <p>Now who paid for those assets. Apple owes {{AAPL.liab}} to others. The largest named piece is <dfn tabindex="0" data-def="Money the company owes its suppliers for goods and services it has received but not yet paid for.">accounts payable</dfn>, {{AAPL.pAp}}% of assets: parts and products that Apple has received and not yet paid for. Debt is {{AAPL.pDebt}}%.</p>
+          <p>A supplier that waits to be paid is lending Apple money, and charges no interest for it.</p>
+        </div></div>
+        <div class="step" style="--c:var(--garnet)"><div>
+          <p class="tag">Equity</p>
+          <p>What remains is equity: {{AAPL.eq}}, or {{AAPL.pEq}}% of assets. Others have funded {{AAPL.pLiab}}% of what Apple owns.</p>
+          <p>That is a small share for one of the most profitable companies in the world, and it is deliberate. Apple pays most of its profit out to shareholders, so little of it stays in equity.</p>
+        </div></div>
+        <div class="step" style="--c:var(--duk)"><div>
+          <p class="tag">A different shape</p>
+          <p><span class="co c-duk">Duke Energy</span> looks nothing like Apple. Property and equipment is {{DUK.pPpe}}% of its assets: power plants, power lines and gas pipes. It holds almost no cash.</p>
+          <p>Debt funds {{DUK.pDebt}}% of the total and owners {{DUK.pEq}}%. Lenders accept that because regulators set Duke's prices, which makes its income steady.</p>
+        </div></div>
+        <div class="step" style="--c:var(--vktx)"><div>
+          <p class="tag">And a third</p>
+          <p><span class="co c-vktx">Viking</span> is nearly all one block on each side. Its assets are {{VKTX.pCash}}% cash and investments, and owners funded {{VKTX.pEq}}% of them.</p>
+          <p>It has no factories, no inventory and no debt. A lender wants interest paid from steady income, and Viking has none yet, so it raises money by selling shares.</p>
+          <p>You can tell what kind of business each company is from the shape alone.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prose">
+    <h3 class="reveal">What the balance sheet does not tell you</h3>
+    <p class="reveal">The balance sheet has two limits that matter for everything you do with it later. First, it is a snapshot of one day. Second, under GAAP most assets are recorded at what the company paid for them, not at what they are worth today. Investments that trade in a market are the main exception.</p>
+    <p class="reveal">Recording assets at cost leaves out most of what a company creates through research, advertising and experience, because the money spent on those is recorded as a cost of the year. A factory the company builds is recorded as an asset. Apple's brand is not on its balance sheet. Neither are the skills of its engineers, the patents it developed in its own labs, or its reputation. Viking's most valuable possession is a drug in clinical trials, and the money spent developing it was recorded as a cost each year, not as an asset.</p>
+    <p class="reveal">So equity on the balance sheet, often called <strong>book value</strong>, is not what the company is worth. It is assets minus liabilities as the accountants recorded them. What the company is worth to investors is the price they pay for its shares.</p>
+  </div>
+
+  <figure class="figure">
+    <div class="card play" id="f-mkt"></div>
+    <figcaption>Each company's two bars share one scale. Market value is the figure each company reports on the cover of its 10-K, for shares held by outside investors, on the date shown. Duke's book equity counts only the part that belongs to Duke's own shareholders.</figcaption>
+  </figure>
+
+  <div class="prose">
+    <p class="reveal">Investors valued <span class="co c-aapl">Apple's</span> shares at {{AAPL.mkt}}, about {{AAPL.mktX}} times its book equity. Nearly all of what they are paying for is missing from the balance sheet: the brand, the designs, and above all the profits they expect Apple to keep earning.</p>
+    <p class="reveal"><span class="co c-duk">Duke's</span> shares were valued at {{DUK.mktX}} times book. That is far lower than Apple's, for a reason. Regulators let Duke earn a set return on what it has invested in plants and lines, and those plants are on the balance sheet at cost. Duke's profit is tied to its recorded assets, so its market value stays much closer to its book value.</p>
+    <p class="reveal"><span class="co c-vktx">Viking's</span> shares were valued at {{VKTX.mktX}} times book. Its book value is almost entirely cash, so the difference is what investors think its drugs might be worth. A balance sheet is the right place to start with all three companies, and for two of them it is far from the whole story.</p>
+    <h3 class="reveal">Reading it from top to bottom</h3>
+    <p class="reveal">A real balance sheet has more lines than five blocks, but they come in a standard order, and the order has a logic. Assets run from the quickest to turn into cash down to the slowest. Liabilities run from the soonest due to the latest. The table below puts every company into the same layout so that you can compare them line for line.</p>
+  </div>
+
+  <div class="band">
+    <div class="scrolly" id="sc-bswalk">
+      <div class="sticky">
+        <div class="fig-card" id="f-bswalk">
+          <div class="tablehost"></div>
+          <p class="fig-note"></p>
+          <div class="switch"></div>
+          <p class="fig-src"></p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step"><div>
+          <p class="tag">Current assets</p>
+          <p>Cash, and assets expected to turn into cash within a year: short-term investments, <dfn tabindex="0" data-def="Money customers owe the company for goods or services already delivered.">receivables</dfn> and inventory.</p>
+          <p class="coline c-aapl">{{AAPL.bs0}}</p><p class="coline c-duk">{{DUK.bs0}}</p><p class="coline c-vktx">{{VKTX.bs0}}</p>
+        </div></div>
+        <div class="step"><div>
+          <p class="tag">Long-term assets</p>
+          <p>Property and equipment after <dfn tabindex="0" data-def="The part of an asset's cost charged against profit each year as the asset wears out. No cash is paid when it is recorded.">depreciation</dfn>, long-term investments, and intangible assets the company bought.</p>
+          <p class="coline c-aapl">{{AAPL.bs1}}</p><p class="coline c-duk">{{DUK.bs1}}</p><p class="coline c-vktx">{{VKTX.bs1}}</p>
+        </div></div>
+        <div class="step"><div>
+          <p class="tag">Current liabilities</p>
+          <p>Bills due within a year: what the company owes suppliers, short-term borrowing, and cash it has collected for things it has not yet delivered.</p>
+          <p class="coline c-aapl">{{AAPL.bs2}}</p><p class="coline c-duk">{{DUK.bs2}}</p><p class="coline c-vktx">{{VKTX.bs2}}</p>
+        </div></div>
+        <div class="step"><div>
+          <p class="tag">Debt</p>
+          <p>Borrowed money that carries interest. Short-term and long-term debt together are the lenders' claim on the company.</p>
+          <p class="coline c-aapl">{{AAPL.bs3}}</p><p class="coline c-duk">{{DUK.bs3}}</p><p class="coline c-vktx">{{VKTX.bs3}}</p>
+        </div></div>
+        <div class="step"><div>
+          <p class="tag">Shareholders' equity</p>
+          <p>Assets minus liabilities: what owners put in, plus profits the company kept, less what it has paid back out to them.</p>
+          <p class="coline c-aapl">{{AAPL.bs4}}</p><p class="coline c-duk">{{DUK.bs4}}</p><p class="coline c-vktx">{{VKTX.bs4}}</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="quiz">
+    <div class="card">
+      <p class="k">Check yourself</p>
+      <p class="ask">Apple's brand is one of the most valuable in the world. Where does it appear on Apple's balance sheet?</p>
+      <div class="opts">
+        <button data-fb="No. Intangible assets on a balance sheet are ones the company bought from someone else. Apple built its brand itself.">Under intangible assets</button>
+        <button data-fb="No. Equity is assets minus liabilities as recorded, and the brand is not among the recorded assets.">Inside shareholders' equity</button>
+        <button data-ok data-fb="Right. A brand built internally is not recorded at all. Its value shows up in the share price, which is why Apple's shares are worth about {{AAPL.mktX}} times its book equity.">Nowhere</button>
+      </div>
+      <p class="fb"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 1.5 ============================ -->
+<section id="s15" data-title="1.5 The income statement">
+  <div class="sec-head reveal">
+    <p class="sec-no">Section 1.5</p>
+    <h2>The income statement: sales, costs and what is left</h2>
+  </div>
+  <div class="prose">
+    <p class="lead reveal">The income statement answers one question: over the year, did the company's sales exceed the costs of making them?</p>
+    <p class="reveal">That sounds like counting cash in and cash out, but it is not. The income statement follows the <strong>accrual principle</strong>. A sale is recorded when the company delivers what it sold, whether or not the customer has paid. A cost is recorded when the thing it paid for is used up, whether or not the bill has been paid. The clearest way to see what that means is to follow a single sale.</p>
+  </div>
+
+  <div class="band">
+    <div class="scrolly" id="sc-accrual">
+      <div class="sticky">
+        <div class="fig-card" id="f-accrual" style="--firm:var(--is)">
+          <div class="fig-head"><span class="fig-q">One sale, three dates</span></div>
+          <svg viewBox="0 0 690 384" role="img" aria-label="A sale followed through the date the supplier is paid, the date the goods are delivered and the date the customer pays"></svg>
+          <p class="fig-note">A made-up example. The firm buys goods for $60 and sells them for $100.</p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step" style="--c:var(--cf)"><div>
+          <p class="tag">Follow the cash</p>
+          <p>Three things happen on three dates. In March the firm pays its supplier $60 for goods. In April the firm delivers the goods to a customer and sends a bill for $100. In June the customer pays the bill.</p>
+          <p>Cash moves on two of the three dates, and on the date of the sale itself it does not move at all.</p>
+        </div></div>
+        <div class="step" style="--c:var(--is)"><div>
+          <p class="tag">When is the sale?</p>
+          <p>The income statement records the $100 sale in April, when the firm delivers the goods. The firm has done what it promised, so it has earned the money, even though the cash will not arrive until June.</p>
+        </div></div>
+        <div class="step" style="--c:var(--is)"><div>
+          <p class="tag">When is the cost?</p>
+          <p>The $60 cost is recorded in April too, beside the sale it produced, although the firm paid it in March. This is called matching: a cost appears in the same period as the sale it made possible.</p>
+          <p>April shows a profit of $40. March and June show nothing.</p>
+        </div></div>
+        <div class="step" style="--c:var(--bs)"><div>
+          <p class="tag">Where the difference waits</p>
+          <p>Until the cash catches up, the difference sits on the balance sheet. From March to April the firm holds $60 of inventory: goods it has paid for and not yet sold. From April to June it holds a $100 receivable: a sale it has made and not yet collected.</p>
+          <p>Over the whole story profit is $40 and cash is up $40. Only the timing differs. Much of this chapter, and of financial analysis, is about that timing.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prose">
+    <p class="reveal">A real income statement applies the same rules to a year of sales. It starts with <strong>revenue</strong>, the total of all sales, and takes costs off in a fixed order: first the direct cost of what was sold, then the cost of running the business, then interest, then taxes. What is left at the bottom is net income.</p>
+  </div>
+
+  <div class="band">
+    <div class="scrolly" id="sc-fall">
+      <div class="sticky">
+        <div class="fig-card" id="f-fall">
+          <div class="fig-head"><span class="fig-q"><b></b>: from sales to net income</span></div>
+          <svg role="img" aria-label="Revenue with each group of costs taken off in turn, ending at net income"></svg>
+          <p class="fig-note"></p>
+          <div class="switch"></div>
+          <p class="fig-src"></p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step" style="--c:var(--bs)"><div>
+          <p class="tag">Revenue</p>
+          <p><span class="co c-aapl">Apple</span> sold {{AAPL.rev}} of products and services in fiscal {{AAPL.fy}}. Before you scroll, guess how many cents of each dollar it kept as profit.</p>
+        </div></div>
+        <div class="step" style="--c:var(--is)"><div>
+          <p class="tag">Cost of goods sold</p>
+          <p>First comes the direct cost of what was sold: parts, assembly, and the cost of running services. What remains is <strong>gross profit</strong>. Apple keeps {{AAPL.gm}} of each sales dollar at this point.</p>
+        </div></div>
+        <div class="step" style="--c:var(--is)"><div>
+          <p class="tag">Operating expenses</p>
+          <p>Next come the costs of running the company that are not tied to any one sale: research and development, selling, and administration. What remains is <strong>operating income</strong>, the profit of the business itself.</p>
+        </div></div>
+        <div class="step" style="--c:var(--is)"><div>
+          <p class="tag">Interest and other items</p>
+          <p>Below operating income sit items that do not come from the core business. For most companies the main one is interest paid on debt. Apple earns interest on its investments and pays interest on its debt. It reports them with a few other items as one net figure, and that figure is small.</p>
+        </div></div>
+        <div class="step" style="--c:var(--garnet)"><div>
+          <p class="tag">Taxes, then net income</p>
+          <p>Income taxes come off last. Apple was left with {{AAPL.ni}}, which is {{AAPL.npm}} of its revenue.</p>
+        </div></div>
+        <div class="step" style="--c:var(--duk)"><div>
+          <p class="tag">Duke's dollar</p>
+          <p><span class="co c-duk">Duke</span> kept {{DUK.npm}} of its revenue. Its operating profit is a large share of sales, but look at the interest bar. Interest takes a large part of Duke's operating income, which is the cost of funding its plants mostly with debt.</p>
+          <p>Duke has one more small bar. Outside investors own part of some Duke businesses, and their share of the profit comes off before the line for Duke's own shareholders.</p>
+        </div></div>
+        <div class="step" style="--c:var(--vktx)"><div>
+          <p class="tag">No sales at all</p>
+          <p><span class="co c-vktx">Viking</span> has no revenue bar. Its statement starts at zero, takes off research and other operating costs, adds back a little interest earned on its cash, and ends at a loss of {{VKTX.niAbs}}.</p>
+          <p>Is the company that keeps the smallest share of its sales the worst business? Not necessarily. A grocery chain keeps a few cents of each dollar and can still be an excellent business, because it sells so much with so few assets. Chapter 2 takes that question up.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prose">
+    <p class="reveal">Here is the same statement as a table, in the standard layout. Three groups of costs sit between sales and net income, and each tells you something different about the company.</p>
+  </div>
+
+  <div class="band">
+    <div class="scrolly" id="sc-iswalk">
+      <div class="sticky">
+        <div class="fig-card" id="f-iswalk">
+          <div class="tablehost"></div>
+          <p class="fig-note"></p>
+          <div class="switch"></div>
+          <p class="fig-src"></p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step"><div>
+          <p class="tag">Cost of goods sold</p>
+          <p>The direct cost of what was sold. Sales minus this is gross profit.</p>
+          <p class="coline c-aapl">{{AAPL.is0}}</p><p class="coline c-duk">{{DUK.is0}}</p><p class="coline c-vktx">{{VKTX.is0}}</p>
+        </div></div>
+        <div class="step"><div>
+          <p class="tag">Operating expenses</p>
+          <p>The cost of running the business: research and development, selling, and administration. What remains is operating income.</p>
+          <p class="coline c-aapl">{{AAPL.is1}}</p><p class="coline c-duk">{{DUK.is1}}</p><p class="coline c-vktx">{{VKTX.is1}}</p>
+        </div></div>
+        <div class="step"><div>
+          <p class="tag">Non-operating items</p>
+          <p>Interest earned and paid, and other gains or losses that do not come from the core business.</p>
+          <p class="coline c-aapl">{{AAPL.is2}}</p><p class="coline c-duk">{{DUK.is2}}</p><p class="coline c-vktx">{{VKTX.is2}}</p>
+        </div></div>
+        <div class="step"><div>
+          <p class="tag">Taxes</p>
+          <p>Income tax expense is the tax cost recorded for the year, which is not the same as the cash paid to tax authorities this year. Filings often call it the provision for income taxes.</p>
+          <p class="coline c-aapl">{{AAPL.is3}}</p><p class="coline c-duk">{{DUK.is3}}</p><p class="coline c-vktx">{{VKTX.is3}}</p>
+        </div></div>
+        <div class="step"><div>
+          <p class="tag">Net income and earnings per share</p>
+          <p>The bottom line, and the common shareholders' part of it divided by the number of shares. <dfn tabindex="0" data-def="Earnings per share counting every share that could exist if employees' stock awards and similar claims were turned into shares.">Diluted</dfn> earnings per share is the figure most often quoted.</p>
+          <p class="coline c-aapl">{{AAPL.is4}}</p><p class="coline c-duk">{{DUK.is4}}</p><p class="coline c-vktx">{{VKTX.is4}}</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prose">
+    <h3 class="reveal">What the notes add</h3>
+    <p class="reveal">The income statement gives one number for sales and one for taxes. The notes break both apart, and the pieces are often more useful than the totals.</p>
+    <p class="reveal">Start with sales. Apple's revenue is one line on the statement, but the iPhone alone was {{AAPL.seg1Pct}}% of it and grew {{AAPL.seg1Gr}} in the year. Services were {{AAPL.seg2Pct}}% and grew {{AAPL.seg2Gr}}. If you had to forecast Apple's sales next year, you would forecast each line, not the total, because each line has its own customers and its own growth.</p>
+  </div>
+
+  <figure class="figure">
+    <div class="card fig-card" id="f-seg">
+      <div class="fig-head"><span class="fig-q"><b></b>: where the sales come from</span></div>
+      <div class="hb"></div>
+      <p class="fig-note"></p>
+      <div class="switch"></div>
+      <p class="fig-src"></p>
+    </div>
+  </figure>
+
+  <div class="prose">
+    <p class="reveal">Now taxes. The U.S. federal tax rate on corporate profit is 21%, yet almost no company's tax expense is 21% of its pre-tax income. The tax note lists the reasons, line by line.</p>
+  </div>
+
+  <figure class="figure">
+    <div class="card play" id="f-tax"></div>
+    <figcaption>Income tax expense as a share of pre-tax income, latest fiscal year. The dashed line is the 21% U.S. federal rate.</figcaption>
+  </figure>
+
+  <div class="prose">
+    <p class="reveal"><span class="co c-aapl">Apple's</span> tax expense was {{AAPL.taxRate}} of its pre-tax income. Apple books much of its overseas profit in countries where tax rates are well below 21%, which lowered its bill by {{AAPL.tax_foreign_operations}}. Credits, nearly all for research, took off another {{AAPL.tax_tax_credits}}.</p>
+    <p class="reveal"><span class="co c-duk">Duke's</span> rate was {{DUK.taxRate}}. Part of that is tax credits for energy production and investment. The larger part is unusual: Duke collected tax from its customers when the federal rate was 35%, and since the rate fell to 21% its regulators have had it return the excess over time, which lowers its tax expense each year.</p>
+    <p class="reveal"><span class="co c-vktx">Viking</span> pays nothing, because it has no profit to tax. A loss normally earns a tax benefit that can be used against future profits. Viking may never earn those profits, so the rules do not let it count the benefit yet.</p>
+    <p class="reveal">This matters when you forecast. The rate a company has been expensing reflects its particular circumstances, and some of those will not last. The rate the law sets is a starting point for the forecast, adjusted for the differences you expect to continue.</p>
+  </div>
+
+  <div class="quiz">
+    <div class="card">
+      <p class="k">Check yourself</p>
+      <p class="ask">In December a firm delivers $500 of goods to a customer who will pay in February. The firm's fiscal year ends December 31. What does this year's income statement show?</p>
+      <div class="opts">
+        <button data-ok data-fb="Right. The sale is recorded when the goods are delivered. Until the customer pays, the $500 sits on the balance sheet as a receivable.">$500 of revenue</button>
+        <button data-fb="No. That would be true if the income statement tracked cash. It records the sale when the goods are delivered.">Nothing until the cash arrives</button>
+        <button data-fb="No. The whole sale is recorded on delivery. There is nothing to spread.">Half this year, half next</button>
+      </div>
+      <p class="fb"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 1.6 ============================ -->
+<section id="s16" data-title="1.6 Profit is not cash">
+  <div class="sec-head reveal">
+    <p class="sec-no">Section 1.6</p>
+    <h2>Profit is not cash</h2>
+  </div>
+  <div class="prose">
+    <p class="lead reveal">The accrual principle makes the income statement a good measure of whether the business is earning more than it costs to run. It also makes net income a poor measure of how much cash the business has.</p>
+    <p class="reveal">The two connect through the balance sheet. Net income is added to equity. Dividends and share repurchases take equity back down. But between profit and cash there are five gaps, and every one of them is something the income statement leaves out on purpose.</p>
+  </div>
+  <ol class="nums">
+    <li class="reveal"><b>Goods made and not yet sold.</b> The company has paid to produce them, but the cost does not reach the income statement until the sale.</li>
+    <li class="reveal"><b>Capital expenditures.</b> The company pays for a factory today. The income statement charges the cost a little each year as depreciation.</li>
+    <li class="reveal"><b>Money raised.</b> Cash from borrowing or from selling shares is not income, so it never appears.</li>
+    <li class="reveal"><b>Money returned.</b> Cash spent to repurchase shares or repay debt is not a cost, so it never appears either.</li>
+    <li class="reveal"><b>Sales not yet collected.</b> The sale is in revenue the day the goods are delivered. The cash may arrive months later.</li>
+  </ol>
+  <div class="prose">
+    <p class="reveal">For a stable company these gaps are a nuisance. For a growing company they can be fatal. A business that grows quickly must pay for more goods every month than it collects from last month's smaller sales. It can be profitable on every sale and still run out of money. The model below shows how.</p>
+  </div>
+
+  <div class="band">
+    <div class="scrolly" id="sc-sim">
+      <div class="sticky">
+        <div class="fig-card" id="f-sim" style="--firm:var(--cf)">
+          <div class="sim-top"><span class="sim-big"></span><span class="sim-lab"></span></div>
+          <svg viewBox="0 0 620 380" role="img" aria-label="Running totals of profit and cash for a growing business over 24 months"></svg>
+          <p class="fig-note"></p>
+          <div class="sim-ctl"></div>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step" style="--c:var(--cf)"><div>
+          <p class="tag">A profitable business</p>
+          <p>A made-up firm sells $100,000 of goods in its first month and grows 8% a month. It earns 20 cents of profit on every dollar of sales. The firm pays its suppliers two months before the goods sell, and its customers pay two months after.</p>
+          <p>The blue line is profit earned so far. It rises from the first sale and never falls. The red line is cash. After two years the firm has earned more than a million dollars of profit, and its cash balance has been below zero the whole time.</p>
+        </div></div>
+        <div class="step" style="--c:var(--is)"><div>
+          <p class="tag">Take away the growth</p>
+          <p>Set growth to zero and the picture changes. Cash still starts in a hole, because the firm pays for four months of goods before the first customer pays. But then cash climbs at the same rate as profit, a fixed distance below it, and turns positive late in the second year.</p>
+          <p>Without growth, the gap between profit and cash is a one-time cost of getting started.</p>
+        </div></div>
+        <div class="step" style="--c:var(--cf)"><div>
+          <p class="tag">Grow faster</p>
+          <p>Now grow 15% a month. Profit rises faster than before, and so does the shortfall. Each month the firm pays for goods it will sell at a larger volume, using cash collected from sales made four months ago at a smaller one.</p>
+          <p>The faster a business like this grows, the more money it needs from outside. Somebody, a lender or a shareholder, has to supply the amount at the bottom of the red line, or the firm fails while reporting record profits.</p>
+        </div></div>
+        <div class="step" style="--c:var(--good)"><div>
+          <p class="tag">Change the timing</p>
+          <p>Keep the 15% growth, but let the firm pay suppliers in the month it sells and collect from customers at once. Cash and profit are now the same line.</p>
+          <p>The problem was never profitability. It was timing. Move the sliders yourself and find the settings where cash stays above zero. This is why Apple's habit of collecting from customers before it pays suppliers, which you saw on its balance sheet, is worth so much.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prose">
+    <p class="reveal">Real companies show the same gap, and it can last for years. The chart below adds a third measure. <dfn tabindex="0" data-def="Cash from operations minus capital expenditures: the cash a business produces after paying to maintain and expand its property and equipment.">Free cash flow</dfn> is cash from operations less <dfn tabindex="0" data-def="Money spent to buy or build long-lived assets such as factories, equipment and stores. Often shortened to capex.">capital expenditures</dfn>: what is left after the company pays for the plants, stores or equipment it needs.</p>
+  </div>
+
+  <div class="band">
+    <div class="scrolly" id="sc-pc">
+      <div class="sticky">
+        <div class="fig-card" id="f-pc">
+          <div class="fig-head"><span class="fig-q"><b></b>: profit and cash over five years</span></div>
+          <svg viewBox="0 0 620 380" role="img" aria-label="Net income, cash from operations and free cash flow for each of the last five years"></svg>
+          <p class="fig-note"></p>
+          <div class="switch"></div>
+          <p class="fig-src"></p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step" style="--c:var(--is)"><div>
+          <p class="tag">Net income</p>
+          <p>Start with <span class="co c-aapl">Apple's</span> reported profit for each of the last {{AAPL.n5}} years: {{AAPL.ni5}} in total.</p>
+        </div></div>
+        <div class="step" style="--c:var(--cf)"><div>
+          <p class="tag">Cash from operations</p>
+          <p>Add the cash its operations produced: {{AAPL.cfo5}} in total, or {{AAPL.cfoPer1}} of cash for every $1.00 of net income. For Apple the two measures track each other closely, with cash a little ahead.</p>
+        </div></div>
+        <div class="step" style="--c:var(--pay)"><div>
+          <p class="tag">Free cash flow</p>
+          <p>Now subtract capital expenditures. Apple spends little on property, so free cash flow of {{AAPL.fcf5}} is close to cash from operations. Nearly all the cash Apple produces is free to be paid out, and you have seen that it is.</p>
+        </div></div>
+        <div class="step" style="--c:var(--duk)"><div>
+          <p class="tag">Duke: cash above profit, free cash below zero</p>
+          <p><span class="co c-duk">Duke's</span> cash from operations is far above its net income in every year, {{DUK.cfo5}} against {{DUK.ni5}}, because depreciation on its plants lowers profit without using cash.</p>
+          <p>But its free cash flow over the five years is negative, {{DUK.fcf5Abs}} short in total. Duke spends more on new plants and lines than its operations bring in. A company in that position must keep raising money, and Duke does.</p>
+        </div></div>
+        <div class="step" style="--c:var(--vktx)"><div>
+          <p class="tag">Viking: all three below zero</p>
+          <p><span class="co c-vktx">Viking</span> has reported a loss in each year, {{VKTX.ni5Abs}} in total, and its operations used {{VKTX.cfo5Abs}} of cash. It buys almost no equipment, so free cash flow is the same as cash from operations.</p>
+          <p>The bars are getting longer. As its drug moved into larger trials, Viking's spending rose, and the question for an investor is how long the cash on its balance sheet will last at the current rate.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="quiz">
+    <div class="card">
+      <p class="k">Check yourself</p>
+      <p class="ask">A company owns many stores and replaces them as they wear out. Over many years, which measure should be the largest?</p>
+      <div class="opts">
+        <button data-fb="No. Net income is after depreciation, which is the yearly charge for the stores wearing out.">Net income</button>
+        <button data-ok data-fb="Right. Cash from operations adds depreciation back, so it is above net income. Free cash flow then subtracts what the company spends replacing the stores, which brings it back down.">Cash from operations</button>
+        <button data-fb="No. Free cash flow is cash from operations minus the cost of replacing the stores, so it must be smaller.">Free cash flow</button>
+      </div>
+      <p class="fb"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 1.7 ============================ -->
+<section id="s17" data-title="1.7 The cash flow statement">
+  <div class="sec-head reveal">
+    <p class="sec-no">Section 1.7</p>
+    <h2>The cash flow statement: where the cash went</h2>
+  </div>
+  <div class="prose">
+    <p class="lead reveal">The third statement exists to close the gap the last section opened. It starts from net income and ends at the change in cash, and it shows every step in between.</p>
+    <p class="reveal">It sorts all the cash that moved during the year into three groups, by what the cash was for. <strong>Operating</strong> activities are cash exchanged with customers, suppliers and employees. <strong>Investing</strong> activities are cash spent on, or received from, property and investments. <strong>Financing</strong> activities are cash raised from, or returned to, lenders and owners. One exception is worth knowing: interest paid to lenders is counted in operating activities.</p>
+  </div>
+
+  <div class="band">
+    <div class="scrolly" id="sc-cfwalk">
+      <div class="sticky">
+        <div class="fig-card" id="f-cfwalk">
+          <div class="tablehost"></div>
+          <p class="fig-note"></p>
+          <div class="switch"></div>
+          <p class="fig-src"></p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step" style="--c:var(--is)"><div>
+          <p class="tag">Operating activities</p>
+          <p>This section starts from net income and undoes the accrual rules. It adds back costs that used no cash, such as depreciation and pay given in shares. Then it adjusts for cash tied up in, or released from, inventory, receivables and payables.</p>
+          <p class="coline c-aapl">{{AAPL.cf0}}</p><p class="coline c-duk">{{DUK.cf0}}</p><p class="coline c-vktx">{{VKTX.cf0}}</p>
+        </div></div>
+        <div class="step" style="--c:#17694f"><div>
+          <p class="tag">Investing activities</p>
+          <p>Capital expenditures, acquisitions of other companies, and buying or selling investments. For most companies this section is negative: cash goes out to build the business.</p>
+          <p class="coline c-aapl">{{AAPL.cf1}}</p><p class="coline c-duk">{{DUK.cf1}}</p><p class="coline c-vktx">{{VKTX.cf1}}</p>
+        </div></div>
+        <div class="step" style="--c:var(--garnet)"><div>
+          <p class="tag">Financing activities</p>
+          <p>Cash exchanged with lenders and owners: borrowing, repayment, dividends and share repurchases. The sign tells you which way money is moving between the company and its investors.</p>
+          <p class="coline c-aapl">{{AAPL.cf2}}</p><p class="coline c-duk">{{DUK.cf2}}</p><p class="coline c-vktx">{{VKTX.cf2}}</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prose">
+    <p class="reveal">Add the three sections to the cash the company had at the start of the year and you arrive at the cash it had at the end. That is the test of a cash flow statement: it must land on the cash the company reports at the end of the year. Two details can keep the match from being exact on the line labeled cash. The total includes cash set aside for a specific purpose, called restricted cash, which some companies show on a separate line. And a company with cash in other currencies adds one more line for the change in exchange rates.</p>
+  </div>
+
+  <div class="band">
+    <div class="scrolly" id="sc-bridge">
+      <div class="sticky">
+        <div class="fig-card" id="f-bridge">
+          <div class="fig-head"><span class="fig-q"><b></b>: from last year's cash to this year's</span></div>
+          <svg role="img" aria-label="Opening cash, plus or minus each section of the cash flow statement, ending at closing cash"></svg>
+          <p class="fig-note"></p>
+          <div class="switch"></div>
+          <p class="fig-src"></p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step" style="--c:var(--bs)"><div>
+          <p class="tag">Opening cash</p>
+          <p><span class="co c-aapl">Apple</span> started the year with {{AAPL.c0}} of cash. This is the cash line of last year's balance sheet.</p>
+        </div></div>
+        <div class="step" style="--c:var(--is)"><div>
+          <p class="tag">Operating</p>
+          <p>Operations added {{AAPL.oAbs}}, several times the opening balance.</p>
+        </div></div>
+        <div class="step" style="--c:#17694f"><div>
+          <p class="tag">Investing</p>
+          <p>Investing used {{AAPL.iAbs}}, a little over half of it capital expenditures.</p>
+        </div></div>
+        <div class="step" style="--c:var(--garnet)"><div>
+          <p class="tag">Financing, and closing cash</p>
+          <p>Financing used {{AAPL.fAbs}}, nearly everything that was left. Apple ended the year with {{AAPL.c1}}, the cash line of this year's balance sheet.</p>
+          <p>The pattern is the signature of a mature, profitable company: a large inflow from operations, a small outflow to investing, and a large outflow to investors.</p>
+        </div></div>
+        <div class="step" style="--c:var(--duk)"><div>
+          <p class="tag">Duke: the builder</p>
+          <p><span class="co c-duk">Duke's</span> bars point the other way after operations. Investing takes out more than operations bring in, and financing puts cash back. This is the pattern of a company that is building and borrowing to do it.</p>
+        </div></div>
+        <div class="step" style="--c:var(--vktx)"><div>
+          <p class="tag">Viking: the spender</p>
+          <p><span class="co c-vktx">Viking's</span> operating bar is negative. The cash came from investing, as investments Viking held came due, and from financing, as it issued new shares. This is the pattern of a young company living on money it has raised.</p>
+          <p>Three companies, three patterns. Learn to recognize them and the signs of the three sections alone will tell you where a company is in its life.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="quiz">
+    <div class="card">
+      <p class="k">Check yourself</p>
+      <p class="ask">A company shows positive cash from operations, negative cash from investing, and positive cash from financing. Which description fits best?</p>
+      <div class="opts">
+        <button data-fb="No. A company returning cash to its owners shows negative cash from financing, as Apple does.">It is returning cash to shareholders</button>
+        <button data-ok data-fb="Right. Its operations produce cash, but it invests more than they produce and raises the difference from lenders or owners. That is Duke.">It is expanding faster than its own cash allows</button>
+        <button data-fb="No. A company with no sales has negative cash from operations, as Viking does.">It has no sales yet</button>
+      </div>
+      <p class="fb"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 1.8 ============================ -->
+<section id="s18" data-title="1.8 Which earnings?">
+  <div class="sec-head reveal">
+    <p class="sec-no">Section 1.8</p>
+    <h2>Which "earnings"? Putting the statements together</h2>
+  </div>
+  <div class="prose">
+    <p class="lead reveal">Return to the question that opened the chapter. You now know there were more than three right answers.</p>
+    <p class="reveal">When someone says a company "earned" an amount, they may mean any of at least six numbers, each taken from a different line of the statements you have just read. Two of them have names you will hear constantly. <strong>EBIT</strong>, earnings before interest and taxes, is usually measured with operating income, as it is here. The two differ when a company has income from outside its operations, such as gains on investments. <strong>EBITDA</strong> adds depreciation and amortization back to it, to approximate the cash the business produces before paying for its property.</p>
+  </div>
+
+  <div class="band">
+    <div class="scrolly" id="sc-earn">
+      <div class="sticky">
+        <div class="fig-card" id="f-earn">
+          <div class="fig-head"><span class="fig-q">Six numbers called "earnings" at <b></b></span></div>
+          <div class="hb"></div>
+          <p class="fig-note"></p>
+          <div class="switch"></div>
+          <p class="fig-src"></p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step" style="--c:var(--aapl)"><div>
+          <p class="tag">Apple</p>
+          <p>For <span class="co c-aapl">Apple</span> the six run from {{AAPL.e_gross}} of gross profit down to {{AAPL.e_net}} of net income. Each measure answers a different question.</p>
+          <p>A lender looks first at EBITDA and cash from operations, because interest is paid from cash. A shareholder looks at net income and free cash flow, because those are what is left for owners. Before you use a number someone quotes, find out which one it is.</p>
+        </div></div>
+        <div class="step" style="--c:var(--duk)"><div>
+          <p class="tag">Duke</p>
+          <p>At <span class="co c-duk">Duke</span> the choice of measure changes the story completely. EBITDA is {{DUK.e_ebitda}} and net income {{DUK.e_net}}. Free cash flow is negative.</p>
+          <p>A manager who wanted Duke to look strong would quote EBITDA. An analyst worried about its debt would quote free cash flow. Both numbers are correct.</p>
+        </div></div>
+        <div class="step" style="--c:var(--vktx)"><div>
+          <p class="tag">Viking</p>
+          <p>At <span class="co c-vktx">Viking</span> none of the six is positive. With no sales, gross profit is zero and every other measure is a loss. For a company like this, no earnings number is the right place to look. The useful number is cash on the balance sheet divided by cash used each year.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prose">
+    <h3 class="reveal">One system, three views</h3>
+    <p class="reveal">The three statements are tied together at two points. Net income, the last line of the income statement, is the first line of the cash flow statement and is added to equity on the balance sheet. Cash, the last line of the cash flow statement, is the first line of the balance sheet. An event in a company's life usually touches more than one statement, and knowing which ones is the quickest test of whether you understand how they fit.</p>
+    <p class="reveal">Try it. For each item below, choose every statement on which it appears, then check.</p>
+  </div>
+
+  <div class="sorter"><div class="card" id="sorter"></div></div>
+
+  <div class="keys reveal">
+    <div class="card">
+      <h3>Key points</h3>
+      <ul>
+        <li style="--c:#a5c9e8">Assets equal liabilities plus equity. Most assets are recorded at what the company paid, so equity on the balance sheet is not what the company is worth.</li>
+        <li style="--c:#7fb6e6">Net income follows accrual rules: sales when delivered, costs when used. It is not cash.</li>
+        <li style="--c:#ff9aa8">The cash flow statement reconciles the two. Its three sections explain the change in the cash line of the balance sheet.</li>
+        <li style="--c:#ffd98a">The notes and management's discussion in the 10-K explain the numbers. Read them when a line raises a question.</li>
+        <li style="--c:#8fe0d2">The same three statements describe very different businesses. Apple's story is in its payouts, Duke's in what it builds and borrows, Viking's in how fast its cash is being used.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="next">
+    <a href="02-financial-statement-analysis.html"><div class="card">
+      <p class="k">Next chapter</p>
+      <h3>2. Financial Statement Analysis</h3>
+      <p>Turning the statements into ratios that let you compare companies of different sizes, and learning where those ratios mislead.</p>
+    </div></a>
+  </div>
+</section>
+
+</main>
+
+<script src="../decks/deck/lib.js?v=104"></script>
+<script src="book.js?v=1"></script>
+<script src="ch01.js?v=6"></script>
+<script>
+(async () => {
+  const data = await CF.load();
+  const {fmt, el, nz, rd, cashParts} = CF;
+  const FEATURED = ["AAPL", "DUK", "VKTX"];
+  const COLOR = {AAPL: "var(--aapl)", DUK: "var(--duk)", VKTX: "var(--vktx)"}, colorOf = t => COLOR[t] || "#2f5d7c";
+  const use = t => { CF.state.firm = t; };              // formats follow the company: Viking is shown in $ millions
+  const eq = d => d.total_assets - d.total_liabilities;
+  const main = document.querySelector("main");
+  const src = `Source: SEC EDGAR company filings, as of ${fmt.date(data.as_of)}.`;
+
+  // One company's year, rounded the way it is shown, so every figure on the page adds up.
+  function year(t) {
+    use(t);
+    const f = data.firms[t], r = f.years[0], p = f.years[1], c = cashParts(r, p);
+    const ni = rd(r.net_income), paid = rd(nz(r.dividends) + nz(r.buybacks)), e0 = rd(eq(p)), e1 = rd(eq(r));
+    const a0 = rd(p.total_assets), a1 = rd(r.total_assets), dE = e1 - e0;
+    return {t, name: f.name, r, p, c, ni, paid, e0, e1, a0, a1, dE, other: dE - ni + paid, cfo: rd(r.cfo)};
+  }
+
+  /* ---------- figures quoted in the text ---------- */
+  const V = {};
+  Object.keys(data.firms).forEach(t => {
+    const y = year(t), L = v => fmt.bnLong(v), A = v => fmt.bnLong(Math.abs(v)), r = y.r;
+    V[t] = {
+      fy: r.fy, d0: fmt.date(y.p.fy_end), d1: fmt.date(r.fy_end), assets: fmt.bn(y.a1), niS: fmt.bn(y.ni),
+      ni: L(y.ni), niAbs: A(y.ni), cfo: L(y.cfo), cfoAbs: A(y.cfo), paid: L(y.paid),
+      paidPct: y.ni > 0 ? Math.round(y.paid / y.ni * 100) : "", cfoX: y.ni > 0 ? (r.cfo / r.net_income).toFixed(1) : "",
+      dep: r.depreciation != null ? L(rd(r.depreciation)) : "", capex: L(rd(nz(r.capex))), borrowed: L(rd(nz(r.debt_issued))),
+      a0: L(y.a0), a1: L(y.a1), dEabs: A(y.dE), eqOther: A(y.other),
+      c0: L(y.c.c0), c1: L(y.c.c1), dCabs: A(y.c.c1 - y.c.c0), oAbs: A(y.c.o), iAbs: A(y.c.i), fAbs: A(y.c.f)
+    };
+  });
+  Ch01.values(V, data);
+  Book.fill(main, V);
+
+  /* ---------- 1.1: three numbers ---------- */
+  {
+    const card = document.getElementById("f-open"), tiles = [...card.querySelectorAll(".tile")], note = card.querySelector(".fig-note");
+    card.querySelector(".fig-src").textContent = src;
+    const NOTE = {
+      AAPL: "Apple's three answers are close together: it turns nearly all of its profit into cash and returns most of that cash.",
+      DUK: y => `Duke's cash from operations is far above its profit, mostly because depreciation of ${V.DUK.dep} is a cost that takes no cash this year.`,
+      VKTX: "Viking has no sales. The striped bars are negative: a loss, and cash used up by operations."
+    };
+    let firm = null, shown = -1;
+    const last = [0, 0, 0];
+    const draw = (t, k) => {
+      const changed = t !== firm; firm = t; shown = k;
+      const y = year(t), vals = [y.ni, y.cfo, y.paid], max = Math.max(...vals.map(Math.abs), 1);
+      card.style.setProperty("--firm", colorOf(t));
+      card.querySelector(".fig-q b").textContent = y.name;
+      card.querySelector(".fig-fy").textContent = `Fiscal year ended ${fmt.date(y.r.fy_end)}`;
+      tiles.forEach((tile, i) => {
+        tile.classList.toggle("on", i < k);
+        const num = tile.querySelector(".t-num"), bar = tile.querySelector(".t-bar i");
+        if (changed) Book.tween(num, 0, vals[i], v => { use(t); return fmt.bn(v); });
+        last[i] = vals[i];
+        bar.style.width = (Math.abs(vals[i]) / max * 100) + "%"; bar.classList.toggle("neg", vals[i] < 0);
+      });
+      const n = NOTE[t];
+      note.textContent = k < 3 ? "" : n ? (typeof n === "function" ? n(y) : n) : `${y.name}: profit, cash produced and cash returned to shareholders, from its latest annual report.`;
+      mark(t);
+    };
+    const mark = Book.switcher(card.querySelector(".switch"), FEATURED, data.firms, COLOR, t => draw(t, 3));
+    const plan = [["AAPL", 0], ["AAPL", 1], ["AAPL", 2], ["AAPL", 3], ["DUK", 3], ["VKTX", 3]];
+    Book.scrolly(document.getElementById("sc-open"), k => draw(...plan[k]));
+  }
+
+  /* ---------- 1.1: who reads the statements ---------- */
+  {
+    const svg = document.getElementById("f-ring"), cx = 450, cy = 180, w = 270, h = 66;
+    const readers = [["Shareholders", "Is this stock worth the price?", "#5b5bd6"], ["Lenders", "Will I be repaid on time?", "#2a73b5"],
+      ["Suppliers", "Should I ship to them on credit?", "#0e9c8c"], ["Employees", "Is my job, and my stock, secure?", "#c98a1b"],
+      ["Competitors", "How profitable is their business?", "#e07a1a"], ["Regulators and tax authorities", "Are they following the rules?", "#b3203a"]];
+    const spots = [[cx, 36], [760, 108], [760, 252], [cx, 324], [140, 252], [140, 108]];
+    readers.forEach(([name, q, color], i) => {
+      const [mx, my] = spots[i];
+      el("line", {class: "spoke", style: `--i:${i}`, x1: cx, y1: cy, x2: mx, y2: my, stroke: color, "stroke-width": 2.5, "stroke-linecap": "round"}, svg);
+    });
+    readers.forEach(([name, q, color], i) => {
+      const [mx, my] = spots[i], g = el("g", {class: "rd", style: `--i:${i}`}, svg);
+      el("rect", {x: mx - w / 2, y: my - h / 2, width: w, height: h, rx: 14, fill: "#fff", stroke: color, "stroke-width": 2}, g);
+      el("rect", {x: mx - w / 2, y: my - h / 2, width: 8, height: h, rx: 4, fill: color}, g);
+      el("text", {x: mx + 4, y: my - 5, "text-anchor": "middle", "font-family": "Archivo", "font-weight": 700, "font-size": 17, fill: "#1b1a1f", text: name}, g);
+      el("text", {x: mx + 4, y: my + 18, "text-anchor": "middle", "font-size": 14.5, "font-style": "italic", fill: "#56535c", text: q}, g);
+    });
+    el("rect", {x: cx - 112, y: cy - 44, width: 224, height: 88, rx: 16, fill: "#8c1027"}, svg);
+    el("text", {x: cx, y: cy - 6, "text-anchor": "middle", "font-family": "Archivo", "font-weight": 700, "font-size": 18, fill: "#fff", text: "The company's"}, svg);
+    el("text", {x: cx, y: cy + 18, "text-anchor": "middle", "font-family": "Archivo", "font-weight": 700, "font-size": 18, fill: "#fff", text: "financial statements"}, svg);
+  }
+
+  /* ---------- 1.2: two balance sheets and the statements between them ---------- */
+  {
+    const card = document.getElementById("f-time"), svg = card.querySelector("svg"), note = card.querySelector(".fig-note");
+    card.querySelector(".fig-src").textContent = src;
+    const bw = 190, by = 8, bh = 436, x0 = 0, x1 = 760 - bw, ax = bw + 12, tip = x1 - 12;
+    const IS = "#2a73b5", CFc = "#b3203a", INK = "#1b1a1f";
+    const rows = [["Cash", 150, CFc, 3], ["Other assets", 192], ["Total assets", 236, null, 0, true], ["Liabilities", 296, null, 0, true], ["Equity", 338, IS, 2, true]];
+    const marks = [];
+    const sheet = x => {
+      const g = el("g", {class: "dg"}, svg), t = {};
+      el("rect", {x, y: by, width: bw, height: bh, rx: 14, fill: "#fff", stroke: "#3c3944", "stroke-width": 2.5}, g);
+      el("path", {d: `M${x + 1.25},${by + 50} v-34 a13,13 0 0 1 13,-13 h${bw - 28.5} a13,13 0 0 1 13,13 v34 z`, fill: "#3c3944"}, g);
+      el("text", {class: "t-h", x: x + bw / 2, y: by + 33, "text-anchor": "middle", fill: "#fff", "font-size": 17, text: "Balance sheet"}, g);
+      t.date = el("text", {class: "t-h", x: x + bw / 2, y: by + 84, "text-anchor": "middle", "font-size": 17, fill: INK}, g);
+      el("line", {x1: x + 14, x2: x + bw - 14, y1: 210, y2: 210, stroke: INK, "stroke-width": 1.2}, g);
+      el("line", {x1: x + 14, x2: x + bw - 14, y1: 262, y2: 262, stroke: "#e4dfd8"}, g);
+      rows.forEach(([k, yy, color, step, bold]) => {
+        const tint = color ? el("rect", {class: "dg", x: x + 7, y: yy - 21, width: bw - 14, height: 31, rx: 7, fill: color, opacity: 0}, g) : null;
+        el("text", {x: x + 13, y: yy, "font-size": 16.5, "font-weight": bold ? 700 : 400, fill: INK, text: k}, g);
+        t[k] = el("text", {x: x + bw - 13, y: yy, "text-anchor": "end", "font-size": 16.5, "font-weight": 700, fill: INK}, g);
+        if (color) marks.push({tint, value: t[k], color, step});
+      });
+      return t;
+    };
+    const flow = (cy, color, title, step) => {
+      const g = el("g", {class: "dg", opacity: 0, "data-s": step}, svg), hh = 52, y = cy - hh / 2;
+      el("polygon", {class: "grow", points: `${ax},${y} ${tip - 24},${y} ${tip},${cy} ${tip - 24},${y + hh} ${ax},${y + hh}`, fill: color}, g);
+      el("text", {class: "t-h", x: ax + 14, y: cy - 4, fill: "#fff", "font-size": 17.5, text: title}, g);
+      const change = el("text", {x: ax + 14, y: cy + 17, fill: "#fff", "font-size": 15.5}, g);
+      const lines = [0, 1, 2, 3].map(i => [
+        el("text", {x: ax + 14, y: y + hh + 25 + i * 22, "font-size": 16, fill: "#56535c"}, g),
+        el("text", {x: tip - 30, y: y + hh + 25 + i * 22, "font-size": 16, "font-weight": 700, "text-anchor": "end", fill: color}, g)]);
+      return {g, change, lines};
+    };
+    const mid = el("text", {x: (ax + tip) / 2, y: 64, "text-anchor": "middle", "font-size": 14.5, fill: "#56535c"}, svg);
+    el("line", {x1: ax, x2: tip, y1: 78, y2: 78, stroke: "#bdb7ae", "stroke-width": 1.5, "stroke-dasharray": "3 5"}, svg);
+    const A = sheet(x0), B = sheet(x1), CFS = flow(144, CFc, "Cash flow statement", 3), INC = flow(332, IS, "Income statement", 2);
+    const flows = [CFS, INC];
+    let firm = null, step = 1;
+    const draw = (t, k) => {
+      firm = t; step = k;
+      const y = year(t), sg = v => (v >= 0 ? "+" : "\u2212") + fmt.bn(Math.abs(v)), u = fmt.unit() === "$ millions" ? 1 : 100;
+      const moved = (what, d) => Math.abs(d) < u / 2 ? `${what} unchanged` : `${what} ${d >= 0 ? "rose" : "fell"} by ${fmt.bn(Math.abs(d))}`;
+      card.style.setProperty("--firm", colorOf(t));
+      card.querySelector(".fig-q b").textContent = y.name;
+      mid.textContent = `fiscal year ${y.r.fy}`;
+      [[A, y.p, y.a0, y.e0, y.c.c0], [B, y.r, y.a1, y.e1, y.c.c1]].forEach(([n, d, a, e, c]) => {
+        n.date.textContent = fmt.shortDate(d.fy_end);
+        n.Cash.textContent = fmt.bn(c); n["Other assets"].textContent = fmt.bn(a - c); n["Total assets"].textContent = fmt.bn(a);
+        n.Liabilities.textContent = fmt.bn(a - e); n.Equity.textContent = fmt.bn(e);
+      });
+      const fillLines = (f, items) => f.lines.forEach(([a, b], i) => { a.textContent = items[i] ? items[i][0] : ""; b.textContent = items[i] ? sg(items[i][1]) : ""; });
+      INC.change.textContent = moved("Equity", y.dE);
+      fillLines(INC, [["Net income", y.ni], y.paid ? ["Paid to shareholders", -y.paid] : null, y.other ? ["Other changes in equity*", y.other] : null].filter(x => x));
+      CFS.change.textContent = moved("Cash", y.c.c1 - y.c.c0);
+      fillLines(CFS, [["Operating", y.c.o], ["Investing", y.c.i], ["Financing", y.c.f], y.c.other ? [y.c.label, y.c.other] : null].filter(x => x));
+      flows.forEach(f => { const on = +f.g.dataset.s <= k; f.g.setAttribute("opacity", on ? 1 : 0); f.g.querySelector(".grow").style.transform = on ? "scaleX(1)" : "scaleX(0)"; });
+      marks.forEach(m => { m.tint.setAttribute("opacity", m.step <= k ? 0.14 : 0); m.value.setAttribute("fill", m.step <= k ? m.color : INK); });
+      note.textContent = k >= 2 && y.other ? "* Shares issued to employees and investors, share-based pay, and gains or losses recorded directly in equity. Each is itemized in the statement of shareholders' equity in the 10-K." : "";
+      mark(t);
+    };
+    const mark = Book.switcher(card.querySelector(".switch"), FEATURED, data.firms, COLOR, t => draw(t, 3));
+    const plan = [["AAPL", 1], ["AAPL", 2], ["AAPL", 3], ["DUK", 3], ["VKTX", 3]];
+    Book.scrolly(document.getElementById("sc-time"), k => draw(...plan[k]));
+  }
+
+  Ch01.figures({data, year, V, FEATURED, COLOR, colorOf, use, src});
+  Book.reveals(); Book.chrome(); Book.quizzes();
+  main.classList.add("ready");
+})();
+</script>
+</body>
+</html>

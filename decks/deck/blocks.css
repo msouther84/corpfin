@@ -1,0 +1,99 @@
+/* Shared layout pieces for the decks on Topics 5 to 11. Link after large.css. Type sizes keep to large.css's floor. */
+.col svg { flex: 1; min-height: 0; }
+svg .rv { opacity: 0; transition: opacity 0.45s ease; }
+svg .rv.on { opacity: 1; }
+svg .dimmable { transition: opacity 0.45s ease; }
+svg .dimmable.dim { opacity: 0.22; }
+svg text.halo2 { paint-order: stroke; stroke: var(--bg); stroke-width: 4px; stroke-linejoin: round; }
+/* text under a picture that changes with the build */
+.cap { font-size: 1.02em; line-height: 1.35; margin: 0.4em 0 0; min-height: 2.75em; }
+.cap b { color: var(--garnet); }
+.src-line { font-size: 0.84em; color: var(--ink2); margin: 0.35em 0 0; line-height: 1.3; }
+/* white panels in a row */
+.lanes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1em; align-items: stretch; }
+.lanes.two { grid-template-columns: repeat(2, 1fr); }
+.lanes.three { grid-template-columns: repeat(3, 1fr); }
+.lanes.five { grid-template-columns: repeat(5, 1fr); gap: 0.8em; }
+.lane { background: #fff; border-top: 0.35em solid var(--slate); padding: 0.7em 0.9em 0.85em; }
+.lane.key { border-top-color: var(--garnet); }
+.lane h4 { font-family: "Archivo", sans-serif; font-size: 1.08em; margin: 0 0 0.35em; line-height: 1.2; }
+.lane p { margin: 0 0 0.45em; font-size: 0.9em; line-height: 1.34; }
+.lane p:last-child { margin-bottom: 0; }
+.lane .ex { border-top: 1px solid var(--rule); padding-top: 0.45em; margin-top: 0.5em; color: var(--ink2); }
+.lane .ex b { color: var(--ink); }
+.lane .num { font-family: "Archivo", sans-serif; font-weight: 700; font-size: 1.9em; line-height: 1.1; color: var(--garnet); font-variant-numeric: tabular-nums; margin: 0 0 0.2em; }
+/* an equation as labelled terms */
+.fx { display: flex; align-items: flex-start; justify-content: center; gap: 0.55em; font-family: "Archivo", sans-serif; }
+.fx .term { text-align: center; background: #fff; border-top: 0.3em solid var(--slate); padding: 0.5em 0.8em 0.6em; min-width: 6em; max-width: 15em; }
+.fx .term b { display: block; font-size: 1.7em; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.fx .term span { display: block; font-family: "IBM Plex Sans", sans-serif; font-size: 0.86em; line-height: 1.25; color: var(--ink2); margin-top: 0.3em; }
+.fx .op { font-size: 1.7em; font-weight: 700; color: var(--ink2); padding-top: 0.42em; }
+.fx .term.key { border-top-color: var(--garnet); }
+.fx .term.key b { color: var(--garnet); }
+/* tables */
+.dtable.lg td, .dtable.lg th { font-size: 1.06em; padding: 0.34em 0.8em; }
+.dtable.wrap td { white-space: normal; line-height: 1.3; }
+.dtable.left td, .dtable.left th { text-align: left; }
+.dtable tr.sub td { font-weight: 700; border-top: 1px solid var(--ink); }
+.dtable tr.best td { font-weight: 700; color: var(--garnet); }
+.dtable tr.wait td { opacity: 0; }
+.dtable td { transition: opacity 0.4s ease, background 0.4s ease; }
+/* text that replaces itself as the build advances, holding its height */
+.says.hold { min-height: 5.6em; }
+.stage .controls label { grid-template-columns: 10.5em 1fr 4.4em; }
+.stage .controls.across { grid-template-columns: 1fr 1fr; gap: 0.5em 2.4em; margin-bottom: 0.4em; }
+.stage .controls.across.three { grid-template-columns: repeat(3, 1fr); }
+.stage .controls.across label { grid-template-columns: auto 1fr 4.2em; }
+.big.mid { font-size: 2.6em; }
+.col > .ask { flex: none; }
+.vs { display: grid; grid-template-columns: 1fr 1fr; gap: 2em; }
+.vs h3 { font-family: "Archivo", sans-serif; font-size: 1.15em; margin: 0 0 0.4em; padding-bottom: 0.3em; border-bottom: 0.2em solid var(--slate); }
+.vs > div:last-child > h3 { border-bottom-color: #a8842c; }
+
+/* ---------- motion: marks arrive with their slide or build step (blocks.js sets .now, .enter, .swap and .pop) ---------- */
+@keyframes bx-rise { from { opacity: 0; transform: translateY(0.5em); } }
+@keyframes bx-fade { from { opacity: 0; } }
+@keyframes bx-grow-y { from { transform: scaleY(0); } }
+@keyframes bx-grow-x { from { transform: scaleX(0); } }
+@keyframes bx-wipe { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes bx-draw { from { stroke-dasharray: 1; stroke-dashoffset: 1; } to { stroke-dasharray: 1; stroke-dashoffset: 0; } }
+svg .gy, svg .gx { transform-box: fill-box; transform-origin: 50% 100%; }
+svg .gy.neg { transform-origin: 50% 0; }
+svg .gx { transform-origin: 0 50%; }
+svg .gx.neg { transform-origin: 100% 50%; }
+.slide:is(.enter, .swap) svg .gy, svg .pop .gy { animation: bx-grow-y 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) backwards; }
+.slide:is(.enter, .swap) svg .gx, svg .pop .gx { animation: bx-grow-x 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) backwards; }
+.slide:is(.enter, .swap) svg .gw, svg .pop .gw, svg .pop.gw { animation: bx-wipe 0.75s cubic-bezier(0.2, 0.7, 0.2, 1) backwards; }
+.slide:is(.enter, .swap) svg path.draw, svg .pop path.draw, svg path.pop.draw { animation: bx-draw 1.1s ease-out backwards; }
+.slide:is(.enter, .swap) svg :is(.gy, .gx) ~ text, svg .pop :is(.gy, .gx) ~ text { animation: bx-fade 0.45s 0.4s backwards; }
+/* a part that a later build step brings in waits for that step */
+.slide:is(.enter, .swap) svg .rv:not(.on) :is(.gy, .gx, .gw, path.draw, text), .slide:is(.enter, .swap) svg :is(.gw, path.draw).rv:not(.on) { animation: none; }
+.slide.enter .kicker { animation: bx-fade 0.5s backwards; }
+.slide.enter h2 { animation: bx-rise 0.55s 0.04s backwards; }
+.slide.enter .body { animation: bx-rise 0.6s 0.12s backwards; }
+.slide.enter :is(.lane, .fx .term):not([data-step]) { animation: bx-rise 0.5s backwards; }
+.slide.enter :is(.lane, .fx .term):nth-child(1) { animation-delay: 0.22s; }
+.slide.enter :is(.lane, .fx .term):nth-child(2) { animation-delay: 0.3s; }
+.slide.enter :is(.lane, .fx .term):nth-child(3) { animation-delay: 0.38s; }
+.slide.enter :is(.lane, .fx .term):nth-child(4) { animation-delay: 0.46s; }
+.slide.enter :is(.lane, .fx .term):nth-child(n+5) { animation-delay: 0.54s; }
+.slide.swap .body svg { animation: bx-fade 0.35s backwards; }
+/* where we are in the deck */
+#bx-prog { position: fixed; left: 0; top: 0; height: 3px; width: 0; background: var(--garnet); z-index: 70; pointer-events: none; transition: width 0.5s ease; }
+/* a play button beside each slider */
+.stage .controls label:has(input[type=range]) { position: relative; }
+.controls .play { position: absolute; left: -1.75em; top: 50%; transform: translateY(-50%); width: 1.4em; height: 1.4em; padding: 0; border: 1px solid var(--rule); border-radius: 50%; background: #fff; color: var(--slate); cursor: pointer; display: grid; place-items: center; opacity: 0.6; transition: opacity 0.2s ease, background 0.2s ease, color 0.2s ease; }
+.controls .play::before { content: ""; border-left: 0.5em solid currentColor; border-top: 0.32em solid transparent; border-bottom: 0.32em solid transparent; margin-left: 0.12em; }
+.controls .play.on::before { border: 0; width: 0.5em; height: 0.5em; background: currentColor; margin: 0; }
+.controls .play:hover, .controls .play.on { opacity: 1; background: var(--slate); color: #fff; border-color: var(--slate); }
+.controls .play:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; opacity: 1; }
+.controls input[type=range] { cursor: pointer; }
+@media (prefers-reduced-motion: reduce) {
+  .slide:is(.enter, .swap) *, svg .pop, svg .pop * { animation: none !important; }
+  #bx-prog { transition: none; }
+}
+@media print { #bx-prog, .controls .play { display: none; } }
+/* pointing at one bar or column sets the others back, so the room can see which one is meant */
+svg g:has(> :is(.gx, .gy)) { transition: opacity 0.2s ease; }
+svg:has(g:hover > :is(.gx, .gy)) g:has(> :is(.gx, .gy)):not(:hover):not(.rv:not(.on)):not(.dim) { opacity: 0.42; }
+.dtable tbody tr:not(.wait):hover td { background: var(--soft); }
