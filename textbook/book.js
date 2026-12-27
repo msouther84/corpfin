@@ -1,4 +1,4 @@
-/* Applied Corporate Finance: interactive textbook engine. Shared by every chapter.
+/* Applications in Corporate Finance: interactive textbook engine. Shared by every chapter.
    Scrolling drives everything: the text column moves, and each figure is told which step is on screen. */
 const Book = (() => {
   const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
