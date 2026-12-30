@@ -1,0 +1,70 @@
+﻿/* Friday session decks: screenshots that zoom to the part being discussed, a ChatGPT exchange,
+ * a drawn worksheet, and the three-source check. Colors come from deck.css. */
+
+/* a screenshot that moves to the part each build step is about */
+.shot { position: relative; flex: 1; min-height: 0; overflow: hidden; background: #fff; border: 1px solid var(--rule); border-radius: 4px; }
+.shot img { position: absolute; left: 0; top: 0; max-width: none; transform-origin: 0 0; transition: transform 0.9s cubic-bezier(0.4, 0, 0.2, 1); }
+.shot .ring { box-sizing: border-box; position: absolute; left: 0; top: 0; width: 0; height: 0; border: 3px solid var(--garnet); border-radius: 4px; box-shadow: 0 0 0 9999px rgba(29, 27, 26, 0.22); opacity: 0; pointer-events: none; transition: all 0.9s cubic-bezier(0.4, 0, 0.2, 1); }
+.shot .ring.on { opacity: 1; }
+/* the row labels kept beside a narrow box; the dashed edge marks where columns are skipped */
+.shot .keep { position: absolute; left: 0; top: 0; height: 100%; width: 0; overflow: hidden; background: #fff; border-right: 2px dashed var(--stone); opacity: 0; pointer-events: none; transition: width 0.9s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.5s; }
+.shot .keep.on { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .shot img, .shot .ring, .shot .keep { transition: none; } }
+.where { font-size: 0.8em; color: var(--ink2); margin: 0 0 0.5em; }
+.where b { font-family: "Archivo", sans-serif; color: var(--ink); font-weight: 700; }
+.where i { font-style: normal; color: var(--garnet); padding: 0 0.3em; }
+.shotnote { font-size: 0.68em; color: var(--stone); margin: 0.4em 0 0; }
+
+/* the steps beside a screenshot */
+.fr-steps .part h4 { font-size: 1.02em; }
+.fr-steps .part p { font-size: 0.9em; color: var(--ink); }
+.fr-steps .part p + p { margin-top: 0.4em; }
+.fr-steps .part .n { display: inline-block; width: 1.5em; height: 1.5em; line-height: 1.5em; text-align: center; border-radius: 50%; background: var(--garnet); color: #fff; font-family: "Archivo", sans-serif; font-size: 0.82em; margin-right: 0.45em; }
+.fr-steps:not(.solo) .part { opacity: 0.3; }
+.fr-steps:not(.solo) .part.on { opacity: 1; }
+
+/* a ChatGPT exchange */
+.chat { display: grid; gap: 0.6em; align-content: start; }
+.chat .me { justify-self: end; max-width: 92%; background: var(--soft); border-radius: 1em 1em 0.2em 1em; padding: 0.6em 0.9em; font-size: 0.94em; line-height: 1.35; }
+.chat .ai { background: #fff; border: 1px solid var(--rule); border-radius: 0.2em 1em 1em 1em; padding: 0.65em 0.9em 0.75em; font-size: 0.9em; line-height: 1.38; }
+.chat b.who { display: block; font-family: "Archivo", sans-serif; font-size: 0.7em; letter-spacing: 0.12em; text-transform: uppercase; color: var(--stone); margin-bottom: 0.25em; }
+.chat .ai b.who { color: var(--slate); }
+.chat .ai p { margin: 0 0 0.45em; }
+.chat .ai p:last-child { margin-bottom: 0; }
+.chat .ai .dtable { font-size: 0.92em; margin: 0.2em 0 0.5em; }
+.chat .ai mark { background: var(--gold); padding: 0 0.15em; }
+.ran { font-size: 0.68em; color: var(--stone); margin: 0.5em 0 0; }
+
+/* a drawn worksheet: what the student types */
+.sheet { border-collapse: collapse; font-size: 0.82em; font-variant-numeric: tabular-nums; width: 100%; background: #fff; }
+.sheet th { background: var(--soft); color: var(--ink2); font-weight: 500; font-size: 0.86em; border: 1px solid var(--rule); padding: 0.15em 0.5em; text-align: center; }
+.sheet td { border: 1px solid var(--rule); padding: 0.28em 0.6em; white-space: nowrap; }
+.sheet td.f { font-family: Consolas, "Courier New", monospace; font-size: 0.92em; color: var(--slate); }
+.sheet td.sel { outline: 2px solid var(--garnet); outline-offset: -2px; }
+.fx { display: flex; gap: 0.6em; align-items: baseline; background: #fff; border: 1px solid var(--rule); padding: 0.35em 0.7em; margin: 0 0 0.5em; font-family: Consolas, "Courier New", monospace; font-size: 0.84em; }
+.fx i { font-family: Georgia, serif; color: var(--stone); }
+.anat { display: grid; grid-template-columns: auto 1fr; gap: 0.3em 0.9em; font-size: 0.9em; line-height: 1.35; margin-top: 0.7em; }
+.anat code { font-family: Consolas, "Courier New", monospace; color: var(--garnet); font-size: 0.95em; white-space: nowrap; }
+
+/* three sources side by side */
+.lane .num.sm { font-size: 1.45em; }
+.lane .src { font-size: 0.74em; color: var(--stone); margin-top: 0.4em; }
+.lane.off { border-top-color: var(--stone); }
+.lane.off .num { color: var(--ink2); }
+.verdict { font-size: 1.04em; line-height: 1.38; margin: 0.9em 0 0; }
+.verdict b { color: var(--garnet); }
+
+/* the opening task */
+.task { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 0; margin-top: 1.2em; counter-reset: t; }
+.task div { position: relative; background: #fff; padding: 0.8em 1em 0.9em 1.1em; border-top: 0.35em solid var(--slate); margin-right: 1.2em; }
+.task div:last-child { margin-right: 0; border-top-color: var(--garnet); }
+.task div:not(:last-child)::after { content: ""; position: absolute; right: -1.05em; top: 50%; border: 0.5em solid transparent; border-left-color: var(--stone); transform: translateY(-50%); }
+.task h4 { font-family: "Archivo", sans-serif; font-size: 1.02em; margin: 0 0 0.3em; }
+.task p { margin: 0; font-size: 0.86em; line-height: 1.35; color: var(--ink2); }
+.question { font-family: "Archivo", sans-serif; font-weight: 700; font-size: 1.9em; line-height: 1.15; color: var(--garnet); margin: 0.2em 0 0; max-width: 22em; }
+.question + p { font-size: 1.05em; line-height: 1.4; max-width: 46em; margin: 0.6em 0 0; }
+
+/* hand-in list */
+.handin { counter-reset: h; list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6em; font-size: 1.02em; line-height: 1.32; }
+.handin li { counter-increment: h; padding-left: 2em; position: relative; }
+.handin li::before { content: counter(h); position: absolute; left: 0; top: 0.05em; width: 1.4em; height: 1.4em; line-height: 1.4em; text-align: center; border-radius: 50%; background: var(--slate); color: #fff; font-family: "Archivo", sans-serif; font-size: 0.82em; }

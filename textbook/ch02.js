@@ -233,7 +233,7 @@
         set(keyed(svg, "bg" + i, "rect", {class: "fade", x: 20, y: yy, width: 680, height: 38, rx: 6, fill: "#f1ece5"}), {opacity: show});
         set(keyed(svg, "b" + i, "rect", {class: "anim", x: 20, y: yy, height: 38, rx: 6, width: 0}), {width: show ? w : 0, fill, opacity: show});
         kt(svg, "l" + i, {x: 20, y: yy - 9, "font-weight": 700, "font-size": 16.5, fill: i ? fill : INK, opacity: show, text: i ? `${label} ${v.toFixed(1)}%: $${v.toFixed(1)} left of each $100` : "Sales: $100.0"});
-        kt(svg, "r" + i, {x: 700, y: yy - 9, "text-anchor": "end", "font-size": 15, fill: INK2, opacity: show && i ? 1 : 0, text: i ? `${gone[i] >= 0 ? "\u2212" : "+"}$${Math.abs(gone[i]).toFixed(1)} ${what}` : ""});
+        kt(svg, "r" + i, {x: 700, y: yy - 9, "text-anchor": "end", "font-size": 15, fill: INK2, opacity: show && i ? 1 : 0, text: i ? `${gone[i] >= 0 ? "\u2212" : "+"}$${Math.abs(gone[i]).toFixed(1)} ${i === 2 && gone[i] < 0 ? "other operating income" : what}` : ""});
       });
       note.textContent = `Cost of goods sold at ${sn(t)}: ${COGS[t] || "the direct cost of what it sells"}.`;
     });
@@ -283,7 +283,7 @@
         KT("cy" + i, {x: bx + 23, y: 300, "text-anchor": "middle", "font-size": 14, fill: INK2, text: d.fy});
       });
       // right: the company and its competitors
-      const rows = [{k: t, nm: sn(t), v: get(R(t))}, ...CF.peers(t).map(p => ({k: p.ticker, nm: data.firms[p.ticker] ? sn(p.ticker) : p.name, v: get(ratios(p.years[0], p.years[1]))}))]
+      const rows = [{k: t, nm: sn(t), v: get(R(t))}, ...CF.peers(t).map(p => ({k: p.ticker, nm: (data.firms[p.ticker] ? sn(p.ticker) : p.name) + ((X.peer_firms[p.ticker] || {}).currency === "JPY" ? ` (${fmt.shortDate(p.years[0].fy_end).replace(/ \d+,/, "")})` : ""), v: say === "debt" && !data.firms[p.ticker] && p.years[0].long_term_debt == null ? null : get(ratios(p.years[0], p.years[1]))}))]
         .sort((a, b) => (b.v ?? -1e9) - (a.v ?? -1e9));
       const pv = rows.map(d => d.v).filter(v => v != null), px = scale(Math.min(0, ...pv), Math.max(0, ...pv, 1e-9), 530, 680);
       set(K("pz", "line", {class: "anim", stroke: INK}), {x1: px(0), x2: px(0), y1: 40, y2: 46 + rows.length * 50});
@@ -309,8 +309,9 @@
   const INVNOTE = {DUK: "Duke's income statement has no cost-of-goods line. The figure used here is fuel and purchased power, a small part of its costs, so its day counts run long.",
     DAL: "Delta's inventory is jet fuel and spare parts, not goods for sale, so these day counts say little about an airline.",
     LLY: "Lilly holds more than a year of inventory measured at cost. A drug costs little to make next to its price, and Lilly is building stock for its newest products.",
-    FCX: "Freeport's inventory is mostly ore and metal still being processed, which takes months to turn into copper it can sell.",
-    MSFT: "Microsoft sells software and cloud services. Its small inventory is hardware such as game consoles and tablets."};
+    FCX: "Freeport's inventory is not only metal waiting to be sold. It includes supplies for its mines and ore piled up for processing, so the day count runs long.",
+    AMZN: "Part of what Amazon owes is for buildings and equipment: $27 billion of its $122 billion of payables. That makes its days to pay look longer.",
+    MSFT: "Microsoft sells software and cloud services. Its small inventory is hardware such as game consoles and tablets. About $27 billion of its $42 billion of payables is for data centers and equipment, not goods, which is why its days to pay look so long."};
   {
     const card = $("#f-cycle"), svg = $("svg", card), note = $(".fig-note", card), can = SALES.filter(t => R(t).invDays != null && R(t).payDays != null);
     wire("f-cycle", "sc-cycle", can, [["COST", 0], ["COST", 1], ["COST", 2], ["COST", 3], ["HD", 3]], (t, k) => {
@@ -380,15 +381,17 @@
         kt(svg, "rn" + i, {x: 200, y: 208 + i * 46, "font-size": 15.5, fill: INK2, text: nm});
         kt(svg, "rv" + i, {x: 430, y: 212 + i * 46, "text-anchor": "end", class: "anim th", "font-size": 26, text: v});
       });
-      const I = r.interest_expense > 0 ? r.interest_expense : null, OI = r.operating_income, has = I != null && OI > 0, yb = scale(0, Math.max(OI, I || 0, 1), bot, 114);
+      const nci = r.total_assets - r.total_liabilities - r.equity, partners = nci > 0.005 * r.total_assets ? ` For ${sn(t)}, other liabilities include ${usdB(B1(nci))} of equity that belongs to outside partners in its subsidiaries.` : "";
+      const I = r.interest_expense > 0 ? r.interest_expense : null, OI = r.operating_income, has = I != null && OI > 0, past = I == null && OI > 0 && yrs(t).find(p => p.interest_expense > 0), yb = scale(0, Math.max(OI, I || 0, 1), bot, 114);
       [["Operating income", OI, GREEN, 480], ["Interest expense", I, GARNET, 600]].forEach(([nm, v, fill, bx], i) => {
         set(keyed(svg, "c" + i, "rect", {class: "anim", x: bx, width: 90, rx: 4, y: bot, height: 0}), {y: has ? yb(v) : bot, height: has ? Math.max(3, bot - yb(v)) : 0, fill});
         kt(svg, "cv" + i, {x: bx + 45, y: (has ? yb(v) : bot) - 8, "text-anchor": "middle", "font-weight": 700, "font-size": 15.5, opacity: has ? 1 : 0, text: has ? usdB(B1(v)) : ""});
         kt(svg, "cn" + i, {x: bx + 45, y: 380, "text-anchor": "middle", "font-size": 14, fill: INK2, opacity: has ? 1 : 0, text: nm});
       });
       kt(svg, "cov", {x: 470, y: 72, class: "anim th", "font-size": 22, fill: GARNET, text: has ? `Coverage ${xx(q.coverage, 1)}` : "No coverage ratio"});
-      note.textContent = has ? `${sn(t)}'s operating income could fall ${pc(1 - 1 / q.coverage, 0)} and still cover its interest. ${COVER[t] || ""}` + (q.cashCoverage != null ? ` Adding back depreciation, cash coverage is ${xx(q.cashCoverage, 1)}.` : "")
-        : `${sn(t)} has no interest expense on file${OI <= 0 ? " and an operating loss" : ""}, so its coverage cannot be computed.`;
+      note.textContent = (has ? `${sn(t)}'s operating income could fall ${pc(1 - 1 / q.coverage, 0)} and still cover its interest. ${COVER[t] || ""}` + (q.cashCoverage != null ? ` Adding back depreciation, cash coverage is ${xx(q.cashCoverage, 1)}.` : "")
+        : past ? `${sn(t)} has not reported its interest expense separately since fiscal ${past.fy}, so its coverage cannot be computed for fiscal ${r.fy}.`
+        : `${sn(t)} has no interest expense on file${OI <= 0 ? " and an operating loss" : ""}, so its coverage cannot be computed.`) + partners;
     });
   }
 

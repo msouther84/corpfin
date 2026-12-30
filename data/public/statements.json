@@ -74,7 +74,7 @@
      "current_assets": 147957.0,
      "ppe_net": 49834.0,
      "long_term_investments": 77723.0,
-     "intangibles": 13301.0,
+     "intangibles": 11093.0,
      "lease_assets": 11205.0,
      "total_assets": 359241.0,
      "accounts_payable": 69860.0,
@@ -1493,7 +1493,7 @@
      "accounts_payable": 1042.0,
      "current_liabilities": 3131.0,
      "long_term_debt": 1174.0,
-     "debt_current": 353.0,
+     "debt_current": 643.0,
      "equity": 3802.0,
      "cfo": 648.0,
      "depreciation": 743.0,
@@ -1547,7 +1547,8 @@
      "buybacks": 0.0,
      "receivables": 0.0,
      "gross_profit": 6978.0,
-     "total_liabilities": 10116.0
+     "total_liabilities": 10116.0,
+     "debt_current": 92.0
     },
     {
      "fy_end": "2023-01-28",
@@ -1570,7 +1571,7 @@
      "accounts_payable": 1330.0,
      "current_liabilities": 3115.0,
      "long_term_debt": 1637.0,
-     "debt_current": 275.0,
+     "debt_current": 360.0,
      "equity": 3763.0,
      "cfo": 282.0,
      "depreciation": 808.0,
@@ -2982,7 +2983,7 @@
     {
      "fy_end": "2022-12-31",
      "fy": 2022,
-     "revenue": 23271.0,
+     "revenue": 22780.0,
      "cost_of_revenue": 15089.0,
      "sga": 420.0,
      "operating_income": 7037.0,
@@ -3023,7 +3024,7 @@
      "minority_income": 1011.0,
      "cleanup_obligation": 3043.0,
      "inventory": 5180.0,
-     "gross_profit": 8182.0
+     "gross_profit": 7691.0
     },
     {
      "fy_end": "2021-12-31",
@@ -3059,7 +3060,7 @@
      "capex": 2115.0,
      "cfi": -1964.0,
      "buybacks": 488.0,
-     "dividends": 1000.0,
+     "dividends": 331.0,
      "cff": -1340.0,
      "debt_issued": 1201.0,
      "debt_repaid": 1461.0,

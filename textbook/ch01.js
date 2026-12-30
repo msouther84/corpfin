@@ -59,7 +59,7 @@ const Ch01 = (() => {
       AAPL: [r => `Apple's cash from operations of ${b(r.cfo)} is above net income of ${b(r.net_income)}: depreciation and stock-based pay reduced profit but used no cash.`,
              r => `Apple's capital expenditures were only ${b(r.capex)}, ${pc(r.capex, r.revenue)} of sales, because outside manufacturers own most of the factories.`,
              r => `Apple paid ${b(r.buybacks)} for its own shares and ${b(r.dividends)} in dividends, ${pc(paidOut(r), r.cfo)} of its cash from operations.`],
-      DUK:  [r => `Duke's cash from operations of ${b(r.cfo)} is ${times(r.cfo / r.net_income)} times net income, because ${b(r.depreciation)} of depreciation on its plants used no cash.`,
+      DUK:  [r => `Duke's cash from operations of ${b(r.cfo)} is ${times(r.cfo / r.net_income)} times net income, because ${b(r.depreciation)} of depreciation and amortization, mostly on its plants and power lines, used no cash.`,
              r => `Duke had capital expenditures of ${b(r.capex)} against ${b(r.cfo)} of cash from operations. It is building plants and lines faster than its own cash can pay for.`,
              r => `So the rest came from lenders: Duke borrowed ${b(r.debt_issued)}, repaid ${b(r.debt_repaid)}, and still paid ${b(r.dividends)} in dividends. Compare the sign of this section with Apple's.`],
       VKTX: [r => `Viking's operations used ${b(-r.cfo)} of cash. That is less than the loss because ${b(r.stock_comp)} of pay was in stock and some bills were unpaid at year end.`,
@@ -115,7 +115,7 @@ const Ch01 = (() => {
       v.taxExp = L(rd(nz(r.income_tax))); v.pretax = L(rd(pre));
       if (n.tax) { v.taxStat = A(rd(n.tax.statutory)); n.tax.items.forEach(i => { v["tax_" + i.label.toLowerCase().replace(/[^a-z]+/g, "_")] = A(rd(i.value)); }); }
       const y5 = five(f), tot = key => y5.reduce((a, x) => a + x[key], 0);
-      Object.assign(v, {n5: y5.length, ni5: L(rd(tot("net_income"))), cfo5: L(rd(tot("cfo"))), fcf5: L(rd(tot("fcf"))), ni5Abs: A(rd(tot("net_income"))), cfo5Abs: A(rd(tot("cfo"))), fcf5Abs: A(rd(tot("fcf"))),
+      Object.assign(v, {n5: y5.length, ni5: L(rd(tot("net_income"))), cfo5: L(rd(tot("cfo"))), fcf5: L(rd(tot("cfo")) - rd(tot("cfo") - tot("fcf"))), ni5Abs: A(rd(tot("net_income"))), cfo5Abs: A(rd(tot("cfo"))), fcf5Abs: A(rd(tot("cfo")) - rd(tot("cfo") - tot("fcf"))),
         cfoPer1: tot("net_income") > 0 ? "$" + (tot("cfo") / tot("net_income")).toFixed(2) : ""});
       v.fcf = L(rd(r.cfo) - rd(nz(r.capex))); v.fcfAbs = A(rd(r.cfo) - rd(nz(r.capex)));
       earnDefs.forEach(([name, , fn]) => { const x = fn(r); if (x != null) v["e_" + name.split(" ")[0].toLowerCase()] = L(rd(x)); });
@@ -368,7 +368,7 @@ const Ch01 = (() => {
         "Product": "Merchandise", "Product and Service, Other": "Credit card and other revenue", "Automotive Sales": "Car sales", "Energy Generation And Storage Sales": "Batteries and solar",
         "Automotive Regulatory Credits": "Emission credits", "Automotive Leasing": "Car leasing", "Energy Generation And Storage Leasing": "Battery and solar leasing",
         "Passenger, Air Traffic": "Passenger tickets", "Product And Service, Other, Refinery": "Fuel its refinery sells to others", "Passenger, Loyalty Travel Awards": "Tickets bought with miles",
-        "Product And Service, Other, Loyalty Program": "Miles sold to partners", "Passenger, Travel Related Services": "Bag, seat and other fees", "Product And Service, Other, Miscellaneous": "Other",
+        "Product And Service, Other, Loyalty Program": "Miles program: brand use and other", "Passenger, Travel Related Services": "Bag, seat and other fees", "Product And Service, Other, Miscellaneous": "Other",
         "Product And Service, Other, Ancillary Businesses": "Maintenance and other services", "Cargo and Freight": "Cargo", "Electric Utilities and Infrastructure": "Electric utilities",
         "Gas Utilities and Infrastructure": "Gas utilities", "Other Product, Total": "Other", "Other Products Or Services": "Other", "Copper In Concentrates": "Copper in concentrate"};
       const REST = {WMT: "Membership fees and other income", DUK: "Other businesses, net of sales between segments"};
@@ -381,8 +381,10 @@ const Ch01 = (() => {
         const rows = [...seg.rows].map(x => ({...x, label: plain(x.label)})).sort((a, c) => (a.label === "Other") - (c.label === "Other") || c.value - a.value);
         const sum = rows.reduce((a, x) => a + x.value, 0);
         if (r.revenue - sum > r.revenue * 0.005) rows.push({label: REST[t] || "Other sales not in these lines", value: r.revenue - sum, prior: null});
-        const max = Math.max(...rows.map(x => x.value));
-        rows.slice(0, 8).forEach((x, i) => {
+        const top = rows.length > 8 ? rows.slice(0, 7) : rows, rest = rows.slice(top.length);
+        if (rest.length) top.push({label: "All other lines", value: rest.reduce((a, x) => a + x.value, 0), prior: rest.every(x => x.prior != null) ? rest.reduce((a, x) => a + x.prior, 0) : null});
+        const max = Math.max(...top.map(x => x.value));
+        top.forEach((x, i) => {
           const row = el("div", {class: "hb-row"}, host), gr = x.prior ? x.value / x.prior - 1 : null;
           el("div", {class: "hb-name", text: x.label}, row);
           const track = el("div", {class: "hb-track"}, row);
@@ -507,7 +509,7 @@ const Ch01 = (() => {
         set(keyed(svg, "zero", "line", {stroke: INK}), {x1: m.l, x2: W - m.r, y1: y(0), y2: y(0)});
         const tot = key => yrs.reduce((a, r) => a + r[key], 0);
         note.innerHTML = k < 3 ? `${f.name}, last ${yrs.length} fiscal years.` : tot("net_income") > 0
-          ? `Over ${yrs.length} years ${f.name} reported <b>${fmt.bn(tot("net_income"))}</b> of net income, produced <b>${fmt.bn(tot("cfo"))}</b> of cash from operations, and had <b>${fmt.bn(tot("fcf"))}</b> of free cash flow.`
+          ? `Over ${yrs.length} years ${f.name} reported <b>${fmt.bn(tot("net_income"))}</b> of net income, produced <b>${fmt.bn(tot("cfo"))}</b> of cash from operations, and had <b>${fmt.bn(rd(tot("cfo")) - rd(tot("cfo") - tot("fcf")))}</b> of free cash flow.`
           : `Over ${yrs.length} years ${f.name} reported losses of <b>${fmt.bn(-tot("net_income"))}</b> and its operations used <b>${fmt.bn(-tot("cfo"))}</b> of cash.`;
       });
     }
@@ -521,7 +523,7 @@ const Ch01 = (() => {
       const shown = Math.min(k, steps.length);
       CF.waterfall(card.querySelector("svg"), steps, shown, {wrap: 10});
       note.innerHTML = shown < steps.length ? `${y.name} began fiscal ${y.r.fy} with <b>${fmt.bn(c.c0)}</b> of cash.`
-        : `${y.name}'s cash went from <b>${fmt.bn(c.c0)}</b> to <b>${fmt.bn(c.c1)}</b>. The three sections of the cash flow statement account for the whole change.`;
+        : `${y.name}'s cash went from <b>${fmt.bn(c.c0)}</b> to <b>${fmt.bn(c.c1)}</b>. The three sections of the cash flow statement${c.other ? `, together with the item for ${c.label.toLowerCase()},` : ""} account for the whole change.`;
     });
 
     /* ---------- 1.8: six numbers called earnings ---------- */
@@ -554,10 +556,10 @@ const Ch01 = (() => {
       const items = [
         ["Sales made to customers this year", {1: "Revenue"}, "Income statement only."],
         ["Goods sitting in the warehouse, not yet sold", {0: "Inventory, an asset"}, "Balance sheet only. The cost reaches the income statement when the goods are sold."],
-        ["Salaries paid to employees", {1: "Operating expense"}, "Income statement. The cash paid is already inside net income on the cash flow statement."],
+        ["Salaries of head-office staff", {1: "Operating expense"}, "Income statement. The cash paid is already inside net income on the cash flow statement."],
         ["Money customers still owe for goods delivered", {0: "Receivables, an asset"}, "Balance sheet. The sale is already in revenue even though no cash has arrived."],
         ["Building a new factory", {0: "Property and equipment", 2: "Investing: capital expenditure"}, "Two statements, and not the income statement. The cost reaches it slowly, as depreciation."],
-        ["Depreciation on that factory", {1: "Expense, lowers profit", 2: "Operating: added back"}, "An expense with no cash paid this year, so the cash flow statement adds it back."],
+        ["Depreciation on that factory", {0: "Property and equipment, reduced", 1: "Expense, lowers profit", 2: "Operating: added back"}, "An expense with no cash paid this year, so the cash flow statement adds it back. It also lowers property and equipment on the balance sheet."],
         ["Borrowing from a bank", {0: "Debt, a liability", 2: "Financing: cash received"}, "Two statements. Borrowing is not income."],
         ["Dividends paid to shareholders", {0: "Equity, reduced", 2: "Financing: cash paid out"}, "Cash flow statement, and lower equity on the balance sheet. Never an expense on the income statement."]
       ];
@@ -573,7 +575,7 @@ const Ch01 = (() => {
         if (i >= items.length) { i = 0; score = 0; return show(); }
         if (host.classList.contains("done")) { i++; if (i < items.length) return show();
           count.textContent = "Done"; item.textContent = `You placed ${score} of ${items.length} items correctly.`; btns.forEach(bt => { bt.className = ""; bt.querySelector("small").textContent = ""; });
-          fb.textContent = "The ones on two statements are where the statements connect."; go.textContent = "Start again"; return; }
+          fb.textContent = "The ones on more than one statement are where the statements connect."; go.textContent = "Start again"; return; }
         const where = items[i][1]; let ok = true;
         btns.forEach((bt, c) => { const right = where[c] != null, picked = bt.classList.contains("pick"); if (right !== picked) ok = false;
           bt.classList.add(right ? "right" : picked ? "wrong" : "off"); bt.querySelector("small").textContent = right ? where[c] : ""; });

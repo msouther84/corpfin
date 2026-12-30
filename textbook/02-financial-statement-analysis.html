@@ -73,7 +73,7 @@
     <article class="reveal" style="--c:var(--l);--i:3"><h4>Firm value</h4><p>What the whole business is worth to its lenders and owners together.</p></article>
   </div>
   <div class="prose">
-    <p class="reveal">In theory the four goals are fully aligned. A company that earns more profit year after year is worth more, to its shareholders and as a whole, and its stock price rises. A manager who pursues any one of them is pursuing all of them. There is one case where they come apart, and it is worth seeing before we start computing ratios from a single year of profit.</p>
+    <p class="reveal">In theory the four goals are fully aligned. A company that earns more profit year after year is worth more, to its shareholders and as a whole, and its stock price rises. A manager who pursues any one of them is pursuing all of them. They can also come apart, and one case is worth seeing before we start computing ratios from a single year of profit.</p>
   </div>
 
   <div class="band">
@@ -107,7 +107,7 @@
 
   <div class="prose">
     <h3 class="reveal">Return on equity</h3>
-    <p class="reveal"><dfn tabindex="0" data-def="Net income divided by shareholders' equity. The profit earned in a year on each dollar the owners have in the business.">Return on equity</dfn>, or ROE, is the profit a company earned on each dollar its owners have in the business. The numerator is net income, the bottom line of the income statement. The denominator is shareholders' equity from the balance sheet. Equity here is the book value: what owners paid in plus the profits the company has kept. It is not what the shares trade for.</p>
+    <p class="reveal"><dfn tabindex="0" data-def="Net income divided by shareholders' equity. The profit earned in a year on each dollar the owners have in the business.">Return on equity</dfn>, or ROE, is the profit a company earned on each dollar its owners have in the business. The numerator is net income, the bottom line of the income statement. The denominator is shareholders' equity from the balance sheet. Equity here is the book value: what owners paid in plus the profits the company has kept, less what it spent buying back shares. It is not what the shares trade for.</p>
   </div>
   <div class="trio">
     <article class="reveal" style="--c:var(--hd);--i:0"><p class="when">Fiscal {{HD.fy}}, $ millions</p><p class="who">Home Depot</p><div class="calc"><span class="frac2"><span>{{HD.niM}}</span><span>{{HD.eqM}}</span></span>=<b>{{HD.roe}}</b></div><p>For each $1 the owners have in the business, Home Depot earned <b>{{HD.per}}</b>.</p></article>
@@ -152,7 +152,7 @@
     <p class="ask">A manager cancels a research program to raise this year's net income. Equity is unchanged. What happens to this year's ROE, and to the value of the company?</p>
     <div class="opts">
       <button data-fb="Not quite. ROE does rise this year, because net income is higher over the same equity. But the profit the research would have produced in later years is gone, so the company is worth less.">Both rise</button>
-      <button data-ok data-fb="Right. ROE is built from one year of profit, so it rises. Value depends on every future year, and those have been made worse. This is the one case where profit and value point in different directions.">ROE rises, and value falls</button>
+      <button data-ok data-fb="Right. ROE is built from one year of profit, so it rises. Value depends on every future year, and those have been made worse. This is one case where profit and value point in different directions.">ROE rises, and value falls</button>
       <button data-fb="No. Net income is the numerator of ROE. If it rises and equity is unchanged, ROE rises this year.">Both fall</button>
     </div>
     <p class="fb"></p>
@@ -420,7 +420,7 @@
       <div class="steps">
         <div class="step" style="--c:var(--t)"><div>
           <p class="tag">Days in inventory</p>
-          <p>On day 0 the goods arrive at <span class="co c-cost">Costco</span> from the supplier. Three clocks start. The first is how long the goods wait to be sold: {{COST.invDays}}.</p>
+          <p>On day 0 the goods arrive at <span class="co c-cost">Costco</span> from the supplier. There are three clocks. The first is how long the goods wait to be sold: {{COST.invDays}}.</p>
           <p>Goods go from the supplier through a depot to the sales floor on the same pallet, and with so few items to a warehouse, each one sells fast.</p>
         </div></div>
         <div class="step" style="--c:var(--msft)"><div>
@@ -471,7 +471,7 @@
   <div class="sec-head reveal"><p class="sec-no">Section 2.6</p><h2>How much does the company owe, and can it pay?</h2></div>
   <div class="prose">
     <p class="lead reveal">The third piece of ROE, leverage, raises the owners' return in good years. The ratios behind it ask what that costs in safety.</p>
-    <p class="reveal">They come in three groups. <strong>Liquidity ratios</strong> ask whether the company can pay what comes due this year. <strong>Leverage ratios</strong> describe who financed the assets. <strong>Coverage ratios</strong> ask how far profit can fall before it no longer covers the interest. Start with liquidity. A current asset is cash or something expected to turn into cash within a year. A current liability is a bill due within a year. The three liquidity ratios compare them, each one stricter than the last about what counts.</p>
+    <p class="reveal">They come in three groups. <strong>Liquidity ratios</strong> ask whether the company can pay what comes due this year. <strong>Leverage ratios</strong> describe who financed the assets. <strong>Coverage ratios</strong> ask how far profit can fall before it no longer covers the interest. Start with liquidity. A current asset is cash or something expected to turn into cash or be used up within a year. A current liability is a bill due within a year. The three liquidity ratios compare them, each one stricter than the last about what counts.</p>
   </div>
 
   <div class="band">
@@ -518,7 +518,7 @@
   <div class="prose">
     <p class="reveal">A low current ratio is a reason to look closer, not proof of trouble. Walmart runs with a current ratio below 1, because it sells most of its goods before it has to pay for them and cash arrives every day. Delta and each of the four airlines it is compared with here are below 1 as well, because tickets customers have already paid for count as a liability until they fly, and the airline owes a flight, not cash. A small store with Walmart's ratio would worry its lenders. A very high ratio is not automatically good either. Viking Therapeutics has the highest in the course, because the cash it raised from shareholders is waiting to be spent on research.</p>
     <h3 class="reveal">Leverage ratios describe who financed the assets</h3>
-    <p class="reveal">Three ratios measure the same thing from different angles. The <strong>leverage ratio</strong>, debt divided by assets, is the share of assets paid for with borrowed money. The <strong>debt-equity ratio</strong> is dollars borrowed for each dollar of owners' money. The <strong>equity multiplier</strong>, assets divided by equity, is the leverage factor in ROE. Debt here means borrowing that pays interest. Bills owed to suppliers, taxes and other amounts that carry no interest are liabilities but not debt.</p>
+    <p class="reveal">Three ratios measure the same thing from different angles. The <strong>leverage ratio</strong>, debt divided by assets, is the share of assets paid for with borrowed money. The <strong>debt-equity ratio</strong> is dollars borrowed for each dollar of owners' money. The <strong>equity multiplier</strong>, assets divided by equity, is the leverage factor in ROE. Debt here means borrowing that pays interest. Bills owed to suppliers, taxes and other amounts that carry no interest are liabilities but not debt. Most lease obligations are left out of debt here too, although they work much like debt.</p>
     <h3 class="reveal">Coverage ratios ask whether the company can afford the debt it has</h3>
     <p class="reveal">How much a company owes matters less than whether it earns enough to pay the interest. The <dfn tabindex="0" data-def="Operating income divided by interest expense.">interest coverage ratio</dfn> is operating income divided by interest expense. A coverage of 4 means operating income could fall by three quarters and still cover the interest. The <strong>cash coverage ratio</strong> adds depreciation back to operating income, because depreciation is a cost that takes no cash this year.</p>
   </div>
@@ -650,7 +650,7 @@
     </div>
   </figure>
   <div class="prose">
-    <p class="reveal">Three things move the result. <strong>Growth potential:</strong> investors pay more today for earnings that will be larger later. <strong>Riskiness of the firm:</strong> the less certain the earnings, the less investors pay for each dollar of them. <strong>Interest rates:</strong> when the risk-free rate rises, a dollar of future earnings is worth less today, and P/E ratios fall across the whole market. A high P/E is therefore not a verdict that a stock is expensive, and a low one is not a verdict that it is cheap. Each is a statement about what investors expect.</p>
+    <p class="reveal">Three things move the result. <strong>Growth potential:</strong> investors pay more today for earnings that will be larger later. <strong>Riskiness of the firm:</strong> the more the earnings rise and fall with the economy, the less investors pay for each dollar of them. <strong>Interest rates:</strong> when the risk-free rate rises, a dollar of future earnings is worth less today, and P/E ratios fall across the whole market. A high P/E is therefore not a verdict that a stock is expensive, and a low one is not a verdict that it is cheap. Each is a statement about what investors expect.</p>
     <p class="reveal">The same reasoning applies to the stock market as a whole, and history shows how far the market's P/E can move.</p>
   </div>
 
@@ -739,7 +739,7 @@
     <p class="reveal">In theory profit, the stock price, shareholder value and firm value are aligned. They diverge when a manager raises this year's profit at the expense of later years.</p>
     <p class="reveal">Return on equity is net income divided by shareholders' equity. It is the product of profit margin, asset turnover and financial leverage.</p>
     <p class="reveal">Companies reach their returns by different routes: Microsoft on margin, Costco on turnover, Home Depot on leverage. The routes follow industries, so ratios are judged against competitors and the company's own past.</p>
-    <p class="reveal">Leverage amplifies ROE in both directions. Return on assets and return on invested capital compare businesses with the financing set aside.</p>
+    <p class="reveal">Leverage amplifies ROE in both directions. Return on invested capital compares businesses with the financing set aside. Return on assets goes part of the way, because net income is still after interest.</p>
     <p class="reveal">Margins, efficiency ratios, and liquidity, leverage and coverage ratios each explain one piece of ROE in more detail. Liquidity and coverage matter most in bad years.</p>
     <p class="reveal">Valuation ratios compare the market's price with the statements. Growth, risk and interest rates move the P/E.</p>
     <p class="reveal">Ratios mislead in predictable ways. When one looks extreme, check the denominator, the accounting and the benchmark before drawing a conclusion.</p>
@@ -754,8 +754,8 @@
 
 </main>
 
-<script src="../decks/deck/lib.js?v=114"></script>
+<script src="../decks/deck/lib.js?v=116"></script>
 <script src="book.js?v=1"></script>
-<script src="ch02.js?v=2"></script>
+<script src="ch02.js?v=4"></script>
 </body>
 </html>

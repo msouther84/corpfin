@@ -1096,7 +1096,7 @@
      "cfo": 6944.0,
      "depreciation": 3325.0,
      "interest_paid": 1894.0,
-     "capex": 3453.0,
+     "capex": 8453.0,
      "cfi": -11939.0,
      "dividends": 2008.0,
      "cff": 5017.0,
@@ -1114,7 +1114,7 @@
     {
      "fy_end": "2024-12-31",
      "fy": 2024,
-     "revenue": 19970.0,
+     "revenue": 19721.0,
      "operating_income": 4304.0,
      "interest_expense": 1863.0,
      "pretax_income": 2937.0,
@@ -1141,7 +1141,7 @@
      "cfo": 6804.0,
      "depreciation": 3149.0,
      "interest_paid": 1838.0,
-     "capex": 399.0,
+     "capex": 7631.0,
      "cfi": -7596.0,
      "dividends": 1898.0,
      "cff": 659.0,
@@ -1159,7 +1159,7 @@
     {
      "fy_end": "2023-12-31",
      "fy": 2023,
-     "revenue": 19456.0,
+     "revenue": 18982.0,
      "operating_income": 3556.0,
      "interest_expense": 1806.9,
      "pretax_income": 2268.0,
@@ -1186,7 +1186,7 @@
      "cfo": 5012.0,
      "depreciation": 2927.0,
      "interest_paid": 1674.0,
-     "capex": 155.0,
+     "capex": 7378.0,
      "cfi": -6267.0,
      "dividends": 1752.0,
      "cff": 1077.0,
@@ -1242,7 +1242,8 @@
      "minority_interest": 229.0,
      "minority_income": -1.6,
      "cleanup_obligation": 2943.6,
-     "interest_basis": "gross"
+     "interest_basis": "gross",
+     "capex": 6671.7
     },
     {
      "fy_end": "2021-12-31",
@@ -1284,7 +1285,8 @@
      "minority_interest": 247.0,
      "minority_income": 0.0,
      "cleanup_obligation": 2741.7,
-     "interest_basis": "gross"
+     "interest_basis": "gross",
+     "capex": 5659.6
     }
    ]
   },
@@ -1319,9 +1321,9 @@
      "equity": 4118.0,
      "cfo": 1249.0,
      "depreciation": 795.0,
-     "stock_comp": 10.0,
+     "stock_comp": 69.0,
      "interest_paid": 223.0,
-     "capex": 309.0,
+     "capex": 1588.0,
      "cfi": -1623.0,
      "buybacks": 570.0,
      "cff": -199.0,
@@ -1361,9 +1363,9 @@
      "equity": 4372.0,
      "cfo": 1464.0,
      "depreciation": 583.0,
-     "stock_comp": 63.0,
+     "stock_comp": 52.0,
      "interest_paid": 148.0,
-     "capex": 293.0,
+     "capex": 1281.0,
      "cfi": -634.0,
      "buybacks": 312.0,
      "cff": 119.0,
@@ -1403,7 +1405,7 @@
      "equity": 4113.0,
      "cfo": 1050.0,
      "depreciation": 451.0,
-     "stock_comp": 85.0,
+     "stock_comp": 60.0,
      "interest_paid": 105.0,
      "capex": 1494.0,
      "cfi": -964.0,
@@ -1444,7 +1446,7 @@
      "equity": 3816.0,
      "cfo": 1418.0,
      "depreciation": 415.0,
-     "stock_comp": 42.0,
+     "stock_comp": 35.0,
      "interest_paid": 71.0,
      "capex": 1671.0,
      "cfi": -1218.0,
@@ -1486,7 +1488,7 @@
      "equity": 3801.0,
      "cfo": 1030.0,
      "depreciation": 394.0,
-     "stock_comp": 51.0,
+     "stock_comp": 44.0,
      "interest_paid": 109.0,
      "capex": 292.0,
      "cfi": -1008.0,
@@ -1720,7 +1722,7 @@
      "interest_paid": 2630.0,
      "capex": 2942.0,
      "cfi": 499.0,
-     "dividends": 331.0,
+     "dividends": 0.0,
      "cff": -3763.0,
      "debt_issued": 165.0,
      "debt_repaid": 3621.0,
@@ -1986,7 +1988,9 @@
      "cash_with_restricted": 46.2,
      "cleanup_obligation": 32.2,
      "gross_profit": 3999.6,
-     "interest_basis": "gross"
+     "interest_basis": "gross",
+     "debt_issued": 476.0,
+     "debt_repaid": 531.0
     },
     {
      "fy_end": "2025-02-01",
@@ -2030,7 +2034,9 @@
      "cash_with_restricted": 28.3,
      "cleanup_obligation": 29.0,
      "gross_profit": 3764.4,
-     "interest_basis": "gross"
+     "interest_basis": "gross",
+     "debt_issued": 744.0,
+     "debt_repaid": 888.0
     },
     {
      "fy_end": "2024-02-03",
@@ -2074,7 +2080,9 @@
      "cleanup_obligation": 26.4,
      "gross_profit": 3642.6,
      "total_liabilities": 5218.7,
-     "interest_basis": "gross"
+     "interest_basis": "gross",
+     "debt_issued": 1047.0,
+     "debt_repaid": 1183.0
     },
     {
      "fy_end": "2023-01-28",
@@ -2113,14 +2121,15 @@
      "buybacks": 172.3,
      "dividends": 0.0,
      "cff": -52.6,
-     "debt_issued": 67.6,
+     "debt_issued": 1469.6,
      "receivables_increase": 61.0,
      "inventory_increase": 47.5,
      "cash_with_restricted": 33.9,
      "cleanup_obligation": 23.3,
      "gross_profit": 3431.5,
      "total_liabilities": 5303.2,
-     "interest_basis": "gross"
+     "interest_basis": "gross",
+     "debt_repaid": 1367.7
     },
     {
      "fy_end": "2022-01-29",
@@ -2166,7 +2175,8 @@
      "cleanup_obligation": 21.4,
      "gross_profit": 3078.7,
      "total_liabilities": 5020.8,
-     "interest_basis": "gross"
+     "interest_basis": "gross",
+     "debt_repaid": 360.0
     }
    ]
   },
@@ -2400,7 +2410,7 @@
     {
      "fy_end": "2025-12-31",
      "fy": 2025,
-     "revenue": 16523.0,
+     "revenue": 16506.0,
      "operating_income": 4414.0,
      "pretax_income": 3611.0,
      "income_tax": 532.0,
@@ -2535,7 +2545,7 @@
     {
      "fy_end": "2022-12-31",
      "fy": 2022,
-     "revenue": 14552.0,
+     "revenue": 13938.0,
      "operating_income": 1447.0,
      "pretax_income": 328.0,
      "income_tax": 59.0,
@@ -2580,7 +2590,7 @@
     {
      "fy_end": "2021-12-31",
      "fy": 2021,
-     "revenue": 11661.0,
+     "revenue": 11419.0,
      "operating_income": 1996.0,
      "pretax_income": 1880.0,
      "income_tax": -181.0,
@@ -2638,7 +2648,7 @@
      "income_tax": 124.7,
      "net_income": 570.2,
      "eps_diluted": 36.42,
-     "shares_diluted": 0.0,
+     "shares_diluted": 15.7,
      "cash": 861.5,
      "receivables": 39.7,
      "current_assets": 2386.6,
@@ -2661,7 +2671,9 @@
      "contract_liabilities": 50.1,
      "total_liabilities": 1726.0,
      "inventory": 1201.1,
-     "interest_basis": "gross"
+     "interest_basis": "gross",
+     "long_term_debt": 425.7,
+     "debt_current": 96.0
     },
     {
      "fy_end": "2025-02-01",
@@ -2675,7 +2687,7 @@
      "income_tax": 136.2,
      "net_income": 593.5,
      "eps_diluted": 36.82,
-     "shares_diluted": 0.0,
+     "shares_diluted": 16.1,
      "cash": 717.9,
      "receivables": 55.7,
      "current_assets": 2368.1,
@@ -2698,7 +2710,9 @@
      "contract_liabilities": 47.2,
      "total_liabilities": 1734.9,
      "inventory": 1172.0,
-     "interest_basis": "gross"
+     "interest_basis": "gross",
+     "long_term_debt": 521.6,
+     "debt_current": 0.0
     },
     {
      "fy_end": "2024-02-03",
@@ -2712,7 +2726,7 @@
      "income_tax": 177.8,
      "net_income": 738.8,
      "eps_diluted": 44.73,
-     "shares_diluted": 0.0,
+     "shares_diluted": 16.5,
      "cash": 808.3,
      "receivables": 60.5,
      "current_assets": 2208.2,
@@ -2735,7 +2749,9 @@
      "contract_liabilities": 61.0,
      "total_liabilities": 1751.8,
      "inventory": 1094.0,
-     "interest_basis": "gross"
+     "interest_basis": "gross",
+     "long_term_debt": 521.5,
+     "debt_current": 0.0
     },
     {
      "fy_end": "2023-01-28",
@@ -2749,7 +2765,7 @@
      "income_tax": 217.8,
      "net_income": 891.6,
      "eps_diluted": 50.81,
-     "shares_diluted": 0.0,
+     "shares_diluted": 17.5,
      "cash": 650.3,
      "receivables": 57.0,
      "current_assets": 2071.8,
@@ -2773,7 +2789,9 @@
      "contract_liabilities": 62.9,
      "total_liabilities": 1730.6,
      "inventory": 1120.2,
-     "interest_basis": "gross"
+     "interest_basis": "gross",
+     "long_term_debt": 521.4,
+     "debt_current": 0.0
     },
     {
      "fy_end": "2022-01-29",
@@ -2787,7 +2805,7 @@
      "income_tax": 225.9,
      "net_income": 862.5,
      "eps_diluted": 41.88,
-     "shares_diluted": 0.0,
+     "shares_diluted": 20.6,
      "cash": 716.8,
      "receivables": 39.8,
      "current_assets": 1914.7,
@@ -2811,7 +2829,9 @@
      "contract_liabilities": 61.4,
      "total_liabilities": 1794.4,
      "inventory": 1080.2,
-     "interest_basis": "gross"
+     "interest_basis": "gross",
+     "long_term_debt": 521.2,
+     "debt_current": 44.8
     }
    ]
   },
@@ -5717,7 +5737,7 @@
      "sga": 813.8,
      "operating_income": -300.1,
      "interest_expense": 22.3,
-     "pretax_income": -158.5,
+     "pretax_income": -288.3,
      "income_tax": 0.0,
      "net_income": -288.3,
      "eps_diluted": -12.85,
@@ -6293,7 +6313,7 @@
     {
      "fy_end": "2022-12-31",
      "fy": 2022,
-     "revenue": 23000.0,
+     "revenue": 20956.0,
      "operating_income": 4081.0,
      "pretax_income": 3832.0,
      "income_tax": 586.0,
@@ -6336,7 +6356,7 @@
     {
      "fy_end": "2021-12-31",
      "fy": 2021,
-     "revenue": 18800.0,
+     "revenue": 17069.0,
      "operating_income": 2913.0,
      "pretax_income": 3175.0,
      "income_tax": 348.0,
@@ -6902,7 +6922,7 @@
      "rnd": 10272.0,
      "operating_income": 20606.0,
      "interest_expense": 4599.0,
-     "pretax_income": 8693.0,
+     "pretax_income": 19554.0,
      "income_tax": 2467.0,
      "net_income": 17087.0,
      "eps_diluted": 5.83,
@@ -6948,7 +6968,7 @@
      "rnd": 9860.0,
      "operating_income": 17678.0,
      "interest_expense": 3578.0,
-     "pretax_income": 4376.0,
+     "pretax_income": 14160.0,
      "income_tax": 1717.0,
      "net_income": 12443.0,
      "eps_diluted": 4.34,
@@ -6995,7 +7015,7 @@
      "rnd": 8915.0,
      "operating_income": 15353.0,
      "interest_expense": 3514.0,
-     "pretax_income": 3023.0,
+     "pretax_income": 11741.0,
      "income_tax": 1274.0,
      "net_income": 10467.0,
      "eps_diluted": 3.71,
@@ -7042,7 +7062,7 @@
      "rnd": 8623.0,
      "operating_income": 13093.0,
      "interest_expense": 3505.0,
-     "pretax_income": 1492.0,
+     "pretax_income": 9126.0,
      "income_tax": 623.0,
      "net_income": 8503.0,
      "eps_diluted": 3.07,
@@ -7089,7 +7109,7 @@
      "rnd": 7219.0,
      "operating_income": 10926.0,
      "interest_expense": 2755.0,
-     "pretax_income": -629.0,
+     "pretax_income": 7649.0,
      "income_tax": 932.0,
      "net_income": 6717.0,
      "eps_diluted": 2.41,
@@ -8154,7 +8174,7 @@
     {
      "fy_end": "2024-12-31",
      "fy": 2024,
-     "revenue": 26764.0,
+     "revenue": 26724.0,
      "operating_income": 7068.0,
      "pretax_income": 5229.0,
      "income_tax": 969.0,
@@ -8284,7 +8304,7 @@
     {
      "fy_end": "2021-12-31",
      "fy": 2021,
-     "revenue": 23463.0,
+     "revenue": 23113.0,
      "operating_income": 3698.0,
      "pretax_income": 2576.0,
      "income_tax": 267.0,

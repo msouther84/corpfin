@@ -109,8 +109,8 @@
         <div class="step" style="--c:var(--duk)"><div>
           <p class="tag">Now a utility</p>
           <p>Ask the same question of <span class="co c-duk">Duke Energy</span> and the picture changes. Net income was <span class="n-is">{{DUK.ni}}</span>, but cash from operations was <span class="n-cf">{{DUK.cfo}}</span>, {{DUK.cfoX}} times as much.</p>
-          <p>The gap is mostly depreciation. Duke's income statement charges {{DUK.dep}} a year for the wearing out of plants it paid for long ago. That charge lowers profit, but no cash leaves this year.</p>
-          <p>Do not conclude that Duke is rich in cash. It spent {{DUK.capex}} on new plants and lines, more than its operations produced, and borrowed {{DUK.borrowed}} to cover the difference and its dividend.</p>
+          <p>The gap is mostly depreciation. Duke's cash flow statement adds back {{DUK.dep}} of depreciation and amortization, mostly the wearing out of plants it paid for long ago. That charge lowers profit, but no cash leaves this year.</p>
+          <p>Do not conclude that Duke is rich in cash. It spent {{DUK.capex}} on new plants and lines, more than its operations produced, and borrowed {{DUK.borrowed}} to cover the difference, pay its dividend and repay older debt.</p>
         </div></div>
         <div class="step" style="--c:var(--vktx)"><div>
           <p class="tag">Now a company with no sales</p>
@@ -149,7 +149,7 @@
       <div class="opts">
         <button data-fb="Not this one. The balance sheet shows what Duke owns and owes on one day. It does not explain a difference between two flows over the year.">The balance sheet</button>
         <button data-fb="Close, but no. The income statement ends at net income. It shows the depreciation charge, but it never mentions cash.">The income statement</button>
-        <button data-ok data-fb="Right. The cash flow statement starts from net income and lists each adjustment needed to reach cash from operations. For Duke the largest is depreciation of {{DUK.dep}}.">The cash flow statement</button>
+        <button data-ok data-fb="Right. The cash flow statement starts from net income and lists each adjustment needed to reach cash from operations. For Duke the largest is depreciation and amortization of {{DUK.dep}}.">The cash flow statement</button>
       </div>
       <p class="fb"></p>
     </div>
@@ -248,7 +248,7 @@
     <article class="reveal" style="--c:var(--garnet);--i:3"><p class="n">Fourth</p><h4>Investors</h4><p>read them. Shareholders are also sent an annual report directly.</p></article>
   </div>
   <div class="prose">
-    <p class="reveal">The schedule matters as much as the content. Investors do not wait a year to hear from a company. Reports arrive in a regular rhythm, and each kind has its own name and its own deadline. Here is everything Apple filed with the SEC around its fiscal year {{AAPL.fy}}.</p>
+    <p class="reveal">The schedule matters as much as the content. Investors do not wait a year to hear from a company. Reports arrive in a regular rhythm, and each kind has its own name and its own deadline. Here are the main reports Apple filed with the SEC around its fiscal year {{AAPL.fy}}.</p>
   </div>
 
   <div class="band">
@@ -276,7 +276,7 @@
         <div class="step" style="--c:var(--garnet)"><div>
           <p class="tag">10-K</p>
           <p>After the fourth quarter there is no 10-Q. The company files a <b>10-K</b>, the annual report, with statements for the full year that the auditor has examined.</p>
-          <p>Apple filed its 10-K {{AAPL.kLag}} days after its year ended. The deadline is about 60 days, longer than for a 10-Q because the audit takes time. This is the document the rest of this chapter reads from.</p>
+          <p>Apple filed its 10-K {{AAPL.kLag}} days after its year ended. The deadline for a large company is about 60 days, longer than for a 10-Q because the audit takes time. This is the document the rest of this chapter reads from.</p>
         </div></div>
         <div class="step" style="--c:var(--pay)"><div>
           <p class="tag">Proxy statement</p>
@@ -343,7 +343,7 @@
         </div></div>
         <div class="step" style="--c:var(--duk)"><div>
           <p class="tag">A longer filing</p>
-          <p><span class="co c-duk">Duke's</span> 10-K is about {{DUK.kWords}} words, several times Apple's, and {{DUK.notesPct}}% of it is notes. Duke's notes have to explain what its regulators allow in each state, its debt, and what it owes to clean up old plant sites.</p>
+          <p><span class="co c-duk">Duke's</span> 10-K has about {{DUK.kWords}} words in its numbered parts, several times Apple's, and {{DUK.notesPct}}% of them are notes. Duke's notes have to explain what its regulators allow in each state, its debt, and what it owes to clean up old plant sites.</p>
         </div></div>
         <div class="step" style="--c:var(--vktx)"><div>
           <p class="tag">A filing about risk</p>
@@ -485,7 +485,7 @@
       <p class="k">Check yourself</p>
       <p class="ask">Apple's brand is one of the most valuable in the world. Where does it appear on Apple's balance sheet?</p>
       <div class="opts">
-        <button data-fb="No. Intangible assets on a balance sheet are ones the company bought from someone else. Apple built its brand itself.">Under intangible assets</button>
+        <button data-fb="No. A brand is listed among intangible assets only when the company bought it from someone else. Apple built its brand itself.">Under intangible assets</button>
         <button data-fb="No. Equity is assets minus liabilities as recorded, and the brand is not among the recorded assets.">Inside shareholders' equity</button>
         <button data-ok data-fb="Right. A brand built internally is not recorded at all. Its value shows up in the share price, which is why Apple's shares are worth about {{AAPL.mktX}} times its book equity.">Nowhere</button>
       </div>
@@ -722,7 +722,7 @@
         </div></div>
         <div class="step" style="--c:var(--cf)"><div>
           <p class="tag">Grow faster</p>
-          <p>Now grow 15% a month. Profit rises faster than before, and so does the shortfall. Each month the firm pays for goods it will sell at a larger volume, using cash collected from sales made four months ago at a smaller one.</p>
+          <p>Now grow 15% a month. Profit rises faster than before, and so does the shortfall. Each month the firm pays for goods it will sell at a larger volume, using cash collected from sales made two months ago at a smaller one.</p>
           <p>The faster a business like this grows, the more money it needs from outside. Somebody, a lender or a shareholder, has to supply the amount at the bottom of the red line, or the firm fails while reporting record profits.</p>
         </div></div>
         <div class="step" style="--c:var(--good)"><div>
@@ -964,9 +964,9 @@
 
 </main>
 
-<script src="../decks/deck/lib.js?v=104"></script>
+<script src="../decks/deck/lib.js?v=116"></script>
 <script src="book.js?v=1"></script>
-<script src="ch01.js?v=6"></script>
+<script src="ch01.js?v=8"></script>
 <script>
 (async () => {
   const data = await CF.load();
@@ -1008,8 +1008,8 @@
     const card = document.getElementById("f-open"), tiles = [...card.querySelectorAll(".tile")], note = card.querySelector(".fig-note");
     card.querySelector(".fig-src").textContent = src;
     const NOTE = {
-      AAPL: "Apple's three answers are close together: it turns nearly all of its profit into cash and returns most of that cash.",
-      DUK: y => `Duke's cash from operations is far above its profit, mostly because depreciation of ${V.DUK.dep} is a cost that takes no cash this year.`,
+      AAPL: "Apple's three answers are close together: its operations bring in a little more cash than its profit, and it returns most of that cash.",
+      DUK: y => `Duke's cash from operations is far above its profit, mostly because depreciation and amortization of ${V.DUK.dep} is a cost that takes no cash this year.`,
       VKTX: "Viking has no sales. The striped bars are negative: a loss, and cash used up by operations."
     };
     let firm = null, shown = -1;

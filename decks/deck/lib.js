@@ -334,10 +334,18 @@ const CF = (() => {
   // (liabilities, or the "other" slice) is taken as the difference, so what students see always adds.
   // Whole-number shares of total assets for one column that sum to the rounded total.
   function shares(items, A) {
-    // Each share is rounded as usual; any difference of a point goes to the largest slice, where it matters least.
+    // Each share is rounded as usual; a leftover point goes to the slice that was closest to rounding the other way,
+    // so no share shown is a full point from its true value.
     const raw = items.map(x => x[1] / A * 100), out = raw.map(Math.round);
+    let diff = Math.round(raw.reduce((a, c) => a + c, 0)) - out.reduce((a, c) => a + c, 0);
     // (never equity: its share is quoted on later slides)
-    out[raw.indexOf(Math.max(...raw.filter((v, i) => !items[i][3])))] += Math.round(raw.reduce((a, c) => a + c, 0)) - out.reduce((a, c) => a + c, 0);
+    const open = raw.map((v, i) => i).filter(i => !items[i][3]);
+    for (; diff && open.length; diff -= Math.sign(diff)) {
+      // how far each share is from the half-point where it would have rounded the other way
+      const gap = i => diff > 0 ? out[i] + 0.5 - raw[i] : raw[i] - (out[i] - 0.5);
+      const k = open.reduce((a, i) => gap(i) < gap(a) ? i : a);
+      out[k] += Math.sign(diff); open.splice(open.indexOf(k), 1);
+    }
     return out;
   }
   function rd(v) { const q = fmt.unit() === "$ millions" ? 1 : 100; return Math.round(v / q) * q; }
