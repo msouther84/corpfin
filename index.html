@@ -59,7 +59,7 @@
   .t h3 { font: 800 25px/1.15 var(--head); letter-spacing: -.015em; margin: 0 0 5px; }
   .t p { margin: 0; font-size: 16.5px; line-height: 1.5; color: var(--ink2); max-width: 38em; }
   /* Fixed slots, so the Chapter buttons line up down the page: slides | chapter | technology session. */
-  .t .act { display: grid; grid-template-columns: auto 120px 136px; gap: 10px; align-items: center; }
+  .t .act { display: grid; grid-template-columns: auto 120px 152px; gap: 10px; align-items: center; }
   .t .act .btn { justify-content: center; }
   .t .act a[href^="decks/"] { grid-column: 1; }
   .t .act .btn.read { grid-column: 2; }
@@ -69,8 +69,8 @@
   a.btn::after { content: "\2192"; transition: transform .25s; }
   a.btn:hover::after { transform: translateX(3px); }
   a.btn:hover, a.btn:focus-visible { border-color: var(--ink); outline: none; }
-  a.btn.read { background: var(--garnet); border-color: var(--garnet); color: #fff; }
-  a.btn.read:hover, a.btn.read:focus-visible { background: var(--garnet-deep); border-color: var(--garnet-deep); }
+  a.btn.read, a.btn[href$="-friday.html"] { background: var(--garnet); border-color: var(--garnet); color: #fff; }
+  a.btn.read:hover, a.btn.read:focus-visible, a.btn[href$="-friday.html"]:hover, a.btn[href$="-friday.html"]:focus-visible { background: var(--garnet-deep); border-color: var(--garnet-deep); }
   .btn.off { border-style: dashed; color: var(--ink2); font-weight: 600; }
 
   .colophon { max-width: 1184px; margin: 0 auto; padding: 34px 32px 70px; color: var(--ink2); font-size: 15.5px; line-height: 1.6; }
@@ -82,6 +82,7 @@
     .t { grid-template-columns: 54px 1fr; padding: 20px 20px 20px 26px; column-gap: 16px; }
     .t .no { font-size: 36px; align-self: start; padding-top: 2px; }
     .t .act { grid-column: 2; display: flex; flex-wrap: wrap; justify-content: flex-start; }
+    .t .act .btn.read { order: -1; }   /* Chapter comes first, so it lines up from topic to topic */
   }
   @media (max-width: 560px) {
     .hero.home { padding: 104px 20px 50px; }
@@ -140,7 +141,7 @@
       <div class="act">
         <a class="btn" href="decks/01-financial-statements.html">Slides</a>
         <a class="btn read" href="textbook/01-financial-statements.html">Chapter</a>
-        <a class="btn" href="textbook/01-financial-statements-friday.html">AI session</a>
+        <a class="btn" href="textbook/01-financial-statements-friday.html">AI Extension</a>
       </div>
     </li>
     <li class="t" data-topic="2" style="--c:var(--vktx)">
