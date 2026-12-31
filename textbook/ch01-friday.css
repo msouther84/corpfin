@@ -1,0 +1,55 @@
+/* Technology session 1 (the chapter written from the Topic 1 Friday deck): the three ways to reach a number,
+   a filing screenshot that moves to the part being read, and an AI exchange that builds as the reader scrolls. */
+:root { --k10: #0e9c8c; --chat: #5b5bd6; --agent: #e07a1a; --gold: #f8e7a8; }
+.c-k10 { --c: var(--k10); } .c-chat { --c: var(--chat); } .c-agent { --c: var(--agent); }
+.cast dd { font-size: 20px; }
+
+/* a page of the filing; the picture moves to the part each step is about (placed by decks/deck/friday.js) */
+.shot { position: relative; width: 100%; aspect-ratio: 1100 / 640; max-height: calc(100vh - 270px); overflow: hidden; background: #fff;
+  border: 1px solid var(--rule); border-radius: 10px; }
+.shot img { position: absolute; left: 0; top: 0; max-width: none; transform-origin: 0 0; transition: transform .9s cubic-bezier(.4, 0, .2, 1); }
+.shot .ring { box-sizing: border-box; position: absolute; left: 0; top: 0; width: 0; height: 0; border: 3px solid var(--garnet); border-radius: 5px;
+  box-shadow: 0 0 0 9999px rgba(27, 26, 31, .2); opacity: 0; pointer-events: none; transition: all .9s cubic-bezier(.4, 0, .2, 1); }
+.shot .ring.on { opacity: 1; }
+.shot .keep { position: absolute; left: 0; top: 0; height: 100%; width: 0; overflow: hidden; background: #fff; border-right: 2px dashed #8a8690;
+  opacity: 0; pointer-events: none; transition: width .9s cubic-bezier(.4, 0, .2, 1), opacity .5s; }
+.shot .keep.on { opacity: 1; }
+.where { font-family: var(--head); font-weight: 700; font-size: 14.5px; color: var(--ink); margin: 0 0 10px; }
+.where i { font-style: normal; color: var(--garnet); padding: 0 .35em; }
+
+/* an exchange with an AI tool */
+.chat { display: grid; gap: 12px; align-content: start; max-height: calc(100vh - 235px); overflow: auto; scrollbar-width: thin; padding: 2px; }
+.chat .me { justify-self: end; max-width: 90%; background: var(--soft); border-radius: 18px 18px 4px 18px; padding: 12px 16px; font-size: 15.5px; line-height: 1.5; }
+.chat .ai { background: #fff; border: 1.5px solid var(--rule); border-radius: 4px 18px 18px 18px; padding: 12px 16px 14px; font-size: 15.5px; line-height: 1.5;
+  opacity: 0; transition: opacity .6s ease; }
+.chat .ai.show { opacity: 1; }
+.chat .ai:not(.show) a { pointer-events: none; }
+.chat b.who { display: block; font-family: var(--head); font-size: 11.5px; letter-spacing: .13em; text-transform: uppercase; color: var(--ink2); margin-bottom: 4px; }
+.chat .ai b.who { color: var(--firm); }
+.chat p { margin: 0 0 .55em; } .chat p:last-child { margin-bottom: 0; }
+.chat [data-hl] { border-radius: 4px; transition: background .45s, box-shadow .45s; }
+.chat [data-hl].hl { background: var(--gold); box-shadow: 0 0 0 3px var(--gold); }
+.chat u, .chat a { color: var(--is); text-decoration: underline; text-underline-offset: 2px; }
+.chat a:hover { text-decoration-thickness: 2px; }
+table.dtable { border-collapse: collapse; width: 100%; font-size: 14.5px; margin: 4px 0 10px; }
+table.dtable th { text-align: left; font-family: var(--head); font-size: 12.5px; color: var(--ink2); border-bottom: 1.5px solid var(--ink); padding: 4px 8px 5px 0; vertical-align: bottom; }
+table.dtable td { padding: 4px 8px 4px 0; border-bottom: 1px solid var(--rule); white-space: nowrap; }
+table.dtable td:first-child { white-space: normal; }
+table.dtable tr[data-hl].hl td { background: var(--gold); }
+
+/* two answers side by side */
+.agree { max-width: 860px; margin: 36px auto; padding: 0 24px; }
+.agree .card { background: var(--paper); border-radius: 22px; box-shadow: var(--shadow); padding: 24px 28px 20px; }
+.agree table { width: 100%; border-collapse: collapse; }
+.agree th { font-family: var(--head); font-size: 17px; text-align: right; padding: 0 0 4px 12px; vertical-align: bottom; }
+.agree th small { display: block; font-family: var(--body); font-weight: 400; font-size: 13.5px; color: var(--ink2); }
+.agree th:first-child, .agree td:first-child { text-align: left; padding-left: 0; }
+.agree thead tr { border-bottom: 2px solid var(--ink); }
+.agree td { text-align: right; padding: 12px 0 12px 12px; border-bottom: 1px solid var(--rule); font-family: var(--head); font-weight: 700; font-size: 22px; }
+.agree td:first-child { font-family: var(--body); font-weight: 500; font-size: 17px; }
+.agree td.chat-n { color: color-mix(in srgb, var(--chat) 80%, #000); } .agree td.k10-n { color: color-mix(in srgb, var(--k10) 75%, #000); }
+.agree .verdict { margin: 16px 0 0; font-size: 17.5px; line-height: 1.5; }
+.agree .verdict b { color: var(--garnet); }
+.nums li i { font-style: italic; }
+@media (max-width: 960px) { .chat { max-height: 46vh; } .shot { max-height: 40vh; } }
+@media (prefers-reduced-motion: reduce) { .shot img, .shot .ring, .shot .keep { transition: none; } }

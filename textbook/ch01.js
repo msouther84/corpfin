@@ -482,7 +482,7 @@ const Ch01 = (() => {
     {
       const series = [["net_income", "Net income", "#2a73b5"], ["cfo", "Cash from operations", "#b3203a"], ["fcf", "Free cash flow", "#c98a1b"]];
       fig("pc", ctx, [["AAPL", 1], ["AAPL", 2], ["AAPL", 3], ["DUK", 3], ["VKTX", 3]], (t, k, {card, note}) => {
-        const svg = card.querySelector("svg"), W = 620, H = 380, m = {l: 50, r: 8, t: 46, b: 34}, f = data.firms[t], yrs = five(f);
+        const svg = card.querySelector("svg"), W = 620, H = 380, m = {l: 50, r: 8, t: 58, b: 34}, f = data.firms[t], yrs = five(f);
         const all = yrs.flatMap(r => [r.net_income, r.cfo, r.fcf]), ticks = niceTicks(Math.min(0, ...all), Math.max(0, ...all), 5);
         const y = scale(ticks[0], ticks[ticks.length - 1], H - m.b, m.t), band = (W - m.l - m.r) / yrs.length, bw = band * 0.26;
         series.forEach(([key, name, color], i) => {
@@ -494,7 +494,7 @@ const Ch01 = (() => {
           set(keyed(g, "l" + tk, "line", {class: "grid"}), {x1: m.l, x2: W - m.r, y1: y(tk), y2: y(tk)});
           set(keyed(g, "t" + tk, "text", {class: "axis", "text-anchor": "end"}), {x: m.l - 6, y: y(tk) + 4, text: fmt.tick(tk)}); });
         prune(g, keep);
-        set(keyed(svg, "unit", "text", {class: "axis"}), {x: 0, y: 38, text: fmt.unit()});
+        set(keyed(svg, "unit", "text", {class: "axis"}), {x: 0, y: 37, text: fmt.unit()});
         const bars = keyed(svg, "bars", "g"), kb = new Set();
         yrs.forEach((r, i) => {
           series.forEach(([key, , color], j) => {

@@ -5,15 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>1. Financial Statements | Applications in Corporate Finance</title>
 <link rel="stylesheet" href="../decks/deck/fonts.css">
-<link rel="stylesheet" href="book.css?v=6">
+<link rel="stylesheet" href="book.css?v=7">
 </head>
 <body>
 
 <header class="topbar">
   <span class="mark"></span>
-  <a class="book" href="index.html" style="color:inherit;text-decoration:none">Applications in Corporate Finance</a>
+  <a class="book" href="index.html" title="Textbook contents">Applications in Corporate Finance</a>
   <span class="chap">Chapter 1 · Financial Statements</span>
   <span class="where"></span>
+  <a class="home" href="../index.html">Course home</a>
   <span class="progress"></span>
 </header>
 
@@ -34,7 +35,7 @@
 <!-- ============================ opening ============================ -->
 <section class="hero" id="top" data-title="">
   <div class="hero-in">
-    <p class="eyebrow">Applications in Corporate Finance: An Interactive, Technology-Driven Approach · <b>Chapter 1</b></p>
+    <p class="eyebrow"><a href="index.html">Applications in Corporate Finance: An Interactive, Technology-Driven Approach</a> · <b>Chapter 1</b></p>
     <h1>Financial<br>Statements</h1>
     <p class="sub">What a company owns, what it earned, and where the cash went.</p>
     <p class="cast-h">Three companies carry this chapter</p>
@@ -163,7 +164,7 @@
     <h2>A snapshot, and the time between snapshots</h2>
   </div>
   <div class="prose">
-    <p class="lead reveal">The three statements are not three separate reports. They are one account of the company, told in two ways: where it stands on a given day, and what happened to move it there.</p>
+    <p class="lead reveal">The three statements are one account of the company, told in two ways: where it stands on a given day, and what happened to move it there.</p>
     <p class="reveal">The balance sheet is a photograph. It lists what the company owned and owed at the close of business on one date, and it says nothing about how things got that way. The income statement and the cash flow statement are the record of the year between two photographs. Put two balance sheets side by side and the other two statements explain the difference between them.</p>
   </div>
 
@@ -265,7 +266,7 @@
       <div class="steps">
         <div class="step" style="--c:var(--aapl)"><div>
           <p class="tag">The fiscal year</p>
-          <p>A company picks its own twelve months. Apple's fiscal year {{AAPL.fy}} ran from {{AAPL.fyStart}} to {{AAPL.fyEnd}}, so its year-end numbers include the holiday quarter at the start of the year, not the end.</p>
+          <p>A company picks its own twelve months. Apple's fiscal year {{AAPL.fy}} ran from {{AAPL.fyStart}} to {{AAPL.fyEnd}}, so its year-end numbers include the holiday quarter at the start of the year.</p>
           <p>The dashed lines mark the end of each quarter. Every one of them triggers a report.</p>
         </div></div>
         <div class="step" style="--c:var(--is)"><div>
@@ -635,7 +636,7 @@
   <div class="prose">
     <h3 class="reveal">What the notes add</h3>
     <p class="reveal">The income statement gives one number for sales and one for taxes. The notes break both apart, and the pieces are often more useful than the totals.</p>
-    <p class="reveal">Start with sales. Apple's revenue is one line on the statement, but the iPhone alone was {{AAPL.seg1Pct}}% of it and grew {{AAPL.seg1Gr}} in the year. Services were {{AAPL.seg2Pct}}% and grew {{AAPL.seg2Gr}}. If you had to forecast Apple's sales next year, you would forecast each line, not the total, because each line has its own customers and its own growth.</p>
+    <p class="reveal">Start with sales. Apple's revenue is one line on the statement, but the iPhone alone was {{AAPL.seg1Pct}}% of it and grew {{AAPL.seg1Gr}} in the year. Services were {{AAPL.seg2Pct}}% and grew {{AAPL.seg2Gr}}. If you had to forecast Apple's sales next year, you would forecast each line separately, because each line has its own customers and its own growth.</p>
   </div>
 
   <figure class="figure">
@@ -966,7 +967,7 @@
 
 <script src="../decks/deck/lib.js?v=116"></script>
 <script src="book.js?v=1"></script>
-<script src="ch01.js?v=8"></script>
+<script src="ch01.js?v=9"></script>
 <script>
 (async () => {
   const data = await CF.load();

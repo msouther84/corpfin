@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Technology Session 1. Getting a Company's Numbers with AI | Applications in Corporate Finance</title>
+<!-- Written from the Topic 1 Friday deck. The deck's Capital IQ slides are left out: that data is licensed and stays in class. -->
+<link rel="stylesheet" href="../decks/deck/fonts.css">
+<link rel="stylesheet" href="book.css?v=7">
+<link rel="stylesheet" href="ch01-friday.css?v=4">
+</head>
+<body>
+
+<header class="topbar">
+  <span class="mark"></span>
+  <a class="book" href="index.html" title="Textbook contents">Applications in Corporate Finance</a>
+  <span class="chap">Technology Session 1 · Getting a Company's Numbers with AI</span>
+  <span class="where"></span>
+  <a class="home" href="../index.html">Course home</a>
+  <span class="progress"></span>
+</header>
+
+<nav class="rail" aria-label="Sections">
+  <a href="#top"><i></i><span>Opening</span></a>
+  <a href="#s1"><i></i><span>T1.1 One question, three ways</span></a>
+  <a href="#s2"><i></i><span>T1.2 Reading the number in the 10-K</span></a>
+  <a href="#s3"><i></i><span>T1.3 Asking a chatbot</span></a>
+  <a href="#s4"><i></i><span>T1.4 Which one is the source</span></a>
+  <a href="#s5"><i></i><span>T1.5 From an answer to a tool</span></a>
+  <a href="#s6"><i></i><span>T1.6 Step 1: build the tool</span></a>
+  <a href="#s7"><i></i><span>T1.7 Step 2: set the rules</span></a>
+  <a href="#s8"><i></i><span>T1.8 Step 3: ask a question</span></a>
+</nav>
+
+<main>
+
+<!-- ============================ opening ============================ -->
+<section class="hero" id="top" data-title="">
+  <div class="hero-in">
+    <p class="eyebrow"><a href="index.html">Applications in Corporate Finance: An Interactive, Technology-Driven Approach</a> · <b>Technology Session 1</b></p>
+    <h1>Getting a<br>Company's Numbers<br>with AI</h1>
+    <p class="sub">A chatbot answers a question about a company in seconds, and a coding agent builds a tool that answers it every time.</p>
+    <p class="cast-h">Three ways to reach one number</p>
+    <div class="cast">
+      <article style="--c:var(--k10)">
+        <h3>The 10-K</h3><p class="kind">The company's own annual report</p>
+        <p>Filed with the SEC and open to anyone. Every other tool copies from it, so it settles every disagreement.</p>
+        <dl><dt>Apple's net sales</dt><dd>{{AAPL.revB}}</dd><dt>Year ended</dt><dd>{{AAPL.fyShort}}</dd></dl>
+      </article>
+      <article style="--c:var(--chat)">
+        <h3>A chatbot</h3><p class="kind">ChatGPT</p>
+        <p>Takes a question in plain words, can search the web, and writes an answer. A wrong answer looks the same as a right one.</p>
+        <dl><dt>Time to answer</dt><dd>16 seconds</dd><dt>Leaves behind</dt><dd>An answer</dd></dl>
+      </article>
+      <article style="--c:var(--agent)">
+        <h3>A coding agent</h3><p class="kind">Codex</p>
+        <p>Works in a folder on your computer. It writes a program, runs it, and leaves the program behind for next time.</p>
+        <dl><dt>Time to build</dt><dd>9 minutes</dd><dt>Leaves behind</dt><dd>A tool</dd></dl>
+      </article>
+    </div>
+    <p class="scrollcue"><i></i>Scroll to begin</p>
+  </div>
+</section>
+
+<!-- ============================ T1.1 ============================ -->
+<section id="s1" data-title="T1.1 One question, three ways">
+  <div class="sec-head reveal">
+    <p class="sec-no">Section T1.1</p>
+    <h2>One question, three ways to answer it</h2>
+  </div>
+  <div class="prose">
+    <p class="lead reveal">What were Apple's revenue, net income and total assets last year?</p>
+    <p class="reveal">Chapter 1 explained what those three numbers mean. This session is about how you get them. That sounds like the easy part, and with the tools now available it is fast. It is also where a careless analyst goes wrong without noticing, because a number for the wrong year or in the wrong units looks exactly like the right one.</p>
+    <p class="reveal">You will answer the question three ways. First you will read the numbers yourself in <span class="co c-k10">Apple's 10-K</span>, the annual report the company files with the Securities and Exchange Commission. Then you will ask <span class="co c-chat">a chatbot</span>. Then you will have <span class="co c-agent">a coding agent</span> build a small program that looks the numbers up for any company. The three answers should agree: revenue of {{AAPL.rev}}, net income of {{AAPL.ni}} and total assets of {{AAPL.ta}} for the fiscal year that ended {{AAPL.fyEnd}}.</p>
+    <p class="reveal">Only one of the three is a source. The 10-K is the company's own statement, signed by its officers, and its financial statements are audited. The chatbot and the program both copy from it, directly or at second hand. So the order of this session is deliberate: learn to read the number in the filing first, because that is the skill you will use to check everything the faster tools hand you.</p>
+  </div>
+</section>
+
+<!-- ============================ T1.2 ============================ -->
+<section id="s2" data-title="T1.2 Reading the number in the 10-K">
+  <div class="sec-head reveal">
+    <p class="sec-no">Section T1.2</p>
+    <h2>Read three things before you read the number</h2>
+  </div>
+  <div class="prose">
+    <p class="lead reveal">A figure in a 10-K means nothing until you know what the company calls the line, which period the column covers, and what units the table is in.</p>
+    <p class="reveal">Every 10-K is free on EDGAR, the SEC's filing website, as <a href="01-financial-statements.html#s13">Section 1.3</a> described. Search for the company by name or by its ticker, narrow its list of filings to the form type 10-K, and open the most recent one. The financial statements are in Item 8, well into the document, after the description of the business and management's discussion of the year.</p>
+    <p class="reveal">Below is the income statement from Apple's 10-K for fiscal {{AAPL.fy}}, as it appears on the SEC's website. Scroll through it and find revenue the way you would in any filing.</p>
+  </div>
+
+  <div class="band">
+    <div class="scrolly" data-fig="shot">
+      <div class="sticky">
+        <div class="fig-card" style="--firm:var(--k10)">
+          <div class="fig-head"><span class="fig-q">Apple's 10-K: <b>the income statement</b></span></div>
+          <div class="shot" data-img="friday/aapl-10k-fy2026-income-statement.jpg" data-w="1100" data-h="640"
+               data-zones='[[735, 226, 62, 22, 28, 90], [680, 140, 96, 30], [292, 93, 516, 9], [735, 549, 62, 22, 8, 225]]'
+               data-alt="Apple's consolidated statements of operations, from its 10-K for fiscal 2026"></div>
+          <p class="fig-note">Where a dashed line appears, the columns between the row labels and the figure are skipped so both fit.</p>
+          <p class="fig-src">Source: Apple's annual report (Form 10-K) for fiscal 2026 on sec.gov.</p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step" style="--c:var(--k10)"><div>
+          <p class="tag">The page</p>
+          <p>This is the top of Apple's income statement. Apple titles it "Consolidated Statements of Operations." Other companies call theirs a statement of income or a statement of earnings. All of these are the income statement.</p>
+          <p>It has three columns of figures, one for each of the last three fiscal years.</p>
+        </div></div>
+        <div class="step" style="--c:var(--k10)"><div>
+          <p class="tag">First: the line</p>
+          <p>Revenue is the line "Total net sales," which reads {{AAPL.revN}}.</p>
+          <p>Apple does not use the word revenue here. Each company chooses its own line names, so the same thing appears as net sales, revenues or total revenue depending on the filing. When a tool reports "total revenue" for Apple, this is the line it should have read.</p>
+        </div></div>
+        <div class="step" style="--c:var(--k10)"><div>
+          <p class="tag">Second: the column</p>
+          <p>The figure sits under the year ended {{AAPL.fyEnd}}. Apple's fiscal year ends in late September.</p>
+          <p>A company's fiscal year is not always the calendar year, and two companies you compare may end their years in different months. The two columns to the right are the two years before.</p>
+        </div></div>
+        <div class="step" style="--c:var(--k10)"><div>
+          <p class="tag">Third: the units</p>
+          <p>The heading says "In millions," and names two exceptions: share counts are in thousands, and per-share amounts are in dollars. So {{AAPL.revN}} is {{AAPL.rev}}, which is {{AAPL.revB}}.</p>
+          <p>Apple reports in millions. Many other companies report in thousands. Misread the units and every dollar total you take from the table is off by a factor of a thousand.</p>
+        </div></div>
+        <div class="step" style="--c:var(--k10)"><div>
+          <p class="tag">The same three checks, again</p>
+          <p>Net income is the last line before earnings per share: {{AAPL.niN}}, in the same column and the same units, so {{AAPL.ni}}.</p>
+          <p>Total assets is on the balance sheet, two pages later in the filing, and reads {{AAPL.taN}}.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prose">
+    <p class="reveal">The line, the period and the units are what make a figure usable. Without them, {{AAPL.revN}} is only a string of digits. The rest of this session shows faster ways to get the number, and in each one the test of the answer is whether those three things arrive with it.</p>
+  </div>
+
+  <div class="quiz">
+    <div class="card">
+      <p class="k">Check yourself</p>
+      <p class="ask">A company's income statement is headed "(In thousands)" and its first line reads "Revenues 5,230,118." How much revenue did the company report?</p>
+      <div class="opts">
+        <button data-fb="No. That would be right if the table were in whole dollars. The heading says thousands, so the figure is 5,230,118 thousand dollars.">About $5.2 million</button>
+        <button data-ok data-fb="Right. 5,230,118 thousand dollars is $5,230 million, or about $5.2 billion. Reading the heading first is what keeps you from being off by a factor of a thousand.">About $5.2 billion</button>
+        <button data-fb="No. That would be right if the table were in millions, as Apple's is. This one is in thousands, so the figure is a thousand times smaller than that.">About $5.2 trillion</button>
+      </div>
+      <p class="fb"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ T1.3 ============================ -->
+<section id="s3" data-title="T1.3 Asking a chatbot">
+  <div class="sec-head reveal">
+    <p class="sec-no">Section T1.3</p>
+    <h2>A chatbot answers the same question in seconds</h2>
+  </div>
+  <div class="prose">
+    <p class="lead reveal">Reading the filing made you do the finding. A chatbot does the finding for you, and that is both its use and its risk.</p>
+    <p class="reveal">To read the number in the 10-K you had to know where the filing is, which statement to open and which line to look for. In return, you saw the period and the units with your own eyes. ChatGPT takes the question in plain words instead. Here it searches the web, reads what it finds and writes an answer. That is much faster. It also means the answer depends on what it happened to read, and nothing in the way the answer is written tells you whether it is right.</p>
+    <p class="reveal">So the question has to be asked in a way that makes the answer checkable. Here is the exchange.</p>
+  </div>
+
+  <div class="band">
+    <div class="scrolly" data-fig="chat">
+      <div class="sticky">
+        <div class="fig-card" style="--firm:var(--chat)">
+          <div class="fig-head"><span class="fig-q">Asking <b>ChatGPT</b></span></div>
+          <div class="chat">
+            <div class="me"><b class="who">You</b>What were Apple's total revenue, net income and total assets in its most recent fiscal year? Name the <span data-hl="0">fiscal year end date</span>. Answer in a table with four columns: the item, the amount, the <span data-hl="0">page</span> of the 10-K, and a <span data-hl="0">link</span> to the item in the filing.</div>
+            <div class="ai" data-from="1"><b class="who">ChatGPT · worked for 16 seconds</b>
+              <p>Apple's most recent fiscal year (FY 2026) ended <span data-hl="1,3">September 26, 2026</span>.</p>
+              <table class="dtable"><thead><tr><th>Item</th><th>Amount (USD millions)</th><th>10-K page</th><th>Link to item in filing</th></tr></thead><tbody>
+                <tr><td>Total revenue (net sales)</td><td>$478,834</td><td>32</td><td><a data-hl="2" href="https://s2.q4cdn.com/470004039/files/doc_earnings/2026/q4/filing/10K-Q4-2026-as-filed.pdf#page=35" target="_blank" rel="noopener">Consolidated Statements of Operations</a></td></tr>
+                <tr><td>Net income</td><td>$132,175</td><td>32</td><td><a data-hl="2" href="https://s2.q4cdn.com/470004039/files/doc_earnings/2026/q4/filing/10K-Q4-2026-as-filed.pdf#page=35" target="_blank" rel="noopener">Consolidated Statements of Operations</a></td></tr>
+                <tr><td>Total assets</td><td>$404,548</td><td>34</td><td><a data-hl="2" href="https://s2.q4cdn.com/470004039/files/doc_earnings/2026/q4/filing/10K-Q4-2026-as-filed.pdf#page=37" target="_blank" rel="noopener">Consolidated Balance Sheets</a></td></tr>
+              </tbody></table>
+              <p>Page numbers refer to the printed pages of Apple's 2026 Form 10-K, rather than the PDF viewer's page numbers.</p>
+            </div>
+          </div>
+          <p class="fig-note">A real exchange with ChatGPT, in a new conversation with web search on and no file uploaded. This is the whole answer.</p>
+          <p class="fig-src">Source: ChatGPT. The figures agree with Apple's 10-K for fiscal 2026.</p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step" style="--c:var(--chat)"><div>
+          <p class="tag">The prompt</p>
+          <p>The question asks for more than the three numbers. It asks ChatGPT to name the fiscal year end, and to give a page and a link for each figure.</p>
+          <p>A question that names what it wants gets an answer you can check. "What is Apple's revenue?" does not: the reply may be a number with no year and no way to trace it.</p>
+        </div></div>
+        <div class="step" style="--c:var(--chat)"><div>
+          <p class="tag">The answer</p>
+          <p>Sixteen seconds later ChatGPT names the year ended September 26, 2026 and gives three figures in millions of dollars.</p>
+          <p>These are the numbers you read in the filing: the line, the period and the units all match.</p>
+        </div></div>
+        <div class="step" style="--c:var(--chat)"><div>
+          <p class="tag">A link still has to be checked</p>
+          <p>Each link opens a copy of the 10-K on Apple's investor website at the page of that statement.</p>
+          <p>Until you have clicked the link and read the line, you have ChatGPT's word and nothing else. The link makes checking quick. It does not do the checking.</p>
+        </div></div>
+        <div class="step" style="--c:var(--chat)"><div>
+          <p class="tag">It searched the web to do this</p>
+          <p>Without a search, and without the filing uploaded, an AI tool answers from what it learned in training, which can be a year or more out of date.</p>
+          <p>This is why the prompt asked for the fiscal year end. An answer drawn from old training would usually show an earlier date, which you can check against the latest 10-K.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ T1.4 ============================ -->
+<section id="s4" data-title="T1.4 Which one is the source">
+  <div class="sec-head reveal">
+    <p class="sec-no">Section T1.4</p>
+    <h2>When the answers agree, you should still know which one is the source</h2>
+  </div>
+  <div class="prose">
+    <p class="reveal">Put the chatbot's answer beside what you read in the filing.</p>
+  </div>
+  <div class="agree reveal">
+    <div class="card">
+      <table>
+        <thead><tr><th>Apple, year ended {{AAPL.fyEnd}}<small>in millions of dollars</small></th><th>ChatGPT<small>Fast. Right this time. Still needs checking.</small></th><th>Apple's 10-K<small>The original source.</small></th></tr></thead>
+        <tbody>
+          <tr><td>Total net sales</td><td class="chat-n">478,834</td><td class="k10-n">{{AAPL.revN}}</td></tr>
+          <tr><td>Net income</td><td class="chat-n">132,175</td><td class="k10-n">{{AAPL.niN}}</td></tr>
+          <tr><td>Total assets</td><td class="chat-n">404,548</td><td class="k10-n">{{AAPL.taN}}</td></tr>
+        </tbody>
+      </table>
+      <p class="verdict">When the answers agree, use whichever is fastest. When they disagree, <b>the filing wins</b>, and the reason for the difference is usually worth knowing: a different year, different units, or a different definition of the line.</p>
+    </div>
+  </div>
+  <div class="prose">
+    <p class="reveal">The two columns match, so nothing was lost by asking the chatbot. That does not make the chatbot a source. If you put Apple's revenue in a report and someone asks where it came from, "the 10-K, in the statement of operations" is an answer. "ChatGPT" is not, because ChatGPT got it from somewhere and you would be asked the same question again.</p>
+    <p class="reveal">The habit to build is small. Take the fast answer, open the filing at the place the answer points to, and read the line, the column and the units. For three numbers that takes about a minute, and it is the minute that makes the answer yours.</p>
+  </div>
+
+  <div class="quiz">
+    <div class="card">
+      <p class="k">Check yourself</p>
+      <p class="ask">You ask a chatbot with web search turned off for Apple's latest annual revenue. It answers {{AAPL.revOld}}. The 10-K shows {{AAPL.rev}}. What most likely happened?</p>
+      <div class="opts">
+        <button data-fb="Unlikely. {{AAPL.revOldN}} is a real figure: it is Apple's total net sales for fiscal {{AAPL.fyOld}}, the third column of the income statement above. The chatbot did not make it up.">The chatbot made the number up</button>
+        <button data-fb="No. A units mistake would leave the answer off by a factor of a thousand. These two figures are both in millions and differ by much less than that.">The two are in different units</button>
+        <button data-ok data-fb="Right. {{AAPL.revOldN}} is Apple's total net sales for fiscal {{AAPL.fyOld}}. With no web search the chatbot answered from its training, which ended before the latest 10-K was filed. Asking it to name the fiscal year end would have shown this.">The chatbot answered for an earlier year</button>
+      </div>
+      <p class="fb"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ T1.5 ============================ -->
+<section id="s5" data-title="T1.5 From an answer to a tool">
+  <div class="sec-head reveal">
+    <p class="sec-no">Section T1.5</p>
+    <h2>A chatbot gives you an answer, and a coding agent builds you a tool</h2>
+  </div>
+  <div class="prose">
+    <p class="lead reveal">One answer about one company is where a chat window works well. The work in this course is rarely one answer about one company.</p>
+    <p class="reveal">In the chat window you ask, it answers, and you read. To get the same thing for another company you ask again, and nothing checks that the second answer was produced the same way as the first. It may have read a different website, picked a different year or reported in different units. Across fourteen companies and several years, checking each answer by hand costs more time than the chatbot saved.</p>
+    <p class="reveal">A <dfn tabindex="0" data-def="An AI tool that works inside a folder on your computer. It writes programs, runs them, reads the results and keeps the files, instead of only replying in a chat window.">coding agent</dfn> works differently. Codex, from OpenAI, works in a folder on your computer. It writes a program, runs it and leaves the files behind. Claude Code, from Anthropic, does the same job. The program does the lookup the same way every time, so once you have checked how it works you do not have to wonder how each new answer was produced.</p>
+    <p class="reveal">You do not write the code. You say what you want in plain words and you check what comes back. Before the first request, the agent needs a place to work.</p>
+  </div>
+  <div class="quad">
+    <article class="reveal" style="--c:var(--agent);--i:0"><p class="n">First</p><h4>Make an empty folder</h4><p>In Documents, make a new folder and name it company-file. It starts with nothing in it. One folder holds one project.</p></article>
+    <article class="reveal" style="--c:var(--agent);--i:1"><p class="n">Second</p><h4>Open it in Codex</h4><p>In the Codex app, choose Add new project and pick that folder. Codex now works in that folder. At its standard setting it changes files only inside the folder, unless you approve a change somewhere else.</p></article>
+    <article class="reveal" style="--c:var(--agent);--i:2"><p class="n">Third</p><h4>Everything is kept there</h4><p>The programs Codex writes, the Excel files they produce and the rules you give it are all files in that folder. Open it in File Explorer or Finder and you can see them.</p></article>
+    <article class="reveal" style="--c:var(--garnet);--i:3"><p class="n">Why it matters</p><h4>The work accumulates</h4><p>A chat leaves you an answer. The folder keeps the tool, its rules and its results, so each session builds on the last. Use the same folder all semester.</p></article>
+  </div>
+  <div class="prose">
+    <p class="reveal">From here on, when a prompt says "this folder," it means that one. The next three sections work with Codex in three steps: build a tool and get the same three Apple numbers from it, set the rules, then ask a new question.</p>
+  </div>
+</section>
+
+<!-- ============================ T1.6 ============================ -->
+<section id="s6" data-title="T1.6 Step 1: build the tool">
+  <div class="sec-head reveal">
+    <p class="sec-no">Section T1.6</p>
+    <h2>Step 1: ask for a tool, then ask what it checked</h2>
+  </div>
+  <div class="prose">
+    <p class="lead reveal">The first request describes the tool in plain words and asks for what you read in the filing: the period, the units, and a link to the line the number came from.</p>
+  </div>
+
+  <div class="band">
+    <div class="scrolly" data-fig="chat">
+      <div class="sticky">
+        <div class="fig-card" style="--firm:var(--agent)">
+          <div class="fig-head"><span class="fig-q">Asking <b>Codex</b> to build a tool</span></div>
+          <div class="chat">
+            <div class="me"><b class="who">You</b>Build a tool in this folder. Given a stock ticker and the name of a data point, such as total revenue, research and development expense or long-term debt, it should find that figure for the company's most recent fiscal year in the company's SEC filings, using the SEC's EDGAR data, and write it to an Excel file. It should work for any figure a company reports in its financial statements. For each number include <span data-hl="0">the fiscal year end date, the units, and a link</span> that opens the filing at the place where the number appears, not just at the top of the document. Then run it for Apple (AAPL) and show me total revenue, net income and total assets.</div>
+            <div class="ai" data-from="1"><b class="who">Codex, GPT-6.2 Sol · worked for 9 minutes</b>
+              <p>Built the EDGAR lookup tool and ran it for Apple's fiscal year ended <span data-hl="1">September 26, 2026</span>. <span data-hl="4">I verified</span> that each Excel link opens the filing at the reported number.</p>
+              <table class="dtable"><thead><tr><th>Figure</th><th>Value (USD)</th><th>SEC filing</th></tr></thead><tbody>
+                <tr><td>Total revenue</td><td><span data-hl="1">478,834,000,000</span></td><td><a data-hl="3" href="https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#f-76" target="_blank" rel="noopener">Total net sales</a></td></tr>
+                <tr><td>Net income</td><td>132,175,000,000</td><td><a data-hl="3" href="https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#f-112" target="_blank" rel="noopener">Net income</a></td></tr>
+                <tr><td>Total assets</td><td>404,548,000,000</td><td><a data-hl="3" href="https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#f-181" target="_blank" rel="noopener">Total assets</a></td></tr>
+              </tbody></table>
+              <p>Some <span data-hl="2">untagged figures</span> and older filings still require manual lookup.</p>
+            </div>
+          </div>
+          <p class="fig-note">A real exchange in Codex, in an empty folder. The prompt also said where to read the contact address the SEC asks for. The answer is shortened.</p>
+          <p class="fig-src">Source: Codex. The figures agree with Apple's 10-K for fiscal 2026.</p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step" style="--c:var(--agent)"><div>
+          <p class="tag">The prompt</p>
+          <p>The request says what the tool takes in (a ticker and the name of a figure), where it should look (the SEC's own data) and what it should write out (an Excel file).</p>
+          <p>The marked words ask for a date, units and a link with every number. The date and the units are two of the three things Section T1.2 had you read in the filing. The link takes you to the third, the line.</p>
+        </div></div>
+        <div class="step" style="--c:var(--agent)"><div>
+          <p class="tag">The answer</p>
+          <p>Nine minutes later Codex reports that it built the tool and ran it for Apple's year ended September 26, 2026.</p>
+          <p>The amounts are in whole dollars: 478,834,000,000 is the 10-K's {{AAPL.revN}} million. The number is right, but nobody asked for whole dollars. Step 2 deals with that.</p>
+        </div></div>
+        <div class="step" style="--c:var(--agent)"><div>
+          <p class="tag">The folder now holds a tool</p>
+          <p>A tool is a program: code that Codex wrote and the computer runs. The folder that was empty now holds the program, a short guide and an Excel file with Apple's three numbers.</p>
+          <p>Codex names two limits. The first is untagged figures. When a company files its 10-K it labels each figure in its statements with a tag that a computer can read, usually a standard one, and the SEC publishes the tagged figures as data. The tool reads that data, so a figure with no tag, or with a tag the company made up for itself, may have to be looked up by hand. The second is older filings. Companies began tagging between 2009 and 2011, so filings from before then have no tags at all.</p>
+        </div></div>
+        <div class="step" style="--c:var(--agent)"><div>
+          <p class="tag">Each link opens the filing at the number</p>
+          <p>The same links are in the Excel file. Click the first and the browser opens Apple's 10-K on the SEC's website with the "Total net sales" line at the top of the window, the line you read in Section T1.2.</p>
+          <p>The link opens the income statement directly, in a document that runs to dozens of pages.</p>
+        </div></div>
+        <div class="step" style="--c:var(--agent)"><div>
+          <p class="tag">Codex writes "I verified"</p>
+          <p>That is in the first lines of its answer. Codex reports having checked its own work.</p>
+          <p>A report that work was checked is worth as much as what the check covered. So the next request asks.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prose">
+    <p class="reveal">Programmers have a standard way to check a program, called a <dfn tabindex="0" data-def="A check written as code. It states something that must be true, the computer runs it, and the result is pass or fail.">test</dfn>. A test states something that must be true, the computer runs it, and the result is pass or fail. A set of tests kept in the folder is a test suite, and it can be run again after every change. You do not need to write tests. You do need to ask what they are.</p>
+  </div>
+
+  <div class="band">
+    <div class="scrolly" data-fig="chat">
+      <div class="sticky">
+        <div class="fig-card" style="--firm:var(--agent)">
+          <div class="fig-head"><span class="fig-q">Asking <b>Codex</b> what it tested</span></div>
+          <div class="chat">
+            <div class="me"><b class="who">You</b>What tests did you write for the tool? List them in a table that says in plain words what each one checks, then run them and show me the result.</div>
+            <div class="ai" data-from="1"><b class="who">Codex, GPT-6.2 Sol · worked for about 1 minute</b>
+              <p>The EDGAR tool has two built-in workbook checks. I ran both as part of a live Apple 10-K export, plus four command-line checks. <span data-hl="1">All six passed.</span> There's <span data-hl="2">no separate test suite</span> in the workspace.</p>
+              <p><b>Workbook values (built in).</b> Reopens the exported Excel file and checks that every data cell <span data-hl="3">matches what the tool wrote</span>.</p>
+              <p><b>Filing links (built in).</b> Checks that each source cell in the saved workbook <span data-hl="3">points to the intended location</span> in the SEC filing.</p>
+              <p><b>Unknown figure.</b> Requests one valid figure and one unknown figure. Checks that the tool <span data-hl="3">reports the unknown figure</span> and leaves no partial workbook.</p>
+            </div>
+          </div>
+          <p class="fig-note">A real exchange in Codex, in a new session in the same folder. Codex answered with a table of six rows. Three are shown, set as a list.</p>
+          <p class="fig-src">Source: Codex.</p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step" style="--c:var(--agent)"><div>
+          <p class="tag">The prompt</p>
+          <p>The request asks for three things: the list of tests, what each one checks in plain words, and the result of running them now.</p>
+          <p>"In plain words" matters. You are going to judge whether the checks are the right ones, and you cannot do that from code.</p>
+        </div></div>
+        <div class="step" style="--c:var(--agent)"><div>
+          <p class="tag">The answer</p>
+          <p>Codex ran six checks and all six passed. It also says, without being pressed, that the folder holds no separate test suite.</p>
+        </div></div>
+        <div class="step" style="--c:var(--agent)"><div>
+          <p class="tag">Codex checked, but kept no test suite</p>
+          <p>Two checks are built into the tool and run each time it writes an Excel file. The other four Codex ran once, just now.</p>
+          <p>The two built-in checks would catch a wrong cell or a broken link. Nothing in the folder would repeat the other four after a later change to the tool. If you rely on the tool all semester, asking Codex to keep its tests as a suite is a reasonable next request.</p>
+        </div></div>
+        <div class="step" style="--c:var(--garnet)"><div>
+          <p class="tag">What the checks do not cover</p>
+          <p>Read what each check says. They confirm that the Excel file holds what the tool wrote, that the links point where the tool intended, and that an unknown figure is reported and not invented.</p>
+          <p>They check that the tool works, not that its answers are right. A tool can pass all six and still report the wrong year's revenue. None of them says that Apple's revenue is {{AAPL.revN}}. You checked that against the 10-K, and that stays your job.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="quiz">
+    <div class="card">
+      <p class="k">Check yourself</p>
+      <p class="ask">Codex reports that all six of its checks passed. What does that tell you?</p>
+      <div class="opts">
+        <button data-fb="No. None of the six checks compares the tool's figure with the 10-K. They test whether the tool does what it was built to do, and a tool built to read the wrong line would still pass.">The figure is correct</button>
+        <button data-ok data-fb="Right. The checks show that the Excel file matches what the tool wrote and that each link points where the tool meant it to. Whether that is the right line, for the right year, in the right units is something only a reading of the 10-K settles.">The tool passed its own checks, and the figure still has to be read against the 10-K</button>
+        <button data-fb="No. Passing checks are worth something: they show the tool wrote the file it meant to write and reported an unknown figure instead of inventing one. They are not a check of the number itself.">Nothing at all</button>
+      </div>
+      <p class="fb"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ T1.7 ============================ -->
+<section id="s7" data-title="T1.7 Step 2: set the rules">
+  <div class="sec-head reveal">
+    <p class="sec-no">Section T1.7</p>
+    <h2>Step 2: the tool is built once, and standing rules say how every later answer is reported</h2>
+  </div>
+  <div class="prose">
+    <p class="lead reveal">Step 1 is done once. What it left unsettled would come up again with every question you ask.</p>
+    <p class="reveal">Codex answered in whole dollars. Apple's 10-K is in millions, and many 10-Ks are in thousands. Nothing yet says which you want, what the tool should do when a figure is missing, or what an answer should look like. You could say so in each request, and you would forget.</p>
+    <p class="reveal">You also cannot say it once and expect it to be remembered, because at its standard settings Codex does not remember. Each new session starts fresh. What you said in the last conversation is gone, and only the files in the folder carry over. Codex has a memory setting, but it is off unless you turn it on.</p>
+    <p class="reveal">So the rules go in a file. Codex reads a file named AGENTS.md at the start of every session in this folder. Open Codex in an unrelated folder and these rules do not apply. Claude Code reads its rules from a file named CLAUDE.md. Here are four rules for the file, each written to prevent a particular mistake.</p>
+  </div>
+  <ol class="nums" style="--c:var(--agent)">
+    <li class="reveal"><b>A date, units and a link.</b> <i>Every number carries its fiscal year end date, its units and a link to the place in the filing it came from.</i> A number without these cannot be checked.</li>
+    <li class="reveal"><b>Always in millions.</b> <i>Report every dollar amount in millions of dollars, whatever units the filing itself uses.</i> Apple's 10-K is in millions and many others are in thousands. One unit for every company keeps a comparison from being off by a factor of a thousand.</li>
+    <li class="reveal"><b>A blank stays blank.</b> <i>If a figure is missing from the SEC data, leave it blank and say why. Never fill in a zero or an estimate.</i> A missing value is not a zero. A company with no reported research spending and a company whose research spending the tool failed to find are different cases, and a zero hides the difference.</li>
+    <li class="reveal"><b>Use the tool, answer in a table.</b> <i>When I ask for a figure from a company's filings, get it with the tool in this folder, and answer with a table: item, amount, units, fiscal year end, link.</i> Without this rule, Codex may search the web the way a chatbot does.</li>
+  </ol>
+  <div class="prose">
+    <p class="reveal">Rules 1 to 3 say what is true of every answer. Rule 4 is a different kind: it says how to do one job. It belongs in this file for now, and a later session moves it out of the file into a skill.</p>
+    <p class="reveal">The tool was built before these rules existed, so the request that creates the file also asks Codex to bring the tool into line with them.</p>
+  </div>
+
+  <div class="band">
+    <div class="scrolly" data-fig="chat">
+      <div class="sticky">
+        <div class="fig-card" style="--firm:var(--agent)">
+          <div class="fig-head"><span class="fig-q">Asking <b>Codex</b> to write the rules down</span></div>
+          <div class="chat">
+            <div class="me"><b class="who">You</b><span data-hl="0">Create a file named AGENTS.md</span> in this folder with these four rules for all work here. [The four rules above, word for word.] The tool was built before these rules existed. <span data-hl="0">Check it against each rule</span>, change it wherever it breaks one, and tell me what you changed. Then run it again for Apple and show me the same three numbers.</div>
+            <div class="ai" data-from="1"><b class="who">Codex, GPT-6.2 Sol · worked for about 6 minutes</b>
+              <p><span data-hl="1">Created AGENTS.md</span> with all four rules. I updated the filing tool to put the <span data-hl="2">fiscal year end, units, and exact filing link</span> on every result row. Dollar amounts now appear <span data-hl="2">in millions</span>. Missing or ambiguous figures <span data-hl="2">leave the amount blank</span> and include an explanation. The console now uses the requested <span data-hl="2">five-column table</span>.</p>
+              <table class="dtable"><thead><tr><th>Item</th><th>Amount</th><th>Units</th><th>Fiscal year end</th><th>Link</th></tr></thead><tbody>
+                <tr><td>Total revenue</td><td><span data-hl="3">478,834</span></td><td><span data-hl="3">USD millions</span></td><td>2026-09-26</td><td><a href="https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#f-76" target="_blank" rel="noopener">Total net sales</a></td></tr>
+                <tr><td>Net income</td><td>132,175</td><td>USD millions</td><td>2026-09-26</td><td><a href="https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#f-112" target="_blank" rel="noopener">Net income</a></td></tr>
+                <tr><td>Total assets</td><td>404,548</td><td>USD millions</td><td>2026-09-26</td><td><a href="https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#f-181" target="_blank" rel="noopener">Total assets</a></td></tr>
+              </tbody></table>
+            </div>
+          </div>
+          <p class="fig-note">A real exchange in Codex, in a new session in the same folder. The prompt gave the four rules in full where the brackets are. The answer is shortened.</p>
+          <p class="fig-src">Source: Codex. The figures agree with Apple's 10-K for fiscal 2026.</p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step" style="--c:var(--agent)"><div>
+          <p class="tag">The prompt asks for two things</p>
+          <p>First, write the four rules into the file. Second, check the tool against each rule, change it wherever it breaks one, and say what changed.</p>
+          <p>The second part is easy to leave out. A rule written down today does nothing to a program written yesterday unless someone goes back and changes the program.</p>
+        </div></div>
+        <div class="step" style="--c:var(--agent)"><div>
+          <p class="tag">AGENTS.md holds this folder's standing rules</p>
+          <p>Codex will read the file at the start of every session in this folder, so you state a rule once.</p>
+          <p>Open the file yourself. Codex reworded the rules slightly when it wrote them down, and from now on it will follow the file as written.</p>
+        </div></div>
+        <div class="step" style="--c:var(--agent)"><div>
+          <p class="tag">Codex lists what it changed</p>
+          <p>Each sentence of its report answers one rule: a date, units and a link on every row, amounts in millions, a blank with an explanation where a figure is missing, and the five-column table.</p>
+        </div></div>
+        <div class="step" style="--c:var(--agent)"><div>
+          <p class="tag">Rule 2 settles the units</p>
+          <p>The first build answered 478,834,000,000 in whole dollars. The same request now comes back as 478,834 in millions, the figure as Apple's 10-K prints it.</p>
+          <p>Every other company will come back in millions too, whether its 10-K is in millions like Apple's or in thousands.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ T1.8 ============================ -->
+<section id="s8" data-title="T1.8 Step 3: ask a question">
+  <div class="sec-head reveal">
+    <p class="sec-no">Section T1.8</p>
+    <h2>Step 3: a plain question in a new session gets five years of one figure, each with its own link</h2>
+  </div>
+  <div class="prose">
+    <p class="lead reveal">With the tool built and the rules in the file, asking Codex a question looks just like asking a chatbot. What happens behind the question is different.</p>
+  </div>
+
+  <div class="band">
+    <div class="scrolly" data-fig="chat">
+      <div class="sticky">
+        <div class="fig-card" style="--firm:var(--agent)">
+          <div class="fig-head"><span class="fig-q">Asking <b>Codex</b> a question</span></div>
+          <div class="chat">
+            <div class="me"><b class="who">You</b>What did Apple spend on research and development in each of its last five fiscal years?</div>
+            <div class="ai" data-from="1"><b class="who">Codex, GPT-6.2 Sol · worked for about 1 minute</b>
+              <p>Apple reported the following research and development expenses in its consolidated statements of operations.</p>
+              <table class="dtable"><thead><tr><th>Item</th><th>Amount</th><th>Units</th><th>Fiscal year end</th><th>Link</th></tr></thead><tbody>
+                <tr data-hl="3"><td>Research and development expense</td><td>45,765</td><td>USD millions</td><td>September 26, 2026</td><td><a data-hl="2" href="https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm#f-91" target="_blank" rel="noopener">2026 Form 10-K</a></td></tr>
+                <tr><td>Research and development expense</td><td>34,550</td><td>USD millions</td><td>September 27, 2025</td><td><a data-hl="2" href="https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm#f-93" target="_blank" rel="noopener">2025 Form 10-K</a></td></tr>
+                <tr><td>Research and development expense</td><td>31,370</td><td>USD millions</td><td>September 28, 2024</td><td><a data-hl="2" href="https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm#f-81" target="_blank" rel="noopener">2024 Form 10-K</a></td></tr>
+                <tr><td>Research and development expense</td><td>29,915</td><td>USD millions</td><td>September 30, 2023</td><td><a data-hl="2" href="https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm#f-84" target="_blank" rel="noopener">2023 Form 10-K</a></td></tr>
+                <tr><td>Research and development expense</td><td>26,251</td><td>USD millions</td><td>September 24, 2022</td><td><a data-hl="2" href="https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm#id3VybDovL2RvY3MudjEvZG9jOmVmNWVmYjdhNzI4ZDQyODViNmI0YWYxZTg4MDEwMWJjL3NlYzplZjVlZmI3YTcyOGQ0Mjg1YjZiNGFmMWU4ODAxMDFiY183OS9mcmFnOjY3NTM0Njk2MWQzYzQxNmZiODNmZTBiZTA3MmRhYmY4L3RhYmxlOjEzNGVlMTQ2MzlkNzQwNDBiYTNkZTU3ZGNmMGQ4ODI2L3RhYmxlcmFuZ2U6MTM0ZWUxNDYzOWQ3NDA0MGJhM2RlNTdkY2YwZDg4MjZfMTQtMS0xLTEtNjc1MDU_88caff82-2116-4476-9405-63f0f8e88c75" target="_blank" rel="noopener">2022 Form 10-K</a></td></tr>
+              </tbody></table>
+            </div>
+          </div>
+          <p class="fig-note">A real exchange in Codex, in a new session in the same folder. This is the whole answer.</p>
+          <p class="fig-src">Source: Codex. The figures agree with Apple's 10-Ks for fiscal 2022 to 2026.</p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step" style="--c:var(--agent)"><div>
+          <p class="tag">Nothing in the question mentions the tool</p>
+          <p>You asked the way you would ask a chatbot. The question does not mention the tool, the units or the table.</p>
+        </div></div>
+        <div class="step" style="--c:var(--agent)"><div>
+          <p class="tag">The rules did the rest</p>
+          <p>Codex read AGENTS.md when the session opened. Rule 4 told it to run the tool and answer with this table. Rule 2 put every amount in millions. Rule 1 put a date and a link on every row.</p>
+        </div></div>
+        <div class="step" style="--c:var(--agent)"><div>
+          <p class="tag">Five years came from five filings</p>
+          <p>Each year's figure is taken from that year's own 10-K, and each link opens that filing at the number. Codex did not have to change the tool to do it.</p>
+        </div></div>
+        <div class="step" style="--c:var(--garnet)"><div>
+          <p class="tag">Every row can be checked with one click</p>
+          <p>The answer is only as good as that check. Open the link in the first row.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prose">
+    <p class="reveal">The link in the first row opens Apple's 10-K for fiscal {{AAPL.fy}} at one line of the income statement. It is the page you read in Section T1.2, a few lines further down.</p>
+  </div>
+
+  <div class="band">
+    <div class="scrolly" data-fig="shot">
+      <div class="sticky">
+        <div class="fig-card" style="--firm:var(--k10)">
+          <p class="where">Codex's answer<i>&#9656;</i>First row<i>&#9656;</i>10-K link</p>
+          <div class="shot" data-img="friday/aapl-10k-fy2026-income-statement.jpg" data-w="1100" data-h="640"
+               data-zones='[[741, 396, 56, 22, 28, 160], [680, 140, 96, 30], [741, 396, 350, 22, 28, 160]]'
+               data-alt="Apple's consolidated statements of operations, from its 10-K for fiscal 2026"></div>
+          <p class="fig-note">The browser puts the line at the top of the window. This picture is scrolled up to show the headings.</p>
+          <p class="fig-src">Source: Apple's annual report (Form 10-K) for fiscal 2026 on sec.gov.</p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step" style="--c:var(--k10)"><div>
+          <p class="tag">Checking the answer</p>
+          <p>This is where the link lands: Apple's income statement, under operating expenses.</p>
+        </div></div>
+        <div class="step" style="--c:var(--k10)"><div>
+          <p class="tag">The line</p>
+          <p>Research and development, {{AAPL.rndN}}. This is the amount in the first row of Codex's table, in millions.</p>
+        </div></div>
+        <div class="step" style="--c:var(--k10)"><div>
+          <p class="tag">The column</p>
+          <p>The year ended {{AAPL.fyEnd}}, the fiscal year end in the same row of the table.</p>
+        </div></div>
+        <div class="step" style="--c:var(--k10)"><div>
+          <p class="tag">Two more rows, for free</p>
+          <p>On the same line, the two columns to the right read {{AAPL.rnd1N}} and {{AAPL.rnd2N}}. Those are the second and third rows of Codex's table.</p>
+          <p>The last two years are not on this page. Their links open the 2023 and 2022 10-Ks, and the check is the same.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prose">
+    <p class="reveal">Compare where this session started with where it ends. The first answer cost a careful reading of two pages of one filing. The last one cost a sentence, and it came back with five years of figures, in one unit, each tied to the line it came from. The reading did not go away. It moved to the end, where one click per row confirms what the tool reports. The tools changed how long the work takes. They did not change which document is the source.</p>
+    <h3>Your turn</h3>
+    <p class="reveal">Do the same three things with your assigned company.</p>
+  </div>
+  <ol class="nums">
+    <li class="reveal" style="--c:var(--k10)"><b>Read the filing.</b> Find your company's latest 10-K on EDGAR. Look up revenue, net income and total assets, and write down the line name, the fiscal year end, the units and the page for each.</li>
+    <li class="reveal" style="--c:var(--chat)"><b>Ask a chatbot.</b> Upload the 10-K to ChatGPT and ask for the three numbers with page numbers. Then ask again in a new conversation without the file, and compare the two answers with what you wrote down.</li>
+    <li class="reveal" style="--c:var(--agent)"><b>Build the tool.</b> Install Codex, make an empty folder and open it in Codex. Ask it to build the tool, add the four rules, then ask for three figures for your company and click each link.</li>
+  </ol>
+
+  <div class="next">
+    <a href="02-financial-statement-analysis.html"><div class="card">
+      <p class="k">Next chapter</p>
+      <h3>2. Financial Statement Analysis</h3>
+      <p>Turning the statements into ratios that let you compare companies of different sizes, and learning where those ratios mislead.</p>
+    </div></a>
+  </div>
+</section>
+
+</main>
+
+<script src="../decks/deck/lib.js?v=116"></script>
+<script src="../decks/deck/friday.js?v=5"></script>
+<script src="book.js?v=1"></script>
+<script src="ch01-friday.js?v=2"></script>
+<script>
+(async () => {
+  const data = await CF.load();
+  const main = document.querySelector("main");
+  Book.fill(main, Ch01F.values(data));
+  Ch01F.figures();
+  Book.reveals(); Book.chrome(); Book.quizzes();
+  main.classList.add("ready");
+})();
+</script>
+</body>
+</html>

@@ -215,7 +215,7 @@
 
   /* ---------- 2.4: what is left of $100 of sales ---------- */
   const COGS = {AAPL: "parts, assembly by outside manufacturers and the cost of running its services", MSFT: "running its data centers and making its devices",
-    AMZN: "the goods it sells and the cost of shipping them. The data centers behind AWS are not here; they are in operating costs",
+    AMZN: "the goods it sells and the cost of shipping them. The data centers behind AWS are counted in operating costs",
     COST: "the merchandise. Membership fees are part of sales and have no merchandise cost", WMT: "the merchandise and the cost of getting it to the stores",
     HD: "the merchandise and the cost of getting it to the stores", KSS: "the merchandise. Income from the Kohl's credit card is part of sales and has no merchandise cost",
     TSLA: "materials, labor and the cost of its factories", LLY: "the cost of making the drugs",
@@ -251,7 +251,7 @@
       MSFT: "Microsoft sells software and cloud services. Its small inventory is hardware such as game consoles and tablets, so this ratio says little about it.",
       COST: "Only Kroger is faster, because most of what it sells is food. Target sells more clothing and home goods, which move slowly."},
     cycle: {HD: "The others hold goods longer but also take longer to pay for them, so the four cycles end up within about two weeks of each other.",
-      MSFT: "About $27 billion of Microsoft's $42 billion of payables is for data centers and equipment, not goods, which is why its days to pay look so long. Most of the others hold no goods, so they have no cash cycle.",
+      MSFT: "About $27 billion of Microsoft's $42 billion of payables is for data centers and equipment, which is why its days to pay look so long. Most of the others hold no goods, so they have no cash cycle.",
       COST: "All five are paid at the register. The differences come from how fast the goods sell and how long the suppliers wait. Costco often pays early to get a discount."},
     liq: {HD: "Tractor Supply and Floor & Decor hold more goods for each dollar they owe. Without inventory, all four have less than 50 cents for each dollar due.",
       MSFT: "Salesforce collects subscriptions a year ahead, and those count as a liability until the service is delivered. Its ratio is below 1 without any trouble paying its bills.",
@@ -307,11 +307,11 @@
 
   /* ---------- 2.5: the cash conversion cycle on a timeline ---------- */
   const INVNOTE = {DUK: "Duke's income statement has no cost-of-goods line. The figure used here is fuel and purchased power, a small part of its costs, so its day counts run long.",
-    DAL: "Delta's inventory is jet fuel and spare parts, not goods for sale, so these day counts say little about an airline.",
+    DAL: "Delta's inventory is jet fuel and spare parts that it uses up in flying, so these day counts say little about an airline.",
     LLY: "Lilly holds more than a year of inventory measured at cost. A drug costs little to make next to its price, and Lilly is building stock for its newest products.",
-    FCX: "Freeport's inventory is not only metal waiting to be sold. It includes supplies for its mines and ore piled up for processing, so the day count runs long.",
+    FCX: "Besides metal waiting to be sold, Freeport's inventory includes supplies for its mines and ore piled up for processing, so the day count runs long.",
     AMZN: "Part of what Amazon owes is for buildings and equipment: $27 billion of its $122 billion of payables. That makes its days to pay look longer.",
-    MSFT: "Microsoft sells software and cloud services. Its small inventory is hardware such as game consoles and tablets. About $27 billion of its $42 billion of payables is for data centers and equipment, not goods, which is why its days to pay look so long."};
+    MSFT: "Microsoft sells software and cloud services. Its small inventory is hardware such as game consoles and tablets. About $27 billion of its $42 billion of payables is for data centers and equipment, which is why its days to pay look so long."};
   {
     const card = $("#f-cycle"), svg = $("svg", card), note = $(".fig-note", card), can = SALES.filter(t => R(t).invDays != null && R(t).payDays != null);
     wire("f-cycle", "sc-cycle", can, [["COST", 0], ["COST", 1], ["COST", 2], ["COST", 3], ["HD", 3]], (t, k) => {
@@ -488,7 +488,7 @@
     const caps = ["Each point is the price of the U.S. stock market divided by its earnings over the last twelve months.",
       `In half of all months since 1871 the market's P/E has been below ${median.toFixed(1)}. In ${MN[last.m - 1]} ${last.y} it was ${last.pe.toFixed(1)}.`,
       "A high P/E can mean a high price: in the late 1990s investors paid more and more for each dollar of earnings.",
-      `Or it can mean collapsed earnings. In ${peak.y} the P/E reached ${Math.round(hi)} because profits had almost vanished, not because stocks were expensive.`];
+      `Or it can mean collapsed earnings. In ${peak.y} the P/E reached ${Math.round(hi)} because profits had almost vanished.`];
     Book.scrolly($("#sc-hist"), k => {
       med.setAttribute("opacity", k >= 1 ? 1 : 0); g1.setAttribute("opacity", k >= 2 ? 1 : 0); g2.setAttribute("opacity", k >= 3 ? 1 : 0);
       b1.setAttribute("opacity", k === 2 ? 1 : 0); b2.setAttribute("opacity", k === 3 ? 1 : 0); note.textContent = caps[k];
@@ -500,7 +500,7 @@
     const ps = [...document.querySelectorAll("#limits article p")];
     ps[0].innerHTML = `Days in inventory decide a department store's year: <b>Kohl's</b> holds ${days(R("KSS").invDays)} of goods. For <b>Microsoft</b>, at ${days(R("MSFT").invDays)}, the same ratio says almost nothing.`;
     ps[1].innerHTML = "<b>Amazon</b> is an online store, a delivery network and a cloud computing business. No competitor is all three, so no single benchmark fits it.";
-    ps[2].innerHTML = "<b>Samsung</b>, which competes with Apple in phones, reports under international standards (IFRS), not the U.S. rules Apple follows. The same spending can give a different profit under each.";
+    ps[2].innerHTML = "<b>Samsung</b>, which competes with Apple in phones, reports under international standards (IFRS), while Apple follows U.S. rules. The same spending can give a different profit under each.";
     ps[3].innerHTML = "<b>Walmart's</b> balance sheet is dated the end of January, just after the holidays. <b>Costco's</b> is dated the end of August.";
     const ly = [...yrs("LLY")].filter(r => r.acquired_research > 0).sort((a, b) => b.acquired_research / b.revenue - a.acquired_research / a.revenue)[0];
     ps[4].innerHTML = ly ? `In ${ly.fy} <b>Lilly</b> charged ${bil(ly.acquired_research)} against profit for research it bought from other companies. Its operating margin was ${pc(ly.operating_income / ly.revenue)}. Without the charge it would have been ${pc((ly.operating_income + ly.acquired_research) / ly.revenue)}. Lilly recorded a charge of this kind in each of the last five years; this was the largest against its sales.` : "A write-off, a lawsuit or the sale of a business can move a ratio for one year only.";
@@ -516,7 +516,7 @@
       ["Inventory \u00f7 total assets", (v, r) => pc(nz(r.inventory) / r.total_assets, 0)], ["Current ratio", v => v.current.toFixed(2)], ["Debt \u00f7 total assets", v => pc(v.debtAssets, 0)]];
     const why = {
       COST: v => `It turns its assets over ${xx(v.turnover)} a year on a net margin of ${pc(v.margin)}: high volume, thin margin.`,
-      MSFT: v => `It keeps ${pc(v.gross, 0)} of sales after direct costs, and inventory is ${invA("MSFT")} of its assets: it sells software, not goods.`,
+      MSFT: v => `It keeps ${pc(v.gross, 0)} of sales after direct costs, and inventory is ${invA("MSFT")} of its assets: it sells software.`,
       FCX: v => `It sells ${Math.round(v.turnover * 100)} cents a year for each dollar of assets, and property and equipment is ${pc(nz(yrs("FCX")[0].ppe_net) / yrs("FCX")[0].total_assets, 0)} of them: mines and the plants that process the ore.`,
       KSS: v => `Inventory is ${invA("KSS")} of its assets and its net margin is ${pc(v.margin)}: stores full of clothing.`,
       LLY: v => `It keeps ${pc(v.gross, 0)} of sales after direct costs, like a software company, but it holds inventory and debt pays for ${pc(v.debtAssets, 0)} of its assets: it makes and sells drugs.`};
