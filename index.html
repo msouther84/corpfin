@@ -58,7 +58,12 @@
   .t .no { font: 800 46px/1 var(--head); letter-spacing: -.03em; color: color-mix(in srgb, var(--c) 84%, #000); }
   .t h3 { font: 800 25px/1.15 var(--head); letter-spacing: -.015em; margin: 0 0 5px; }
   .t p { margin: 0; font-size: 16.5px; line-height: 1.5; color: var(--ink2); max-width: 38em; }
-  .t .act { display: flex; flex-wrap: wrap; gap: 10px; justify-content: flex-end; }
+  /* Fixed slots, so the Chapter buttons line up down the page: slides | chapter | technology session. */
+  .t .act { display: grid; grid-template-columns: auto 120px 136px; gap: 10px; align-items: center; }
+  .t .act .btn { justify-content: center; }
+  .t .act a[href^="decks/"] { grid-column: 1; }
+  .t .act .btn.read { grid-column: 2; }
+  .t .act a[href$="-friday.html"] { grid-column: 3; }
   .btn { font: 700 14.5px var(--head); padding: 9px 16px; border-radius: 999px; border: 1.5px solid #cfc8bf; color: var(--ink); text-decoration: none;
          display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; transition: background .2s, border-color .2s, color .2s; }
   a.btn::after { content: "\2192"; transition: transform .25s; }
@@ -76,7 +81,7 @@
     .doors { grid-template-columns: 1fr; }
     .t { grid-template-columns: 54px 1fr; padding: 20px 20px 20px 26px; column-gap: 16px; }
     .t .no { font-size: 36px; align-self: start; padding-top: 2px; }
-    .t .act { grid-column: 2; justify-content: flex-start; }
+    .t .act { grid-column: 2; display: flex; flex-wrap: wrap; justify-content: flex-start; }
   }
   @media (max-width: 560px) {
     .hero.home { padding: 104px 20px 50px; }
